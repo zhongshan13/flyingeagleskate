@@ -1,0 +1,97 @@
+{{#component "stylesheet" src="./blog-grid.css" | asset_url() /}}
+
+{{#var blog = section.settings.blog /}}
+{{#var articles_pagination = blog | get_article_pagination(5) /}}
+{{#var articles = articles_pagination.list /}}
+<section
+    class="blog-grid-section color-{{section.settings.color_scheme.id}} {{section.settings.spacing | class_list()}}"
+    data-section-id="{{section.id}}"
+    >
+    <blog-grid>
+      <div class="page-width">
+        <div class="blog-grid-container">
+            <div class="blog-grid-header">
+                <div class="blog-title title3">
+                    {{section.settings.title}}
+                </div>
+                {{#if blog}}
+                    <a href="{{blog.url}}" class="body3">
+                        View all
+                    </a>
+                {{/if}}
+            </div>
+            <div class="blog-grid-body">
+                <div class="blog_collection-image-wrapper">
+                    {{#if articles[0]}}
+                        {{#component "./components/item" article=articles[0] class="main" /}}
+                    {{/if}}
+                </div>
+                <div class="blog_collection-list-inner">
+                    <h4 class="blog_collection-list-inner-title title4"> Latest posts </h4>
+                    <div class="blog_collection-list">
+                        {{#for article in articles}}
+                            {{#if forloop.index0 > 0}}
+                                {{#component "./components/item" article=article /}}
+                            {{/if}}
+                        {{/for}}
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </blog-grid>
+</section>
+
+{{#schema}}
+{
+  "name": "blog grid",
+  "icon": "",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "配色",
+      "default": "scheme-1"
+    },
+    {
+        "type":"text",
+        "id":"title",
+        "label":"title"
+    },
+    {
+        "type":"blog",
+        "id":"blog",
+        "label":"blog"
+    },
+    {
+      "type": "style.spacing",
+      "id": "spacing",
+      "label": "间隔",
+      "default": {
+        "padding-top": "0px",
+        "padding-right": "0px",
+        "padding-bottom": "0px",
+        "padding-left": "0px",
+        "@media (--mobile)": {
+          "padding-top": "0px",
+          "padding-right": "0px",
+          "padding-bottom": "0px",
+          "padding-left": "0px"
+        }
+      }
+    }
+  ],
+  "blocks": [
+
+  ],
+  "presets": [
+    {
+        "category":"category",
+        "name":"blog grid",
+        "blocks":[
+
+        ]
+    }
+  ]
+}
+{{/schema}}

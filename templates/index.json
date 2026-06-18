@@ -1,0 +1,2850 @@
+{
+  "sections": {
+    "17580993698543f33a7b": {
+      "type": "featured-collection",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "60px",
+          "padding-top": "60px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17580993698555c1593c": {
+          "type": "heading",
+          "settings": {
+            "text": "Kid's Inline skates",
+            "text_align": "center",
+            "text_align_mobile": "center"
+          },
+          "blocks": {}
+        },
+        "1758099369855ff709d7": {
+          "type": "$tabs",
+          "settings": {
+            "desktop_full_width": false,
+            "mobile_full_width": false
+          },
+          "blocks": {
+            "17580993698554ba83d0": {
+              "type": "$collection",
+              "settings": {
+                "collection": "shopline://resource/collections/kids-inline-skates",
+                "tab_title": ""
+              },
+              "blocks": {
+                "1758099369855b6a7889": {
+                  "type": "product-card/card",
+                  "settings": {
+                    "product": ""
+                  },
+                  "blocks": {
+                    "17580993698559a6417e": {
+                      "type": "product-image",
+                      "settings": {
+                        "aspect_ratio": "1/1",
+                        "product": ""
+                      },
+                      "blocks": {
+                        "1758099369855e6c45d5": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "17580993698552c00c60": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "17580993698552c00c60"
+                          ]
+                        },
+                        "1758099369855ebae6a6": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "align-items": "flex-end"
+                            }
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "1758099369855ebae6a6",
+                        "1758099369855e6c45d5"
+                      ]
+                    },
+                    "1758099369855f65b540": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "17580993698557378937": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758099369855bec5645": {
+                          "type": "product-price",
+                          "settings": {
+                            "sale_price_bold": true
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "17580993698557378937",
+                        "1758099369855bec5645"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "17580993698559a6417e",
+                    "1758099369855f65b540"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758099369855b6a7889"
+              ]
+            },
+            "176145760787735b80de": {
+              "type": "$collection",
+              "settings": {
+                "collection": "12272249037237801484491755",
+                "tab_title": ""
+              },
+              "disabled": true,
+              "blocks": {
+                "1761457607876dac7f25": {
+                  "type": "product-card/card",
+                  "settings": {
+                    "product": ""
+                  },
+                  "blocks": {
+                    "17614576078761f3b872": {
+                      "type": "product-image",
+                      "settings": {
+                        "aspect_ratio": "1/1",
+                        "product": ""
+                      },
+                      "blocks": {
+                        "176145760787635d92df": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "1761457607876cf03094": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1761457607876cf03094"
+                          ]
+                        },
+                        "1761457607876deda320": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "align-items": "flex-end"
+                            }
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "1761457607876deda320",
+                        "176145760787635d92df"
+                      ]
+                    },
+                    "17614576078765372fff": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "17614576078765d40a02": {
+                          "type": "product-price",
+                          "settings": {
+                            "sale_price_bold": true
+                          },
+                          "blocks": {}
+                        },
+                        "176145760787697db804": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "176145760787697db804",
+                        "17614576078765d40a02"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "17614576078761f3b872",
+                    "17614576078765372fff"
+                  ]
+                }
+              },
+              "block_order": [
+                "1761457607876dac7f25"
+              ]
+            },
+            "17614576287820fd4410": {
+              "type": "$collection",
+              "settings": {
+                "collection": "12272249047019757258891755",
+                "tab_title": ""
+              },
+              "disabled": true,
+              "blocks": {
+                "1761457628782325b0f0": {
+                  "type": "product-card/card",
+                  "settings": {
+                    "product": ""
+                  },
+                  "blocks": {
+                    "176145762878206253e3": {
+                      "type": "product-image",
+                      "settings": {
+                        "aspect_ratio": "1/1",
+                        "product": ""
+                      },
+                      "blocks": {
+                        "176145762878243ab026": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "17614576287821b3c8fb": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "17614576287821b3c8fb"
+                          ]
+                        },
+                        "1761457628782aab1d1a": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "align-items": "flex-end"
+                            }
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "1761457628782aab1d1a",
+                        "176145762878243ab026"
+                      ]
+                    },
+                    "17614576287820f4b72d": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "17614576287824d88fe7": {
+                          "type": "product-price",
+                          "settings": {
+                            "sale_price_bold": true
+                          },
+                          "blocks": {}
+                        },
+                        "1761457628782ed781a4": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "1761457628782ed781a4",
+                        "17614576287824d88fe7"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "176145762878206253e3",
+                    "17614576287820f4b72d"
+                  ]
+                }
+              },
+              "block_order": [
+                "1761457628782325b0f0"
+              ]
+            },
+            "17614576400447c69057": {
+              "type": "$collection",
+              "settings": {
+                "collection": "12272249043712296953101755",
+                "tab_title": ""
+              },
+              "disabled": true,
+              "blocks": {
+                "1761457640044c65f888": {
+                  "type": "product-card/card",
+                  "settings": {
+                    "product": ""
+                  },
+                  "blocks": {
+                    "176145764004464f3e40": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "1761457640044273abdb": {
+                          "type": "product-price",
+                          "settings": {
+                            "sale_price_bold": true
+                          },
+                          "blocks": {}
+                        },
+                        "1761457640044c87ad4d": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "1761457640044c87ad4d",
+                        "1761457640044273abdb"
+                      ]
+                    },
+                    "1761457640044a421474": {
+                      "type": "product-image",
+                      "settings": {
+                        "aspect_ratio": "1/1",
+                        "product": ""
+                      },
+                      "blocks": {
+                        "176145764004484bfb53": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "176145764004467af116": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "176145764004467af116"
+                          ]
+                        },
+                        "1761457640044a0fa323": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "align-items": "flex-end"
+                            }
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "1761457640044a0fa323",
+                        "176145764004484bfb53"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "1761457640044a421474",
+                    "176145764004464f3e40"
+                  ]
+                }
+              },
+              "block_order": [
+                "1761457640044c65f888"
+              ]
+            }
+          },
+          "block_order": [
+            "17580993698554ba83d0",
+            "176145760787735b80de",
+            "17614576287820fd4410",
+            "17614576400447c69057"
+          ]
+        }
+      },
+      "block_order": [
+        "17580993698555c1593c",
+        "1758099369855ff709d7"
+      ],
+      "name": "t:sections.featured_collection.presets.presets_0.name"
+    },
+    "17581034947784025abb": {
+      "type": "shopline://apps/高阶组件库/sections/carousel-images-with-text/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "autoplay": false,
+        "autoplay_speed": 3,
+        "best_mobile_style": false,
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 16,
+        "body_pc_font_size": 16,
+        "btn_background": "#111111",
+        "btn_border_color": "#111111",
+        "btn_border_opacity": 100,
+        "btn_border_radius": 0,
+        "btn_border_thickness": 1,
+        "btn_font_color": "#FFFFFF",
+        "btn_font_family": "Abhaya Libre",
+        "btn_hover_animation": "1",
+        "btn_letter_spacing": 0,
+        "btn_line_height": 1.6,
+        "btn_m_font_size": 12,
+        "btn_pc_font_size": 13,
+        "btn_shadow_blur": 5,
+        "btn_shadow_color": "#000000",
+        "btn_shadow_offset_x": 0,
+        "btn_shadow_offset_y": 4,
+        "btn_shadow_opacity": 0,
+        "btn_style": "primary",
+        "button_text": "",
+        "col": 4,
+        "container_bg_color": "#ffffff",
+        "container_config": {
+          "mobile": {
+            "bottom": 40,
+            "left": 20,
+            "right": 20,
+            "top": 40
+          },
+          "pc": {
+            "bottom": 60,
+            "left": 40,
+            "right": 40,
+            "top": 60
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1920,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_ratio": "1.5",
+        "image_shadow_blur": 5,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 0,
+        "link": "",
+        "mobile_paginate_style": "touch",
+        "paginate_style": "tip_arrow",
+        "show_divider": false,
+        "sub_title": "impove",
+        "sub_title_font_color": "#000000",
+        "sub_title_font_family": "Abyssinica SIL",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1,
+        "sub_title_m_font_size": 20,
+        "sub_title_pc_font_size": 25,
+        "text": "Superior comfort and hydration without compromising skin health.",
+        "title": "150k+ 5-Star Reviews Don't Lie",
+        "title_font_color": "#000000",
+        "title_font_family": "Abyssinica SIL",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 50
+      },
+      "disabled": false,
+      "blocks": {
+        "17581034947801762976": {
+          "type": "$image",
+          "settings": {
+            "description": "★★★★★\u003cbr\u003e\"Step out of bed and into elegance with this luxurious robe.\"\u003cbr\u003eLily T",
+            "image": "shopline://shop_images/skincare1.png",
+            "link": "",
+            "title": "Morning Elegance"
+          },
+          "blocks": {}
+        },
+        "17581034947802faaf45": {
+          "type": "$image",
+          "settings": {
+            "description": "\u003cdiv\u003e★★★★★\u003cbr\u003e“Literally the best sleep I’ve gotten in ages. I never want to get out of bed.“\u003c/div\u003e\nSarah T",
+            "image": "shopline://shop_images/skincare.png",
+            "link": "",
+            "title": "Like Sleeping On A Cloud"
+          },
+          "blocks": {}
+        },
+        "1758103494780897e413": {
+          "type": "$image",
+          "settings": {
+            "description": "★★★★★\u003cbr\u003e\"These sheets are so soft, they make every night feel like sleeping on a cloud.\"\u003cbr\u003eSarah T",
+            "image": "shopline://shop_images/d3eacf77afbfe76296cdd79272c47f981f1efcad.png",
+            "link": "",
+            "title": "Serene Slumber"
+          },
+          "blocks": {}
+        },
+        "1758103494780e834238": {
+          "type": "$image",
+          "settings": {
+            "description": "★★★★★\u003cbr\u003e“This robe makes every morning feel like a spa day at home.\"\u003cbr\u003eEmily S",
+            "image": "shopline://shop_images/b92a78b0d5edf2f3859ef3887d1521fcdd071bfe.png",
+            "link": "",
+            "title": "Ultimate Comfort Robe"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17581034947802faaf45",
+        "1758103494780e834238",
+        "17581034947801762976",
+        "1758103494780897e413"
+      ],
+      "name": "t:sections.carousel-images-with-text.presets_0.name"
+    },
+    "1758178239962e6ba33f": {
+      "type": "shopping-image",
+      "settings": {
+        "color_scheme": "scheme-6"
+      },
+      "disabled": false,
+      "blocks": {
+        "17581782399640a3ced5": {
+          "type": "$image",
+          "settings": {
+            "desktop_image": "shopline://shop_images/skin care.png",
+            "layout": {
+              "@media (--mobile)": {
+                "align-items": "flex-start",
+                "flex-direction": "column",
+                "justify-content": "flex-end"
+              },
+              "align-items": "flex-start",
+              "flex-direction": "column",
+              "flex-wrap": "nowrap",
+              "justify-content": "flex-start"
+            },
+            "mobile_image": "shopline://shop_images/mb.png"
+          },
+          "blocks": {
+            "175817823996432cfb96": {
+              "type": "$group",
+              "settings": {
+                "layout": {
+                  "@media (--mobile)": {
+                    "align-items": "flex-start",
+                    "justify-content": "flex-start"
+                  },
+                  "align-items": "flex-start",
+                  "column-gap": "8px",
+                  "flex-direction": "column",
+                  "flex-wrap": "nowrap",
+                  "justify-content": "flex-start",
+                  "row-gap": "8px"
+                }
+              },
+              "blocks": {
+                "17581782399649fba2e3": {
+                  "type": "button",
+                  "settings": {
+                    "spacing": {
+                      "@media (--mobile)": {
+                        "padding-block-end": "0px",
+                        "padding-block-start": "20px",
+                        "padding-inline-end": "0",
+                        "padding-inline-start": "0"
+                      },
+                      "padding-block-end": "0",
+                      "padding-block-start": "40px",
+                      "padding-inline-end": "0",
+                      "padding-inline-start": "0"
+                    },
+                    "style": "link",
+                    "text": "SHOP NOW"
+                  },
+                  "blocks": {}
+                },
+                "1758178239964c7bcf89": {
+                  "type": "description",
+                  "settings": {
+                    "content": "Our selected bedroom designs.",
+                    "size": {
+                      "height": "auto",
+                      "width": "auto"
+                    },
+                    "text_tag": "h6"
+                  },
+                  "blocks": {}
+                },
+                "1758178239964dbcaf93": {
+                  "type": "heading",
+                  "settings": {
+                    "spacing": {
+                      "padding-block-end": "0",
+                      "padding-block-start": "0",
+                      "padding-inline-end": "0",
+                      "padding-inline-start": "0"
+                    },
+                    "text": "Curate Your Sanctuary."
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1758178239964dbcaf93",
+                "1758178239964c7bcf89",
+                "17581782399649fba2e3"
+              ]
+            },
+            "175817823996465a4a8c": {
+              "type": "$product-anchor",
+              "settings": {
+                "color_scheme": "scheme-7",
+                "desktop_columns": 58,
+                "desktop_rows": 27,
+                "mobile_columns": 56,
+                "mobile_rows": 47,
+                "product": "16071768355604214630001755"
+              },
+              "blocks": {}
+            },
+            "17611994432189f934eb": {
+              "type": "$product-anchor",
+              "settings": {
+                "color_scheme": "scheme-7",
+                "desktop_columns": 70,
+                "desktop_rows": 60,
+                "mobile_columns": 69,
+                "mobile_rows": 84,
+                "product": "16071853877916933867441755"
+              },
+              "blocks": {},
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "175817823996432cfb96",
+            "175817823996465a4a8c",
+            "17611994432189f934eb"
+          ]
+        }
+      },
+      "block_order": [
+        "17581782399640a3ced5"
+      ],
+      "name": "t:sections.shopping_image.presets.presets_0.name"
+    },
+    "17581815397033facff1": {
+      "type": "shopline://apps/高阶组件库/sections/carousel-images-with-text/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "autoplay": false,
+        "autoplay_speed": 3,
+        "best_mobile_style": false,
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 16,
+        "body_pc_font_size": 16,
+        "btn_background": "#111111",
+        "btn_border_color": "#111111",
+        "btn_border_opacity": 100,
+        "btn_border_radius": 0,
+        "btn_border_thickness": 1,
+        "btn_font_color": "#FFFFFF",
+        "btn_font_family": "Montserrat:500",
+        "btn_hover_animation": "1",
+        "btn_letter_spacing": 0,
+        "btn_line_height": 1.6,
+        "btn_m_font_size": 12,
+        "btn_pc_font_size": 13,
+        "btn_shadow_blur": 5,
+        "btn_shadow_color": "#000000",
+        "btn_shadow_offset_x": 0,
+        "btn_shadow_offset_y": 4,
+        "btn_shadow_opacity": 0,
+        "btn_style": "primary",
+        "button_text": "",
+        "col": 4,
+        "container_bg_color": "#FFFFFF",
+        "container_config": {
+          "mobile": {
+            "bottom": 40,
+            "left": 20,
+            "right": 20,
+            "top": 40
+          },
+          "pc": {
+            "bottom": 80,
+            "left": 40,
+            "lock": true,
+            "right": 40,
+            "top": 80
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "lock": true,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1920,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_ratio": "1.5",
+        "image_shadow_blur": 5,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 0,
+        "link": "",
+        "mobile_paginate_style": "touch",
+        "paginate_style": "tip_arrow",
+        "show_divider": false,
+        "sub_title": "impove",
+        "sub_title_font_color": "#000000",
+        "sub_title_font_family": "Abhaya Libre",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1,
+        "sub_title_m_font_size": 20,
+        "sub_title_pc_font_size": 20,
+        "text": "",
+        "title": "More Gift Choice",
+        "title_font_color": "#000000",
+        "title_font_family": "Abhaya Libre",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 32
+      },
+      "disabled": false,
+      "blocks": {
+        "175818153970409c385e": {
+          "type": "$image",
+          "settings": {
+            "description": "\u003cdiv\u003e\u0026nbsp;\u003c/div\u003e",
+            "image": "shopline://shop_images/b72c68207a1903f1fae3e76ab603cb88a778090d.png",
+            "link": "",
+            "title": "Valentine's Day Gift"
+          },
+          "blocks": {}
+        },
+        "175818153970428c4626": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/2fc358c63816a826f78d6cf126209802f34ab09b.png",
+            "link": "",
+            "title": "Christmas Gift"
+          },
+          "blocks": {}
+        },
+        "17581815397042eacef0": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/59badda5a39484d26cbd9bda3624cebb1849850a.png",
+            "link": "",
+            "title": "Wedding Gift"
+          },
+          "blocks": {}
+        },
+        "1758181539704550178a": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/1746d6c0a00b7f396198efd795619199067b4987.png",
+            "link": "",
+            "title": "House - Warming Gift"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "175818153970409c385e",
+        "17581815397042eacef0",
+        "175818153970428c4626",
+        "1758181539704550178a"
+      ],
+      "name": "t:sections.carousel-images-with-text.presets_0.name"
+    },
+    "175818309088322633a0": {
+      "type": "shopline://apps/高阶组件库/sections/gallery/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "bg_color": "#ffffff",
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 14,
+        "body_pc_font_size": 16,
+        "container_bg_color_gradient": "",
+        "container_config": {
+          "mobile": {
+            "bottom": 20,
+            "left": 20,
+            "right": 20,
+            "top": 20
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "lock": false,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "lock": false,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1420,
+        "desc": "",
+        "desc_width": 100,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_gap": 0,
+        "image_round": 0,
+        "image_shadow_blur": 10,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 25,
+        "is_full_screen": true,
+        "is_hover_scale": true,
+        "is_mobile_scroll": true,
+        "is_show_navigation_button": false,
+        "m_cols": "2",
+        "mb_image_gap": 0,
+        "mb_img_height": 332,
+        "mb_show": true,
+        "pc_img_height": 332,
+        "pc_show": true,
+        "slider_color": "#111111",
+        "sub_title_font_color": "#ffffff",
+        "sub_title_font_family": "Abhaya Libre",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1.2,
+        "sub_title_m_font_size": 18,
+        "sub_title_pc_font_size": 20,
+        "text_align": "bottomLeft",
+        "text_show_type": "fixed",
+        "title": "Follow Our Instagram",
+        "title_align": "center",
+        "title_font_color": "#000000",
+        "title_font_family": "Abhaya Libre",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 32
+      },
+      "disabled": false,
+      "blocks": {
+        "17581830908842882a20": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "@Devon Lane",
+            "image": "shopline://shop_images/f299f0b86fadb4dc70683fc9a653184f77729415.png",
+            "link": "",
+            "mask_opacity": 10,
+            "title": ""
+          },
+          "blocks": {}
+        },
+        "17581830908848b78fca": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "\u003cdiv\u003e@Kathryn Murphy\u003c/div\u003e",
+            "image": "shopline://shop_images/b1f79f27eb10f6a34ba07270ea58313af670b489.png",
+            "link": "",
+            "mask_opacity": 10,
+            "title": ""
+          },
+          "blocks": {}
+        },
+        "17581830908849f71fbe": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "@Albert Flores",
+            "image": "shopline://shop_images/4eb1b8e08bebc7400858cdc5cec7c12cf20224af.png",
+            "link": "",
+            "mask_opacity": 10,
+            "title": ""
+          },
+          "blocks": {}
+        },
+        "1758183090884eb895b8": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "@Floyd Miles",
+            "image": "shopline://shop_images/cb40fe4d6dc0ec589a30684d89db465e1ffd41b9.png",
+            "link": "",
+            "mask_opacity": 10,
+            "title": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17581830908848b78fca",
+        "17581830908842882a20",
+        "1758183090884eb895b8",
+        "17581830908849f71fbe"
+      ],
+      "name": "t:sections.gallery.name"
+    },
+    "1758184978003bb62743": {
+      "type": "shopline://apps/高阶组件库/sections/logo-list/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "alignment": "left",
+        "background_color": "#eeede8",
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 14,
+        "body_pc_font_size": 16,
+        "card_border_color": "#000000",
+        "card_border_opacity": 10,
+        "card_border_radius": 0,
+        "card_border_thickness": 0,
+        "card_color": "#f8f8f8",
+        "card_shadow_blur": 5,
+        "card_shadow_color": "#000000",
+        "card_shadow_offset_x": 0,
+        "card_shadow_offset_y": 4,
+        "card_shadow_opacity": 0,
+        "card_style": false,
+        "container_config": {
+          "mobile": {
+            "bottom": 20,
+            "left": 20,
+            "right": 20,
+            "top": 20
+          },
+          "pc": {
+            "bottom": 60,
+            "left": 40,
+            "right": 40,
+            "top": 60
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1420,
+        "horizontal_spacing": 22,
+        "icon_color": "#000000",
+        "icon_layout": "vertical",
+        "icon_width": 48,
+        "mb_horizontal_spacing": 8,
+        "mobile_rendermode": "grid",
+        "title_font_color": "#000000",
+        "title_font_family": "Abhaya Libre",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 18,
+        "title_pc_font_size": 20
+      },
+      "disabled": false,
+      "blocks": {
+        "17581849780055a4befc": {
+          "type": "$icon",
+          "settings": {
+            "icon": "logistics",
+            "sub_title": "Capped at $50 per order.",
+            "title": "Free shipping"
+          },
+          "blocks": {}
+        },
+        "17581849780056f8aa4c": {
+          "type": "$icon",
+          "settings": {
+            "icon": "customer",
+            "sub_title": "We offer 24-hour chat support.",
+            "title": "Chat with us"
+          },
+          "blocks": {}
+        },
+        "175818497800576acf0a": {
+          "type": "$icon",
+          "settings": {
+            "icon": "pay",
+            "sub_title": "Up to 12-month installments available",
+            "title": "Secure Payments"
+          },
+          "blocks": {}
+        },
+        "1758184978005a25c849": {
+          "type": "$icon",
+          "settings": {
+            "icon": "package",
+            "sub_title": "Shop with confidence.",
+            "title": "14-day returns"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17581849780055a4befc",
+        "17581849780056f8aa4c",
+        "175818497800576acf0a",
+        "1758184978005a25c849"
+      ],
+      "name": "t:sections.logo-list.presets_0.name"
+    },
+    "1759047876843ea8ef9d": {
+      "type": "shopline://apps/高阶组件库/sections/featured-carousel/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "mb_image_height": "auto",
+        "mobile_pagination_type": "touch",
+        "pagination_type": "left_right_arrow",
+        "pc_image_height": "auto",
+        "scroll_parallax": false,
+        "transition_effect": "dynamic_switch"
+      },
+      "disabled": true,
+      "blocks": {
+        "175904787684471f81dc": {
+          "type": "$image",
+          "settings": {
+            "body_font_color": "#ffffff",
+            "body_font_family": "Abhaya Libre",
+            "body_letter_spacing": 0,
+            "body_line_height": 1.6,
+            "body_m_font_size": 14,
+            "body_pc_font_size": 18,
+            "btn_background1": "#ffffff",
+            "btn_background2": "rgba(0,0,0,0)",
+            "btn_border_color1": "#ffffff",
+            "btn_border_color2": "#ffffff",
+            "btn_border_opacity": 100,
+            "btn_border_radius": 0,
+            "btn_border_thickness": 1,
+            "btn_font_color1": "#1c1d1d",
+            "btn_font_color2": "#ffffff",
+            "btn_font_family": "Abhaya Libre",
+            "btn_hover_animation": "1",
+            "btn_letter_spacing": 0,
+            "btn_line_height": 1.6,
+            "btn_m_font_size": 12,
+            "btn_pc_font_size": 13,
+            "btn_shadow_blur": 5,
+            "btn_shadow_color": "#000000",
+            "btn_shadow_offset_x": 0,
+            "btn_shadow_offset_y": 4,
+            "btn_shadow_opacity": 0,
+            "btn_style1": "primary",
+            "btn_style2": "primary",
+            "button_text1": "View more",
+            "button_text2": "Shop now",
+            "jump_link1": "shopline://collections-all",
+            "jump_link2": "shopline://collections",
+            "mb_body": "Crafted with care, one element at a time.",
+            "mb_image": "shopline://shop_images/image 8.png",
+            "mb_image_area": "center",
+            "mb_mask": 10,
+            "mb_sub_title": "",
+            "mb_text_position": "left",
+            "mb_title": "ELEVATE YOUR\nLIVING SPACE.",
+            "mb_title_tag_name": "h2",
+            "pc_body": "Crafted with care, one element at a time.",
+            "pc_image": "shopline://files/images/imgi_16_e91bb5cb0210002a1d402a0ed3b6b4ec.webp",
+            "pc_image_area": "left-top",
+            "pc_mask": 10,
+            "pc_sub_title": "",
+            "pc_text_position": "left",
+            "pc_title": "ELEVATE YOUR\nLIVING SPACE.",
+            "pc_title_tag_name": "h2",
+            "sub_title_font_color": "#ffffff",
+            "sub_title_font_family": "Abhaya Libre",
+            "sub_title_letter_spacing": 300,
+            "sub_title_line_height": 1.6,
+            "sub_title_m_font_size": 14,
+            "sub_title_pc_font_size": 60,
+            "title_font_color": "#ffffff",
+            "title_font_family": "Abhaya Libre",
+            "title_letter_spacing": 0,
+            "title_line_height": 1.2,
+            "title_m_font_size": 36,
+            "title_pc_font_size": 60
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "175904787684471f81dc"
+      ],
+      "name": "t:sections.featured-carousel.presets_0.name"
+    },
+    "1759220953248298097b": {
+      "type": "shopline://apps/高阶组件库/sections/featured-carousel/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "mb_image_height": "auto",
+        "mobile_pagination_type": "touch",
+        "pagination_type": "left_right_arrow",
+        "pc_image_height": "auto",
+        "scroll_parallax": false,
+        "transition_effect": "dynamic_switch"
+      },
+      "disabled": true,
+      "blocks": {
+        "1759220953248a011343": {
+          "type": "$image",
+          "settings": {
+            "body_font_color": "#ffffff",
+            "body_font_family": "Abhaya Libre",
+            "body_letter_spacing": 0,
+            "body_line_height": 1.6,
+            "body_m_font_size": 14,
+            "body_pc_font_size": 18,
+            "btn_background1": "#ffffff",
+            "btn_background2": "rgba(0,0,0,0)",
+            "btn_border_color1": "#ffffff",
+            "btn_border_color2": "#ffffff",
+            "btn_border_opacity": 100,
+            "btn_border_radius": 0,
+            "btn_border_thickness": 1,
+            "btn_font_color1": "#1c1d1d",
+            "btn_font_color2": "#ffffff",
+            "btn_font_family": "Anton",
+            "btn_hover_animation": "1",
+            "btn_letter_spacing": 0,
+            "btn_line_height": 1.6,
+            "btn_m_font_size": 12,
+            "btn_pc_font_size": 13,
+            "btn_shadow_blur": 5,
+            "btn_shadow_color": "#000000",
+            "btn_shadow_offset_x": 0,
+            "btn_shadow_offset_y": 4,
+            "btn_shadow_opacity": 0,
+            "btn_style1": "primary",
+            "btn_style2": "primary",
+            "button_text1": "View more",
+            "button_text2": "Shop now",
+            "jump_link1": "",
+            "jump_link2": "",
+            "mb_body": "Indulge in the sophistication of our premium Turkish cotton, blending style with serenity.",
+            "mb_image": "shopline://shop_images/image 11.png",
+            "mb_image_area": "center",
+            "mb_mask": 0,
+            "mb_sub_title": "",
+            "mb_text_position": "left",
+            "mb_title": "TIMELESS\nCOMFORTS.",
+            "mb_title_tag_name": "h2",
+            "pc_body": "Indulge in the sophistication of our premium Turkish cotton, blending style with serenity.",
+            "pc_image": "shopline://shop_images/2f296151a4ae53d2d0ecc41dcdb789a869df45f5.png",
+            "pc_image_area": "left-top",
+            "pc_mask": 15,
+            "pc_sub_title": "",
+            "pc_text_position": "left",
+            "pc_title": "TIMELESS\nCOMFORTS.",
+            "pc_title_tag_name": "h2",
+            "sub_title_font_color": "#ffffff",
+            "sub_title_font_family": "Abhaya Libre",
+            "sub_title_letter_spacing": 300,
+            "sub_title_line_height": 1.6,
+            "sub_title_m_font_size": 14,
+            "sub_title_pc_font_size": 60,
+            "title_font_color": "#ffffff",
+            "title_font_family": "Abhaya Libre",
+            "title_letter_spacing": 0,
+            "title_line_height": 1.2,
+            "title_m_font_size": 36,
+            "title_pc_font_size": 60
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1759220953248a011343"
+      ],
+      "name": "t:sections.featured-carousel.presets_0.name"
+    },
+    "17592213630996077167": {
+      "type": "shopline://apps/高阶组件库/sections/featured-carousel/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "mb_image_height": "auto",
+        "mobile_pagination_type": "touch",
+        "pagination_type": "left_right_arrow",
+        "pc_image_height": "auto",
+        "scroll_parallax": false,
+        "transition_effect": "dynamic_switch"
+      },
+      "disabled": false,
+      "blocks": {
+        "1759221363100263654b": {
+          "type": "$image",
+          "settings": {
+            "body_font_color": "#ffffff",
+            "body_font_family": "Abhaya Libre",
+            "body_letter_spacing": 0,
+            "body_line_height": 1.6,
+            "body_m_font_size": 14,
+            "body_pc_font_size": 18,
+            "btn_background1": "#29252c",
+            "btn_background2": "rgba(0,0,0,0)",
+            "btn_border_color1": "#29252c",
+            "btn_border_color2": "#ffffff",
+            "btn_border_opacity": 100,
+            "btn_border_radius": 0,
+            "btn_border_thickness": 1,
+            "btn_font_color1": "#ffffff",
+            "btn_font_color2": "#ffffff",
+            "btn_font_family": "Abhaya Libre",
+            "btn_hover_animation": "1",
+            "btn_letter_spacing": 0,
+            "btn_line_height": 1.6,
+            "btn_m_font_size": 12,
+            "btn_pc_font_size": 13,
+            "btn_shadow_blur": 5,
+            "btn_shadow_color": "#000000",
+            "btn_shadow_offset_x": 0,
+            "btn_shadow_offset_y": 4,
+            "btn_shadow_opacity": 0,
+            "btn_style1": "primary",
+            "btn_style2": "primary",
+            "button_text1": "View more",
+            "button_text2": "Shop now",
+            "jump_link1": "",
+            "jump_link2": "",
+            "mb_body": "Relish in the exquisite comfort of our top-tier cotton blends, where elegance meets tranquility.",
+            "mb_image": "shopline://shop_images/image 13.png",
+            "mb_image_area": "center",
+            "mb_mask": 0,
+            "mb_sub_title": "",
+            "mb_text_position": "left",
+            "mb_title": "LUXURIOUS\nREST ASSURED.",
+            "mb_title_tag_name": "h2",
+            "pc_body": "Relish in the exquisite comfort of our top-tier cotton blends, where elegance meets tranquility.",
+            "pc_image": "shopline://shop_images/3779eaec94460fe0c9635d3a6bd929e961bedbf7.png",
+            "pc_image_area": "left-top",
+            "pc_mask": 15,
+            "pc_sub_title": "",
+            "pc_text_position": "left",
+            "pc_title": "LUXURIOUS\nREST ASSURED.",
+            "pc_title_tag_name": "h2",
+            "sub_title_font_color": "#ffffff",
+            "sub_title_font_family": "Abhaya Libre",
+            "sub_title_letter_spacing": 300,
+            "sub_title_line_height": 1.6,
+            "sub_title_m_font_size": 14,
+            "sub_title_pc_font_size": 60,
+            "title_font_color": "#ffffff",
+            "title_font_family": "Abhaya Libre",
+            "title_letter_spacing": 0,
+            "title_line_height": 1.2,
+            "title_m_font_size": 36,
+            "title_pc_font_size": 60
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1759221363100263654b"
+      ],
+      "name": "t:sections.featured-carousel.presets_0.name"
+    },
+    "17815905857102e87029": {
+      "type": "slideshow",
+      "settings": {
+        "auto_switch": true,
+        "desktop_height": "fit-first-image",
+        "image_full_screen": true,
+        "mobile_height": "fit-first-image",
+        "mobile_text_layout": "text-in-image",
+        "pagination_style": "progress",
+        "switch_interval": 7
+      },
+      "disabled": false,
+      "blocks": {
+        "1781590585711b957516": {
+          "type": "$image",
+          "settings": {
+            "desktop_image": "shopline://files/images/imgi_16_e91bb5cb0210002a1d402a0ed3b6b4ec.webp",
+            "image_mask_opacity": 0,
+            "mobile_image": "shopline://files/images/imgi_17_4bedcf6dc13f427af8ee851353e5cbc3.webp"
+          },
+          "blocks": {
+            "1781590585711a2c06bb": {
+              "type": "$group",
+              "settings": {},
+              "disabled": true,
+              "blocks": {
+                "1781590585711386136c": {
+                  "type": "text",
+                  "settings": {
+                    "text": "And optional subtext",
+                    "typography": "body2"
+                  },
+                  "blocks": {}
+                },
+                "1781590585711afc739e": {
+                  "type": "heading",
+                  "settings": {
+                    "text": "Two Line\nTitle Slide"
+                  },
+                  "blocks": {}
+                },
+                "1781590585711eaea37c": {
+                  "type": "button-group",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {
+                    "17815905857113278718": {
+                      "type": "button",
+                      "settings": {
+                        "style": "secondary",
+                        "text": "Shop this",
+                        "typography": "body2"
+                      },
+                      "blocks": {}
+                    },
+                    "178159058571157828fb": {
+                      "type": "button",
+                      "settings": {
+                        "style": "primary",
+                        "text": "Shop all",
+                        "typography": "body2"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "17815905857113278718",
+                    "178159058571157828fb"
+                  ]
+                },
+                "1781590585711fa28e59": {
+                  "type": "text",
+                  "settings": {
+                    "text": "Subtitle",
+                    "typography": "body2"
+                  },
+                  "disabled": false,
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781590585711fa28e59",
+                "1781590585711afc739e",
+                "1781590585711386136c",
+                "1781590585711eaea37c"
+              ]
+            }
+          },
+          "block_order": [
+            "1781590585711a2c06bb"
+          ]
+        }
+      },
+      "block_order": [
+        "1781590585711b957516"
+      ],
+      "name": "t:sections.slideshow.presets.presets_0.name"
+    },
+    "1781595329959b160e4a": {
+      "type": "media-promotion",
+      "settings": {
+        "auto_switch": true,
+        "color_scheme": "scheme-2",
+        "pagination_style": "progress",
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "40px",
+            "padding-block-start": "40px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "40px",
+          "padding-block-start": "40px",
+          "padding-inline-end": "40px",
+          "padding-inline-start": "40px"
+        },
+        "switch_interval": 7
+      },
+      "disabled": true,
+      "blocks": {
+        "1781595329961f93ca85": {
+          "type": "$product-group",
+          "settings": {
+            "gap": 40,
+            "is_media_full_screen": true
+          },
+          "disabled": false,
+          "blocks": {
+            "17815953299612b2efc7": {
+              "type": "$product-container",
+              "settings": {
+                "product_container_width": "30%"
+              },
+              "disabled": false,
+              "blocks": {
+                "1781595329961b1ffb30": {
+                  "type": "$product-card",
+                  "settings": {},
+                  "disabled": false,
+                  "blocks": {
+                    "1781595329961c1bf3dd": {
+                      "type": "$product-info",
+                      "settings": {
+                        "spacing": {
+                          "@media (--mobile)": {
+                            "padding-block-end": "20px",
+                            "padding-block-start": "20px",
+                            "padding-inline-end": "20px",
+                            "padding-inline-start": "20px"
+                          },
+                          "padding-block-end": "20px",
+                          "padding-block-start": "20px",
+                          "padding-inline-end": "20px",
+                          "padding-inline-start": "20px"
+                        }
+                      },
+                      "disabled": true,
+                      "blocks": {
+                        "1781595329961175be27": {
+                          "type": "product-card/_description",
+                          "settings": {
+                            "text_align": "left"
+                          },
+                          "blocks": {}
+                        },
+                        "178159532996131f7a00": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1781595329961d129a7a": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1781595329961ef61095": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "1781595329961d129a7a",
+                        "1781595329961ef61095",
+                        "1781595329961175be27",
+                        "178159532996131f7a00"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "1781595329961c1bf3dd"
+                  ]
+                }
+              },
+              "block_order": [
+                "1781595329961b1ffb30"
+              ]
+            },
+            "1781595329961c1aa118": {
+              "type": "$media-container",
+              "settings": {},
+              "blocks": {
+                "1781595329961eb6d64f": {
+                  "type": "$video",
+                  "settings": {
+                    "poster_image": "shopline://files/images/imgi_79_b2c54ea0df064f2220347244053690a8_2560x.webp"
+                  },
+                  "disabled": false,
+                  "blocks": {
+                    "1781595329961c0ccebc": {
+                      "type": "$group",
+                      "settings": {},
+                      "blocks": {
+                        "17815953299610de3133": {
+                          "type": "description",
+                          "settings": {
+                            "content": "Flying Eagle F6S Falcon Skates.Dark green shells and EGO Frames (rockerable) let you go from urban to freestyle slalom in seconds.",
+                            "size": {
+                              "height": "auto",
+                              "width": "auto"
+                            },
+                            "spacing": {
+                              "@media (--mobile)": {
+                                "padding": "0px"
+                              },
+                              "padding": "0px"
+                            },
+                            "text_align": "left"
+                          },
+                          "blocks": {}
+                        },
+                        "1781595329961210e9e4": {
+                          "type": "button",
+                          "settings": {
+                            "style": "primary",
+                            "text": "Shop Now"
+                          },
+                          "blocks": {}
+                        },
+                        "1781595329961cdf42c9": {
+                          "type": "heading",
+                          "settings": {
+                            "text": "Flying Eagle F6S FALCON Inline ",
+                            "text_align": "left"
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "1781595329961cdf42c9",
+                        "17815953299610de3133",
+                        "1781595329961210e9e4"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "1781595329961c0ccebc"
+                  ]
+                }
+              },
+              "block_order": [
+                "1781595329961eb6d64f"
+              ]
+            }
+          },
+          "block_order": [
+            "1781595329961c1aa118",
+            "17815953299612b2efc7"
+          ]
+        }
+      },
+      "block_order": [
+        "1781595329961f93ca85"
+      ],
+      "name": "t:sections.media_promotion.presets.presets_0.name"
+    },
+    "17815961473634143d21": {
+      "type": "slideshow",
+      "settings": {
+        "auto_switch": true,
+        "desktop_height": "fit-first-image",
+        "image_full_screen": true,
+        "mobile_height": "fit-first-image",
+        "mobile_text_layout": "text-in-image",
+        "pagination_style": "progress",
+        "switch_interval": 7
+      },
+      "disabled": false,
+      "blocks": {
+        "17815961473641a28134": {
+          "type": "$image",
+          "settings": {
+            "color_scheme": "scheme-2",
+            "desktop_image": "shopline://files/images/imgi_79_b2c54ea0df064f2220347244053690a8_2560x.webp",
+            "image_mask_opacity": 0,
+            "image_position": "center",
+            "inherit_color_scheme": false,
+            "url": ""
+          },
+          "blocks": {
+            "17815961473647661fde": {
+              "type": "$group",
+              "settings": {},
+              "blocks": {
+                "178159614736402bf875": {
+                  "type": "text",
+                  "settings": {
+                    "background_color": "#ffffff",
+                    "text": "",
+                    "text_mobile": "",
+                    "typography": "body2"
+                  },
+                  "blocks": {}
+                },
+                "178159614736422795cc": {
+                  "type": "heading",
+                  "settings": {
+                    "background_color": "rgba(0,0,0,0)",
+                    "text": "Flying Eagle F6S FALCON Inline Skat"
+                  },
+                  "blocks": {}
+                },
+                "17815961473645eca263": {
+                  "type": "text",
+                  "settings": {
+                    "background_color": "rgba(0,0,0,0)",
+                    "text": "Flying Eagle F6S Falcon Skates.Dark green shells and EGO Frames (rockerable) let you go from urban to freestyle slalom in seconds.",
+                    "typography": "body2"
+                  },
+                  "blocks": {}
+                },
+                "17815961473646e19253": {
+                  "type": "button-group",
+                  "settings": {},
+                  "blocks": {
+                    "17815961473644155107": {
+                      "type": "button",
+                      "settings": {
+                        "link": "shopline://url/products/flying-eagle-f6s-pro",
+                        "style": "secondary",
+                        "text": "Shop Now",
+                        "typography": "body2"
+                      },
+                      "blocks": {}
+                    },
+                    "1781596147364b7accdd": {
+                      "type": "button",
+                      "settings": {
+                        "style": "primary",
+                        "text": "Shop all",
+                        "typography": "body2"
+                      },
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "17815961473644155107",
+                    "1781596147364b7accdd"
+                  ]
+                }
+              },
+              "block_order": [
+                "178159614736402bf875",
+                "178159614736422795cc",
+                "17815961473645eca263",
+                "17815961473646e19253"
+              ]
+            }
+          },
+          "block_order": [
+            "17815961473647661fde"
+          ]
+        }
+      },
+      "block_order": [
+        "17815961473641a28134"
+      ],
+      "name": "t:sections.slideshow.presets.presets_0.name"
+    },
+    "1781597076746ff7eac4": {
+      "type": "collection-list",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "center",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "40px"
+        },
+        "size": {},
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "60px",
+          "padding-inline-end": "200px",
+          "padding-inline-start": "200px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "178159707674870c50a9": {
+          "type": "$list",
+          "settings": {},
+          "blocks": {
+            "17815970767480d92c98": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/protective-equipment"
+              },
+              "blocks": {
+                "1781597076748a75b32b": {
+                  "type": "collection/_image",
+                  "settings": {
+                    "shape": "circle"
+                  },
+                  "disabled": false,
+                  "blocks": {
+                    "17815970767483da44a1": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "17815970767483da44a1"
+                  ]
+                },
+                "1781597076748e5d2f27": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781597076748a75b32b",
+                "1781597076748e5d2f27"
+              ]
+            },
+            "17815970767483ed3f6b": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/wheels"
+              },
+              "blocks": {
+                "178159707674811c01ca": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "blocks": {}
+                },
+                "178159707674899c8353": {
+                  "type": "collection/_image",
+                  "settings": {
+                    "shape": "circle"
+                  },
+                  "blocks": {
+                    "1781597076748ef4a852": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "1781597076748ef4a852"
+                  ]
+                }
+              },
+              "block_order": [
+                "178159707674899c8353",
+                "178159707674811c01ca"
+              ]
+            },
+            "178159707674857fb23c": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/bags"
+              },
+              "blocks": {
+                "1781597076748890df26": {
+                  "type": "collection/_image",
+                  "settings": {
+                    "shape": "circle"
+                  },
+                  "blocks": {
+                    "178159707674807fa8b4": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "178159707674807fa8b4"
+                  ]
+                },
+                "1781597076748c8bc3f4": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781597076748890df26",
+                "1781597076748c8bc3f4"
+              ]
+            },
+            "178159707674895d61a7": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/kids-inline-skates"
+              },
+              "blocks": {
+                "1781597076748e7a3397": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "disabled": false,
+                  "blocks": {}
+                },
+                "1781597076748f94771c": {
+                  "type": "collection/_image",
+                  "settings": {
+                    "shape": "circle"
+                  },
+                  "blocks": {
+                    "178159707674887fa2d5": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "178159707674887fa2d5"
+                  ]
+                }
+              },
+              "block_order": [
+                "1781597076748f94771c",
+                "1781597076748e7a3397"
+              ]
+            },
+            "1781597076748cfa5185": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/frames"
+              },
+              "blocks": {
+                "178159707674870fdd84": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "blocks": {}
+                },
+                "1781597076748ce3e436": {
+                  "type": "collection/_image",
+                  "settings": {
+                    "shape": "circle"
+                  },
+                  "blocks": {
+                    "17815970767489b1d535": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "17815970767489b1d535"
+                  ]
+                }
+              },
+              "block_order": [
+                "1781597076748ce3e436",
+                "178159707674870fdd84"
+              ]
+            },
+            "1781597076748d120e7e": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/adult-inline-skates-1"
+              },
+              "blocks": {
+                "17815970767487bbfd6e": {
+                  "type": "collection/_image",
+                  "settings": {
+                    "shape": "circle"
+                  },
+                  "blocks": {
+                    "178159707674853e5f65": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "178159707674853e5f65"
+                  ]
+                },
+                "1781597076748831a7b8": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "disabled": false,
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "17815970767487bbfd6e",
+                "1781597076748831a7b8"
+              ]
+            }
+          },
+          "block_order": [
+            "1781597076748d120e7e",
+            "178159707674895d61a7",
+            "178159707674857fb23c",
+            "17815970767480d92c98",
+            "17815970767483ed3f6b",
+            "1781597076748cfa5185"
+          ]
+        },
+        "17815970767488813c06": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Collection List",
+            "text_align": "left",
+            "text_align_mobile": "left",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        },
+        "178159707674890679cf": {
+          "type": "button",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": true,
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "spacing": {
+              "padding-block-end": "10px",
+              "padding-block-start": "10px",
+              "padding-inline-end": "20px",
+              "padding-inline-start": "20px"
+            },
+            "style": "primary",
+            "text": "View more",
+            "typography": "body2"
+          },
+          "disabled": true,
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17815970767488813c06",
+        "178159707674870c50a9",
+        "178159707674890679cf"
+      ],
+      "name": "t:sections.collection_list.presets.presets_0.name"
+    },
+    "1781597638647e82a94a": {
+      "type": "image-promotion",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "full_screen": true,
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "flex-direction": "column",
+            "row-gap": "20px"
+          },
+          "align-items": "stretch",
+          "column-gap": "24px",
+          "flex-direction": "row",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "24px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px"
+          },
+          "padding-block-end": "60px",
+          "padding-block-start": "0px",
+          "padding-inline-end": "200px",
+          "padding-inline-start": "200px"
+        }
+      },
+      "disabled": true,
+      "blocks": {
+        "17815976386476a27ea2": {
+          "type": "$group",
+          "settings": {
+            "image": "shopline://files/images/ChatGPT Image 2026年6月17日 15_15_45 1.webp"
+          },
+          "blocks": {
+            "1781597638647053098f": {
+              "type": "$subheading",
+              "settings": {
+                "subheading_font": "Oregano",
+                "subheading_size": 40,
+                "subheading_size_mobile": 30,
+                "subheading_text": "BUY 2 PAIRS"
+              },
+              "blocks": {}
+            },
+            "17815976386476ffeb69": {
+              "type": "$heading",
+              "settings": {
+                "heading_size": 60,
+                "heading_text": "UP TO 10% off"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "17815976386476ffeb69",
+            "1781597638647053098f"
+          ]
+        },
+        "1781597638647a960cb1": {
+          "type": "$group",
+          "settings": {
+            "image": "shopline://files/images/ChatGPT Image 2026年6月17日 15_18_01 1.webp"
+          },
+          "blocks": {
+            "17815976386477bc6959": {
+              "type": "$heading",
+              "settings": {
+                "heading_text": "UP TO 12$ off"
+              },
+              "blocks": {}
+            },
+            "178159763864788ab1ad": {
+              "type": "$subheading",
+              "settings": {
+                "subheading_size": 40,
+                "subheading_text": "YH12"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "17815976386477bc6959",
+            "178159763864788ab1ad"
+          ]
+        }
+      },
+      "block_order": [
+        "17815976386476a27ea2",
+        "1781597638647a960cb1"
+      ],
+      "name": "t:sections.image_promotion.presets.presets_0.name"
+    },
+    "1781679308035c797aa8": {
+      "type": "collection-slide",
+      "settings": {
+        "auto_switch": true,
+        "color_scheme": "scheme-1",
+        "desktop_columns": "3",
+        "mobile_columns": "1.2",
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "0px",
+            "padding-block-start": "0px",
+            "padding-inline-end": "0px",
+            "padding-inline-start": "0px"
+          },
+          "padding-block-end": "50px",
+          "padding-block-start": "50px",
+          "padding-inline-end": "200px",
+          "padding-inline-start": "200px"
+        },
+        "switch_interval": 4
+      },
+      "disabled": false,
+      "blocks": {
+        "17816793227002cb2057": {
+          "type": "$item",
+          "settings": {
+            "collection": "shopline://resource/collections/adult-inline-skates"
+          },
+          "blocks": {}
+        },
+        "1781679372323d08efab": {
+          "type": "$item",
+          "settings": {
+            "collection": "shopline://resource/collections/kids-inline-skates"
+          },
+          "blocks": {},
+          "block_order": []
+        },
+        "1781679380883ab98fbe": {
+          "type": "$item",
+          "settings": {
+            "collection": "shopline://resource/collections/accessories",
+            "title": ""
+          },
+          "blocks": {},
+          "block_order": []
+        }
+      },
+      "block_order": [
+        "17816793227002cb2057",
+        "1781679372323d08efab",
+        "1781679380883ab98fbe"
+      ],
+      "name": "collection slide"
+    },
+    "17816818441340ae95bb": {
+      "type": "shopline://apps/高阶组件库/sections/logo-list/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "alignment": "center",
+        "background_color": "#ffffff",
+        "body_font_color": "#000000",
+        "body_font_family": "Montserrat:400",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 14,
+        "body_pc_font_size": 16,
+        "card_border_color": "#000000",
+        "card_border_opacity": 10,
+        "card_border_radius": 0,
+        "card_border_thickness": 0,
+        "card_color": "#f8f8f8",
+        "card_shadow_blur": 5,
+        "card_shadow_color": "#000000",
+        "card_shadow_offset_x": 0,
+        "card_shadow_offset_y": 4,
+        "card_shadow_opacity": 0,
+        "card_style": false,
+        "container_config": {
+          "mobile": {
+            "bottom": 20,
+            "left": 20,
+            "right": 20,
+            "top": 20
+          },
+          "pc": {
+            "bottom": 60,
+            "left": 40,
+            "right": 40,
+            "top": 60
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1420,
+        "horizontal_spacing": 22,
+        "icon_color": "#000000",
+        "icon_layout": "vertical",
+        "icon_width": 40,
+        "mb_horizontal_spacing": 8,
+        "mobile_rendermode": "scroll",
+        "title_font_color": "#000000",
+        "title_font_family": "Poppins:600",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 18,
+        "title_pc_font_size": 20
+      },
+      "disabled": false,
+      "blocks": {
+        "17816818441354f6c65f": {
+          "type": "$icon",
+          "settings": {
+            "icon": "pay",
+            "image": "shopline://files/images/下载 (1)_7572462787256918168.svg",
+            "sub_title": "Get the latest sales and exclusive product information.",
+            "title": "Member Discount"
+          },
+          "blocks": {}
+        },
+        "1781681844135a4c9dc9": {
+          "type": "$icon",
+          "settings": {
+            "icon": "logistics",
+            "image": "shopline://files/images/下载 (3).svg",
+            "sub_title": "You can use the global third-party payment platform PayPal to make payment.",
+            "title": "Secure Payment"
+          },
+          "blocks": {}
+        },
+        "1781681844135b2e8bec": {
+          "type": "$icon",
+          "settings": {
+            "icon": "customer",
+            "image": "shopline://files/images/下载 (2)_7572462686476192987.svg",
+            "sub_title": "Every skates ships free to you.",
+            "title": "Free shipping"
+          },
+          "blocks": {}
+        },
+        "1781681844135cf4b462": {
+          "type": "$icon",
+          "settings": {
+            "icon": "package",
+            "image": "shopline://files/images/下载_7572462130848354220.svg",
+            "sub_title": "We are happy to answer all your questions. Reply within 24 hours.",
+            "title": "Contact us"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1781681844135a4c9dc9",
+        "1781681844135b2e8bec",
+        "17816818441354f6c65f",
+        "1781681844135cf4b462"
+      ],
+      "name": "t:sections.logo-list.presets_0.name"
+    },
+    "178168292703042d30bd": {
+      "type": "faq",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "container_background_color": "#eee",
+        "expand_first_label": false,
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "30px",
+            "row-gap": "20px"
+          },
+          "align-items": "center",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "40px"
+        },
+        "layout_style": "none",
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "60px",
+          "padding-block-start": "20px",
+          "padding-inline-end": "200px",
+          "padding-inline-start": "200px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "178168292703154853d3": {
+          "type": "$group",
+          "settings": {},
+          "blocks": {
+            "1781682927031f0bfe1f": {
+              "type": "$collapsible-group",
+              "settings": {},
+              "blocks": {
+                "178168292703223d6f80": {
+                  "type": "$collapsible-panel",
+                  "settings": {
+                    "content": "Flying Eagle skates are high-performance skates and typically run true to size or slightly narrow due to their supportive liner. We strongly recommend measuring your feet in millimeters (cm) rather than relying on your standard sneaker size.",
+                    "title": "Q1: How do I choose the correct size for Flying Eagle skates?"
+                  },
+                  "blocks": {}
+                },
+                "1781683061781e29a046": {
+                  "type": "$collapsible-panel",
+                  "settings": {
+                    "content": "Yes, absolutely! Flying Eagle is world-renowned for its durable hard-boot skates. Hard-boots offer superior ankle support, stability, and control, which are crucial for beginners to build confidence and prevent ankle twisting. Models like the F4,F5+,F6S PRO are perfect entry-level choices that will last you for years.",
+                    "title": "Q2: Are Flying Eagle Skates good for beginners?"
+                  },
+                  "disabled": false,
+                  "blocks": {},
+                  "block_order": []
+                },
+                "1781683081614f471f3b": {
+                  "type": "$collapsible-panel",
+                  "settings": {
+                    "content": "\u003cp\u003eA: Yes, we offer Free International Shipping to most countries worldwide! There are no hidden shipping fees at checkout.\u003c/p\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003eHere are our estimated delivery times:\u003c/p\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003eUS Orders: 3–8 business days (for items in stock at our US warehouses).\u003c/p\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003eInternational Orders: 7–15 business days (shipped via reliable global couriers).\u003c/p\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003ePlease note: A tracking number will be emailed to you as soon as your order ships so you can follow your skates every step of the way!\u003c/p\u003e",
+                    "title": "Q3: Do you ship worldwide and how much does it cost?"
+                  },
+                  "blocks": {},
+                  "block_order": []
+                },
+                "17816831184209917082": {
+                  "type": "$collapsible-panel",
+                  "settings": {
+                    "content": "\u003cp\u003eFor most countries, NO! We will cover the customs duties and import taxes for you.\u003c/p\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003eHowever, because tax policies vary significantly by region, please contact us immediately if you receive a tax notice from your local customs office or courier. Simply send a photo or screenshot of the official tax receipt showing the exact amount to Services@flyingeagleskate.com, and our support team will help you handle it. We want to ensure a smooth, completely worry-free delivery for your skates!\u003c/p\u003e",
+                    "title": "Q4: Will I have to pay customs duties or import taxes?"
+                  },
+                  "blocks": {},
+                  "block_order": []
+                },
+                "1781683135253e05cbb0": {
+                  "type": "$collapsible-panel",
+                  "settings": {
+                    "content": "\u003cp\u003eWe want you to love your skates! We accept returns or exchanges within 14 days of delivery, provided that the skates are in brand new, unused condition, with all original packaging and tags attached.\u003c/p\u003e\n\u003cp\u003eImportant Note: We recommend trying your skates on inside on a carpeted floor. Skates with scratched plastic, worn wheels, or signs of outdoor use cannot be returned.\u003c/p\u003e",
+                    "title": "Q5: What is your return and exchange policy?"
+                  },
+                  "blocks": {},
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "178168292703223d6f80",
+                "1781683061781e29a046",
+                "1781683081614f471f3b",
+                "17816831184209917082",
+                "1781683135253e05cbb0"
+              ]
+            }
+          },
+          "block_order": [
+            "1781682927031f0bfe1f"
+          ]
+        },
+        "1781682927031bebcbe0": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "spacing": {
+              "padding-block-end": "0",
+              "padding-block-start": "0"
+            },
+            "text": "FAQs",
+            "text_align": "left",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1781682927031bebcbe0",
+        "178168292703154853d3"
+      ],
+      "name": "t:sections.faq.presets.presets_0.name"
+    },
+    "1781683271557f15dc53": {
+      "type": "sign-up-and-save",
+      "settings": {
+        "color_scheme": "scheme-4",
+        "full_screen_width": true,
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "4px",
+            "row-gap": "4px"
+          },
+          "align-items": "center",
+          "column-gap": "12px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "12px"
+        },
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "30px",
+            "padding-block-start": "30px"
+          },
+          "padding-block-end": "60px",
+          "padding-block-start": "60px",
+          "padding-inline-end": "0",
+          "padding-inline-start": "0"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "178168327155802efe32": {
+          "type": "rich-text",
+          "settings": {
+            "content": "Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.",
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "0px"
+            },
+            "text_align": "center",
+            "typography": "body3"
+          },
+          "blocks": {}
+        },
+        "17816832715581373f1e": {
+          "type": "email-subscription",
+          "settings": {
+            "@media (--mobile)": {
+              "size": {
+                "height": "auto",
+                "width": "100%"
+              }
+            },
+            "button_text": "Subscribe",
+            "button_typography": "body3",
+            "input_text_typography": "body3",
+            "placeholder": "Enter your email",
+            "size": {
+              "height": "auto",
+              "width": "371px"
+            },
+            "spacing": {},
+            "style": "primary"
+          },
+          "blocks": {}
+        },
+        "1781683271558425e98e": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Sign up and save",
+            "text_align": "center",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1781683271558425e98e",
+        "178168327155802efe32",
+        "17816832715581373f1e"
+      ],
+      "name": "t:sections.sign_up_and_save.presets.presets_0.name"
+    },
+    "17817607233695493c67": {
+      "type": "blog-grid",
+      "settings": {
+        "blog": "shopline://resource/blogs/news",
+        "color_scheme": "scheme-1",
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "0px",
+            "padding-left": "0px",
+            "padding-right": "0px",
+            "padding-top": "0px"
+          },
+          "padding-bottom": "0px",
+          "padding-left": "0px",
+          "padding-right": "0px",
+          "padding-top": "0px"
+        },
+        "title": "Blog posts"
+      },
+      "disabled": false,
+      "blocks": {},
+      "name": "blog grid"
+    },
+    "1781761512761037f5ad": {
+      "type": "text-columns-with-image",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "center",
+          "column-gap": "30px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "30px"
+        },
+        "show_card_background": "hidden",
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "100px",
+          "padding-inline-end": "200px",
+          "padding-inline-start": "200px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "1781761512763d8b93e2": {
+          "type": "$view-more",
+          "settings": {},
+          "disabled": true,
+          "blocks": {}
+        },
+        "1781761512763dcac06d": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Text columns with images",
+            "text_align": "left",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "disabled": true,
+          "blocks": {}
+        },
+        "1781761512763ed93537": {
+          "type": "$card-group",
+          "settings": {
+            "content_alignment": "center",
+            "desktop_columns": "2",
+            "image_aspect_ratio": "unset",
+            "image_width": "100%"
+          },
+          "blocks": {
+            "1781761512763b9651bd": {
+              "type": "$card",
+              "settings": {
+                "button_text": "",
+                "layout": {
+                  "@media (--mobile)": {
+                    "column-gap": "8px",
+                    "row-gap": "8px"
+                  },
+                  "align-items": "flex-start",
+                  "column-gap": "16px",
+                  "flex-direction": "column",
+                  "flex-wrap": "nowrap",
+                  "justify-content": "flex-start",
+                  "row-gap": "16px"
+                }
+              },
+              "blocks": {
+                "17817615127631e0a0d0": {
+                  "type": "$text",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "17817615127633d8895c": {
+                  "type": "$title",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "1781761512763896f7f2": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/ChatGPT Image 2026年6月18日 14_38_43.webp",
+                    "open_in_new_tab": true,
+                    "url": "shopline://url/collections/adult-inline-skates-1"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781761512763896f7f2",
+                "17817615127633d8895c",
+                "17817615127631e0a0d0"
+              ]
+            },
+            "1781761512763d072996": {
+              "type": "$card",
+              "settings": {
+                "button_text": "",
+                "layout": {
+                  "@media (--mobile)": {
+                    "column-gap": "8px",
+                    "row-gap": "8px"
+                  },
+                  "align-items": "center",
+                  "column-gap": "16px",
+                  "flex-direction": "column",
+                  "flex-wrap": "nowrap",
+                  "justify-content": "center",
+                  "row-gap": "16px"
+                }
+              },
+              "blocks": {
+                "178176151276322c38f0": {
+                  "type": "$title",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "17817615127632e38720": {
+                  "type": "$text",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "1781761512763f9774da": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/ChatGPT Image 2026年6月18日 14_38_38.webp",
+                    "url": ""
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781761512763f9774da",
+                "178176151276322c38f0",
+                "17817615127632e38720"
+              ]
+            }
+          },
+          "block_order": [
+            "1781761512763b9651bd",
+            "1781761512763d072996"
+          ]
+        }
+      },
+      "block_order": [
+        "1781761512763dcac06d",
+        "1781761512763ed93537",
+        "1781761512763d8b93e2"
+      ],
+      "custom_css": [],
+      "name": "t:sections.text_columns_with_image.presets.presets_0.name"
+    },
+    "featured-collection-list": {
+      "type": "featured-collection-list",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "flex-direction": "column",
+            "row-gap": "20px"
+          },
+          "align-items": "center",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "justify-content": "center",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-left": "0px",
+            "padding-right": "0px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "24px",
+          "padding-left": "0px",
+          "padding-right": "0px",
+          "padding-top": "24px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "featured-collection-list__heading": {
+          "type": "heading",
+          "settings": {
+            "text": "Collection List"
+          },
+          "blocks": {}
+        },
+        "featured-collection-list__list": {
+          "type": "$list",
+          "settings": {},
+          "blocks": {
+            "featured-collection-list__list__collection-1": {
+              "type": "$collection",
+              "settings": {},
+              "blocks": {}
+            },
+            "featured-collection-list__list__collection-2": {
+              "type": "$collection",
+              "settings": {},
+              "blocks": {}
+            },
+            "featured-collection-list__list__collection-3": {
+              "type": "$collection",
+              "settings": {},
+              "blocks": {}
+            },
+            "featured-collection-list__list__collection-4": {
+              "type": "$collection",
+              "settings": {},
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "featured-collection-list__list__collection-1",
+            "featured-collection-list__list__collection-2",
+            "featured-collection-list__list__collection-3",
+            "featured-collection-list__list__collection-4"
+          ]
+        }
+      },
+      "block_order": [
+        "featured-collection-list__heading",
+        "featured-collection-list__list"
+      ]
+    }
+  },
+  "order": [
+    "1759047876843ea8ef9d",
+    "17815905857102e87029",
+    "1781679308035c797aa8",
+    "1759220953248298097b",
+    "1781595329959b160e4a",
+    "17815961473634143d21",
+    "1781597076746ff7eac4",
+    "1781761512761037f5ad",
+    "1781597638647e82a94a",
+    "17580993698543f33a7b",
+    "17817607233695493c67",
+    "17816818441340ae95bb",
+    "178168292703042d30bd",
+    "1781683271557f15dc53",
+    "17592213630996077167",
+    "17581034947784025abb",
+    "1758178239962e6ba33f",
+    "17581815397033facff1",
+    "175818309088322633a0",
+    "1758184978003bb62743"
+  ]
+}

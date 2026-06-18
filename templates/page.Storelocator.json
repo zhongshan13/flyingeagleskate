@@ -1,0 +1,56 @@
+{
+  "sections": {
+    "17669977776349ecddda": {
+      "type": "slideshow",
+      "settings": {
+        "auto_switch": true,
+        "desktop_height": "fit-first-image",
+        "image_full_screen": true,
+        "mobile_height": "fit-first-image",
+        "mobile_text_layout": "text-in-image",
+        "pagination_style": "progress",
+        "switch_interval": 7
+      },
+      "disabled": false,
+      "blocks": {
+        "17669977776367d8d963": {
+          "type": "$image",
+          "settings": {
+            "desktop_image": "shopline://shop_images/Store locator.png",
+            "image_mask_opacity": 0
+          },
+          "blocks": {},
+          "block_order": []
+        }
+      },
+      "block_order": [
+        "17669977776367d8d963"
+      ],
+      "custom_css": [],
+      "name": "t:sections.slideshow.presets.presets_0.name"
+    },
+    "main-page": {
+      "type": "main-page",
+      "settings": {
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "40px",
+            "padding-left": "0",
+            "padding-right": "0",
+            "padding-top": "40px"
+          },
+          "padding-bottom": "80px",
+          "padding-left": "210px",
+          "padding-right": "210px",
+          "padding-top": "80px"
+        }
+      },
+      "disabled": true,
+      "blocks": {}
+    }
+  },
+  "order": [
+    "main-page",
+    "17669977776349ecddda"
+  ]
+}

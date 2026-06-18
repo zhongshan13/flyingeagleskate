@@ -1,0 +1,1845 @@
+{
+  "sections": {
+    "175878268191223cf486": {
+      "type": "shopline://apps/高阶组件库/sections/carousel-images-with-text/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "autoplay": false,
+        "autoplay_speed": 3,
+        "best_mobile_style": false,
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 16,
+        "body_pc_font_size": 16,
+        "btn_background": "#111111",
+        "btn_border_color": "#111111",
+        "btn_border_opacity": 100,
+        "btn_border_radius": 0,
+        "btn_border_thickness": 1,
+        "btn_font_color": "#FFFFFF",
+        "btn_font_family": "Abhaya Libre",
+        "btn_hover_animation": "1",
+        "btn_letter_spacing": 0,
+        "btn_line_height": 1.6,
+        "btn_m_font_size": 12,
+        "btn_pc_font_size": 13,
+        "btn_shadow_blur": 5,
+        "btn_shadow_color": "#000000",
+        "btn_shadow_offset_x": 0,
+        "btn_shadow_offset_y": 4,
+        "btn_shadow_opacity": 0,
+        "btn_style": "primary",
+        "button_text": "",
+        "col": 4,
+        "container_bg_color": "#eeede8",
+        "container_config": {
+          "mobile": {
+            "bottom": 40,
+            "left": 20,
+            "right": 20,
+            "top": 40
+          },
+          "pc": {
+            "bottom": 60,
+            "left": 40,
+            "right": 40,
+            "top": 60
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1420,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_ratio": "0.75",
+        "image_shadow_blur": 5,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 0,
+        "link": "",
+        "mobile_paginate_style": "touch",
+        "paginate_style": "tip_arrow",
+        "show_divider": false,
+        "sub_title": "impove",
+        "sub_title_font_color": "#000000",
+        "sub_title_font_family": "Abhaya Libre",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1,
+        "sub_title_m_font_size": 20,
+        "sub_title_pc_font_size": 20,
+        "text": "A sheet is more than just a layer of fabric—it’s the silent centerpiece of your bedroom, the first thing you touch when you crawl into bed, and the backdrop to your most relaxed moments. At [Brand Name], we redefine what a sheet can be: not just utilitarian, but an extension of your style, a feast for the senses, and a daily dose of joy.",
+        "title": "Bedding",
+        "title_font_color": "#000000",
+        "title_font_family": "Abhaya Libre:800",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 32
+      },
+      "disabled": true,
+      "blocks": {
+        "17587826819143c62642": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景_7188280228308862117.png",
+            "link": "",
+            "title": "Duvet Sets"
+          },
+          "blocks": {}
+        },
+        "1758782681914a78916f": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景2_7188285005184899581.png",
+            "link": "",
+            "title": "Comforters"
+          },
+          "blocks": {}
+        },
+        "1758782681914acb7049": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景3_7188287289016984592.png",
+            "link": "",
+            "title": "Quilts \u0026 Coverlets"
+          },
+          "blocks": {}
+        },
+        "1758782681914bdbdd88": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景1_7188283871598759811.png",
+            "link": "",
+            "title": "Bed Blankets"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17587826819143c62642",
+        "1758782681914bdbdd88",
+        "1758782681914a78916f",
+        "1758782681914acb7049"
+      ],
+      "name": "t:sections.carousel-images-with-text.presets_0.name"
+    },
+    "17587828551248944846": {
+      "type": "shopline://apps/高阶组件库/sections/gallery/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "bg_color": "",
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 14,
+        "body_pc_font_size": 16,
+        "container_bg_color_gradient": "",
+        "container_config": {
+          "mobile": {
+            "bottom": 20,
+            "left": 20,
+            "right": 20,
+            "top": 20
+          },
+          "pc": {
+            "bottom": 60,
+            "left": 20,
+            "right": 20,
+            "top": 60
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1420,
+        "desc": "A sheet is more than just a layer of fabric—it’s the silent centerpiece of your bedroom, the first thing you touch when you crawl into bed, and the backdrop to your most relaxed moments. At [Brand Name], we redefine what a sheet can be: not just utilitarian, but an extension of your style, a feast for the senses, and a daily dose of joy.",
+        "desc_width": 100,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_gap": 40,
+        "image_round": 20,
+        "image_shadow_blur": 10,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 25,
+        "is_full_screen": false,
+        "is_hover_scale": true,
+        "is_mobile_scroll": false,
+        "is_show_navigation_button": false,
+        "m_cols": 2,
+        "mb_image_gap": 10,
+        "mb_img_height": 332,
+        "mb_show": true,
+        "pc_img_height": 332,
+        "pc_show": true,
+        "slider_color": "#111111",
+        "sub_title_font_color": "#ffffff",
+        "sub_title_font_family": "Abhaya Libre",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1.2,
+        "sub_title_m_font_size": 18,
+        "sub_title_pc_font_size": 20,
+        "text_align": "bottomRight",
+        "text_show_type": "hover",
+        "title": "Bedding",
+        "title_align": "left",
+        "title_font_color": "#000000",
+        "title_font_family": "Abhaya Libre:800",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 32
+      },
+      "disabled": true,
+      "blocks": {
+        "17587828551260aafd40": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products. Add images for emphasis.",
+            "image": {},
+            "link": "",
+            "mask_opacity": 20,
+            "title": "The title"
+          },
+          "blocks": {}
+        },
+        "17587828551266051593": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products. Add images for emphasis.",
+            "image": {},
+            "link": "",
+            "mask_opacity": 20,
+            "title": "The title"
+          },
+          "blocks": {}
+        },
+        "1758782855126b07e1ca": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products. Add images for emphasis.",
+            "image": {},
+            "link": "",
+            "mask_opacity": 20,
+            "title": "The title"
+          },
+          "blocks": {}
+        },
+        "1758782855126b9c009e": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景_7188280228308862117.png",
+            "link": "",
+            "mask_opacity": 0,
+            "title": "Duvet Sets"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1758782855126b9c009e",
+        "17587828551260aafd40",
+        "17587828551266051593",
+        "1758782855126b07e1ca"
+      ],
+      "name": "t:sections.gallery.name"
+    },
+    "17588682740718e279fc": {
+      "type": "featured-collection",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "60px",
+          "padding-top": "60px"
+        }
+      },
+      "disabled": true,
+      "blocks": {
+        "1758868274073a6c7a49": {
+          "type": "$tabs",
+          "settings": {
+            "desktop_columns": 4
+          },
+          "blocks": {
+            "175886827407346d73fc": {
+              "type": "$collection",
+              "settings": {
+                "tab_title": ""
+              },
+              "disabled": true,
+              "blocks": {
+                "1758868274073cb03057": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "17588682740731f783a4": {
+                      "type": "product-image",
+                      "settings": {},
+                      "blocks": {
+                        "175886827407314f8d51": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "175886827407330ec8e9": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "175886827407330ec8e9"
+                          ]
+                        },
+                        "1758868274073ad158b8": {
+                          "type": "product-card/_layer",
+                          "settings": {},
+                          "blocks": {
+                            "1758868274073891baea": {
+                              "type": "product-card/_discount-tag",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758868274073891baea"
+                          ]
+                        }
+                      },
+                      "block_order": [
+                        "1758868274073ad158b8",
+                        "175886827407314f8d51"
+                      ]
+                    },
+                    "1758868274073dba3c2b": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "1758868274074863a9ce": {
+                          "type": "product-card/_description",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074ca9298a": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074f5d0b15": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074f969505": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "1758868274074f5d0b15",
+                        "1758868274074f969505",
+                        "1758868274074863a9ce",
+                        "1758868274074ca9298a"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "17588682740731f783a4",
+                    "1758868274073dba3c2b"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758868274073cb03057"
+              ]
+            },
+            "17588682740735dc9554": {
+              "type": "$collection",
+              "settings": {
+                "collection": "12271768315700277458441755"
+              },
+              "blocks": {
+                "1758868274073a289781": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "17588682740736833a7f": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "17588682740730ace9f5": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "17588682740736b87abd": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274073956bed2": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "disabled": true,
+                          "blocks": {}
+                        },
+                        "1758868274073e292881": {
+                          "type": "product-card/_description",
+                          "settings": {},
+                          "disabled": true,
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "17588682740730ace9f5",
+                        "17588682740736b87abd",
+                        "1758868274073e292881",
+                        "1758868274073956bed2"
+                      ]
+                    },
+                    "17588682740736935eff": {
+                      "type": "product-image",
+                      "settings": {},
+                      "blocks": {
+                        "1758868274073adf5d1a": {
+                          "type": "product-card/_layer",
+                          "settings": {},
+                          "blocks": {
+                            "17588682740732e6f1d4": {
+                              "type": "product-card/_discount-tag",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "17588682740732e6f1d4"
+                          ]
+                        },
+                        "1758868274073fd7549b": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "1758868274073320ebed": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758868274073320ebed"
+                          ]
+                        }
+                      },
+                      "block_order": [
+                        "1758868274073adf5d1a",
+                        "1758868274073fd7549b"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "17588682740736935eff",
+                    "17588682740736833a7f"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758868274073a289781"
+              ]
+            },
+            "1758868274073f2a4a4c": {
+              "type": "$collection",
+              "settings": {
+                "tab_title": ""
+              },
+              "disabled": true,
+              "blocks": {
+                "1758868274074bd8451c": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "175886827407435e0f23": {
+                      "type": "product-image",
+                      "settings": {},
+                      "blocks": {
+                        "1758868274074e010503": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "17588682740743e04629": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "17588682740743e04629"
+                          ]
+                        },
+                        "1758868274074f624bfb": {
+                          "type": "product-card/_layer",
+                          "settings": {},
+                          "blocks": {
+                            "1758868274074ab783b9": {
+                              "type": "product-card/_discount-tag",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758868274074ab783b9"
+                          ]
+                        }
+                      },
+                      "block_order": [
+                        "1758868274074f624bfb",
+                        "1758868274074e010503"
+                      ]
+                    },
+                    "17588682740747f189d6": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "17588682740741333213": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "175886827407475799f5": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "175886827407492e109d": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074cb7f248": {
+                          "type": "product-card/_description",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "175886827407492e109d",
+                        "175886827407475799f5",
+                        "1758868274074cb7f248",
+                        "17588682740741333213"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "175886827407435e0f23",
+                    "17588682740747f189d6"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758868274074bd8451c"
+              ]
+            }
+          },
+          "block_order": [
+            "17588682740735dc9554",
+            "175886827407346d73fc",
+            "1758868274073f2a4a4c"
+          ]
+        },
+        "1758868274073e884343": {
+          "type": "heading",
+          "settings": {
+            "text": "More to Explore",
+            "text_align": "left"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1758868274073e884343",
+        "1758868274073a6c7a49"
+      ],
+      "name": "t:sections.featured_collection.presets.presets_0.name"
+    },
+    "17588682962966cdbaff": {
+      "type": "blog",
+      "settings": {
+        "blog": "68d4a8cecca4f335f5792b44",
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "60px",
+          "padding-top": "60px"
+        }
+      },
+      "disabled": true,
+      "blocks": {
+        "1758868296297043ab2e": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Blog",
+            "text_align": "left",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        },
+        "175886829629737d484e": {
+          "type": "$articles",
+          "settings": {
+            "desktop_columns": "4",
+            "limit": 4
+          },
+          "blocks": {
+            "17588682962979804724": {
+              "type": "article/card",
+              "settings": {},
+              "blocks": {
+                "175886829629752cd1e7": {
+                  "type": "article/_info",
+                  "settings": {},
+                  "blocks": {
+                    "17588682962972c7733c": {
+                      "type": "article/_excerpt",
+                      "settings": {},
+                      "blocks": {}
+                    },
+                    "1758868296297b995a44": {
+                      "type": "article/_title",
+                      "settings": {},
+                      "blocks": {}
+                    },
+                    "1758868296297c809ea2": {
+                      "type": "article/_date-author",
+                      "settings": {
+                        "show_author": false,
+                        "show_date": false
+                      },
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "1758868296297b995a44",
+                    "1758868296297c809ea2",
+                    "17588682962972c7733c"
+                  ]
+                },
+                "1758868296297ab5882a": {
+                  "type": "article/_cover",
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1758868296297ab5882a",
+                "175886829629752cd1e7"
+              ]
+            }
+          },
+          "block_order": [
+            "17588682962979804724"
+          ]
+        }
+      },
+      "block_order": [
+        "1758868296297043ab2e",
+        "175886829629737d484e"
+      ],
+      "name": "t:sections.blog.presets.presets_0.name"
+    },
+    "1781667437435abb508c": {
+      "type": "rich-text",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "14px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "14px"
+          },
+          "align-items": "center",
+          "column-gap": "28px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "28px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "40px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "40px",
+          "padding-block-start": "100px",
+          "padding-inline-end": "100px",
+          "padding-inline-start": "100px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17816674374353596408": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "About Us",
+            "text_align": "center",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        },
+        "1781667437435b6c3bc7": {
+          "type": "button-group",
+          "settings": {
+            "layout": {
+              "align-items": "center",
+              "column-gap": "14px",
+              "flex-direction": "row",
+              "flex-wrap": "nowrap",
+              "justify-content": "center",
+              "row-gap": "14px"
+            },
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "8px"
+            }
+          },
+          "disabled": true,
+          "blocks": {
+            "1781667437435be6c33f": {
+              "type": "button",
+              "settings": {
+                "style": "primary",
+                "text": "Shop all",
+                "typography": "body2"
+              },
+              "blocks": {}
+            },
+            "1781667437435c17293f": {
+              "type": "button",
+              "settings": {
+                "style": "secondary",
+                "text": "Shop this",
+                "typography": "body2"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "1781667437435c17293f",
+            "1781667437435be6c33f"
+          ]
+        },
+        "1781667437435ba7b9d1": {
+          "type": "rich-text",
+          "settings": {
+            "content": "\u003cp\u003eWelcome to flyingeagleskate.com, your premier destination for FlyingEagleSkate products! As an authorized dealer of FlyingEagleSkate, we are dedicated to providing you with the highest quality inline skating gear and accessories to enhance your skating experience.\u003c/p\u003e",
+            "content_mobile": "\u003cp\u003eWelcome to flyingeagleskate.com, your premier destination for FlyingEagleSkate products! As an authorized dealer of FlyingEagleSkate, we are dedicated to providing you with the highest quality inline skating gear and accessories to enhance your skating experience.\u003c/p\u003e",
+            "size": {
+              "@media (--mobile)": {
+                "width": "100%"
+              },
+              "height": "auto",
+              "width": "100%"
+            },
+            "text_align": "left"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17816674374353596408",
+        "1781667437435ba7b9d1",
+        "1781667437435b6c3bc7"
+      ],
+      "name": "t:sections.rich_text.presets.presets_0.name"
+    },
+    "17816674635855ee2b31": {
+      "type": "video",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "14px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "14px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "28px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "flex-start",
+          "row-gap": "28px"
+        },
+        "size": {
+          "@media (--mobile)": {
+            "height": "auto",
+            "width": "100%"
+          },
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "30px",
+            "padding-block-start": "0px",
+            "padding-inline-end": "0px",
+            "padding-inline-start": "0px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "0px",
+          "padding-inline-end": "100px",
+          "padding-inline-start": "100px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "178166746358506fc995": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Video",
+            "text_align": "center",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "disabled": true,
+          "blocks": {}
+        },
+        "1781667463585bfc3efc": {
+          "type": "description",
+          "settings": {
+            "content": "A short description of the video.",
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "0px"
+            },
+            "text_align": "center",
+            "text_tag": "p",
+            "typography": "body3"
+          },
+          "disabled": true,
+          "blocks": {}
+        },
+        "1781667463585d6617c7": {
+          "type": "video/video",
+          "settings": {
+            "poster_image": null,
+            "size": {
+              "@media (--mobile)": {
+                "width": "95%"
+              },
+              "height": "auto",
+              "width": "25%"
+            },
+            "spacing": {
+              "@media (--mobile)": {
+                "padding-block-end": "0px",
+                "padding-block-start": "0px",
+                "padding-inline-end": "0px",
+                "padding-inline-start": "0px"
+              },
+              "padding-block-end": "0px",
+              "padding-block-start": "0px",
+              "padding-inline-end": "0px",
+              "padding-inline-start": "0px"
+            },
+            "video_external_media": "https://youtu.be/gwHS7l2VOVY",
+            "youtube_simple_style": false
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "178166746358506fc995",
+        "1781667463585d6617c7",
+        "1781667463585bfc3efc"
+      ],
+      "name": "t:sections.video.presets.presets_0.name"
+    },
+    "17816675394413923d77": {
+      "type": "text-columns-with-image",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "center",
+          "column-gap": "0px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "30px"
+        },
+        "show_card_background": "hidden",
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "0px",
+            "padding-block-start": "0px",
+            "padding-inline-end": "0px",
+            "padding-inline-start": "0px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "0px",
+          "padding-inline-end": "0px",
+          "padding-inline-start": "0px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "1781667539442422ca7e": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Our Mission",
+            "text_align": "left",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "disabled": true,
+          "blocks": {}
+        },
+        "178166753944249f63e6": {
+          "type": "$view-more",
+          "settings": {},
+          "disabled": true,
+          "blocks": {}
+        },
+        "17816675394429332963": {
+          "type": "$card-group",
+          "settings": {
+            "desktop_columns": "1",
+            "image_width": "100%"
+          },
+          "blocks": {
+            "17816675394426d459da": {
+              "type": "$card",
+              "settings": {
+                "button_text": "",
+                "layout": {
+                  "@media (--mobile)": {
+                    "column-gap": "8px",
+                    "row-gap": "8px"
+                  },
+                  "align-items": "flex-start",
+                  "column-gap": "16px",
+                  "flex-direction": "column",
+                  "flex-wrap": "nowrap",
+                  "justify-content": "flex-start",
+                  "row-gap": "16px"
+                }
+              },
+              "blocks": {
+                "178166753944238f79c9": {
+                  "type": "$text",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "1781667539442957c702": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/22.webp"
+                  },
+                  "blocks": {}
+                },
+                "1781667539442cc56750": {
+                  "type": "$title",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781667539442957c702",
+                "1781667539442cc56750",
+                "178166753944238f79c9"
+              ]
+            }
+          },
+          "block_order": [
+            "17816675394426d459da"
+          ]
+        }
+      },
+      "block_order": [
+        "1781667539442422ca7e",
+        "17816675394429332963",
+        "178166753944249f63e6"
+      ],
+      "name": "t:sections.text_columns_with_image.presets.presets_0.name"
+    },
+    "178166776523877c3fb7": {
+      "type": "rich-text",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "14px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "14px"
+          },
+          "align-items": "center",
+          "column-gap": "28px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "10px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "20px",
+          "padding-block-start": "50px",
+          "padding-inline-end": "100px",
+          "padding-inline-start": "100px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17816677652387eefbbd": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "text": "Our Mission",
+            "text_align": "left",
+            "text_align_mobile": "left",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        },
+        "17816677652389790472": {
+          "type": "button-group",
+          "settings": {
+            "layout": {
+              "align-items": "center",
+              "column-gap": "14px",
+              "flex-direction": "row",
+              "flex-wrap": "nowrap",
+              "justify-content": "center",
+              "row-gap": "14px"
+            },
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "8px"
+            }
+          },
+          "disabled": true,
+          "blocks": {
+            "17816677652391bae023": {
+              "type": "button",
+              "settings": {
+                "style": "secondary",
+                "text": "Shop this",
+                "typography": "body2"
+              },
+              "blocks": {}
+            },
+            "1781667765239790a5d3": {
+              "type": "button",
+              "settings": {
+                "style": "primary",
+                "text": "Shop all",
+                "typography": "body2"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "17816677652391bae023",
+            "1781667765239790a5d3"
+          ]
+        },
+        "1781667765238a78aa01": {
+          "type": "rich-text",
+          "settings": {
+            "content": "\u003cp\u003eOur mission is to inspire and support skaters of all levels by offering top-notch products, exceptional customer service, and a passion for the sport. Whether you're a beginner taking your first steps on skates or an experienced skater pushing the limits, we are here to ensure you have the best equipment to achieve your goals.\u003c/p\u003e",
+            "content_mobile": "\u003cp\u003eOur mission is to inspire and support skaters of all levels by offering top-notch products, exceptional customer service, and a passion for the sport. Whether you're a beginner taking your first steps on skates or an experienced skater pushing the limits, we are here to ensure you have the best equipment to achieve your goals.\u003c/p\u003e",
+            "text_align": "left"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17816677652387eefbbd",
+        "1781667765238a78aa01",
+        "17816677652389790472"
+      ],
+      "name": "t:sections.rich_text.presets.presets_0.name"
+    },
+    "1781674342328fcbcff8": {
+      "type": "rich-text",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "14px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "14px"
+          },
+          "align-items": "center",
+          "column-gap": "28px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "10px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "20px",
+          "padding-block-start": "20px",
+          "padding-inline-end": "100px",
+          "padding-inline-start": "100px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "178167434232970f9d89": {
+          "type": "button-group",
+          "settings": {
+            "layout": {
+              "align-items": "center",
+              "column-gap": "14px",
+              "flex-direction": "row",
+              "flex-wrap": "nowrap",
+              "justify-content": "center",
+              "row-gap": "14px"
+            },
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "8px"
+            }
+          },
+          "disabled": true,
+          "blocks": {
+            "17816743423297eee4b4": {
+              "type": "button",
+              "settings": {
+                "style": "secondary",
+                "text": "Shop this",
+                "typography": "body2"
+              },
+              "blocks": {}
+            },
+            "1781674342329c036bcf": {
+              "type": "button",
+              "settings": {
+                "style": "primary",
+                "text": "Shop all",
+                "typography": "body2"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "17816743423297eee4b4",
+            "1781674342329c036bcf"
+          ]
+        },
+        "1781674342329dda7e09": {
+          "type": "rich-text",
+          "settings": {
+            "content": "\u003cp\u003eAuthorized Dealer: As an FlyingEagleSkate dealer, we guarantee that every product we sell is authentic and meets the high standards set by FlyingEagleSkate.\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003e\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003eWide Selection: We offer a comprehensive range of FlyingEagleSkate products, from inline skates to protective gear and accessories. Our inventory is constantly updated to include the latest models and innovations.\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003e\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003eExpertise: Our team consists of passionate skaters who have extensive knowledge about the products we sell. We understand the needs of skaters and are always ready to provide personalized advice and recommendations.\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003e\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003eCustomer-Centric Approach: Your satisfaction is our top priority. We are committed to providing an exceptional shopping experience, from the moment you visit our website to the moment you receive your order. Our customer support team is always available to assist with any questions or concerns.\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003e\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003eQuality and Innovation\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003eFlyingEagleSkate is known for its commitment to quality and innovation. By partnering with them, we ensure that you have access to cutting-edge technology and design in the world of inline skating. Each product is crafted with precision and tested rigorously to meet the demands of skaters worldwide. \u0026nbsp;\u0026nbsp;\u003c/p\u003e",
+            "content_mobile": "\u003cp\u003eAuthorized Dealer: As an FlyingEagleSkate dealer, we guarantee that every product we sell is authentic and meets the high standards set by FlyingEagleSkate.\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003e\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003eWide Selection: We offer a comprehensive range of FlyingEagleSkate products, from inline skates to protective gear and accessories. Our inventory is constantly updated to include the latest models and innovations.\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003e\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003eExpertise: Our team consists of passionate skaters who have extensive knowledge about the products we sell. We understand the needs of skaters and are always ready to provide personalized advice and recommendations.\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003e\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003eCustomer-Centric Approach: Your satisfaction is our top priority. We are committed to providing an exceptional shopping experience, from the moment you visit our website to the moment you receive your order. Our customer support team is always available to assist with any questions or concerns.\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003e\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003eQuality and Innovation\u003cbr data-sanitized-data-mce-fragment=\"1\"\u003eFlyingEagleSkate is known for its commitment to quality and innovation. By partnering with them, we ensure that you have access to cutting-edge technology and design in the world of inline skating. Each product is crafted with precision and tested rigorously to meet the demands of skaters worldwide. \u0026nbsp;\u0026nbsp;\u003c/p\u003e",
+            "text_align": "left"
+          },
+          "blocks": {}
+        },
+        "1781674342329eb84e33": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "text": "Why Choose Us?",
+            "text_align": "left",
+            "text_align_mobile": "left",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1781674342329eb84e33",
+        "1781674342329dda7e09",
+        "178167434232970f9d89"
+      ],
+      "name": "t:sections.rich_text.presets.presets_0.name"
+    },
+    "17816744616406722872": {
+      "type": "text-columns-with-image",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "center",
+          "column-gap": "0px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "30px"
+        },
+        "show_card_background": "hidden",
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "0px",
+            "padding-block-start": "0px",
+            "padding-inline-end": "0px",
+            "padding-inline-start": "0px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "0px",
+          "padding-inline-end": "0px",
+          "padding-inline-start": "0px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "178167446164165d1be4": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Our Mission",
+            "text_align": "left",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "disabled": true,
+          "blocks": {}
+        },
+        "17816744616418cfca85": {
+          "type": "$view-more",
+          "settings": {},
+          "disabled": true,
+          "blocks": {}
+        },
+        "1781674461641a032b3b": {
+          "type": "$card-group",
+          "settings": {
+            "desktop_columns": "1",
+            "image_width": "100%"
+          },
+          "blocks": {
+            "1781674461641ebb88b7": {
+              "type": "$card",
+              "settings": {
+                "button_text": "",
+                "layout": {
+                  "@media (--mobile)": {
+                    "column-gap": "8px",
+                    "row-gap": "8px"
+                  },
+                  "align-items": "flex-start",
+                  "column-gap": "16px",
+                  "flex-direction": "column",
+                  "flex-wrap": "nowrap",
+                  "justify-content": "flex-start",
+                  "row-gap": "16px"
+                }
+              },
+              "blocks": {
+                "178167446164141d27d7": {
+                  "type": "$title",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "178167446164167f3fc7": {
+                  "type": "$text",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "1781674461641c2d60af": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/2_77ee120f-971e-406b-b89f-c47d85debfc0.webp"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781674461641c2d60af",
+                "178167446164141d27d7",
+                "178167446164167f3fc7"
+              ]
+            }
+          },
+          "block_order": [
+            "1781674461641ebb88b7"
+          ]
+        }
+      },
+      "block_order": [
+        "178167446164165d1be4",
+        "1781674461641a032b3b",
+        "17816744616418cfca85"
+      ],
+      "name": "t:sections.text_columns_with_image.presets.presets_0.name"
+    },
+    "1781674508720752215f": {
+      "type": "rich-text",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "14px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "14px"
+          },
+          "align-items": "center",
+          "column-gap": "28px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "10px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "20px",
+          "padding-block-start": "20px",
+          "padding-inline-end": "100px",
+          "padding-inline-start": "100px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17816745087210528615": {
+          "type": "rich-text",
+          "settings": {
+            "content": "\u003cp\u003eWe promise to deliver only the best to our customers. When you shop with flyingeagleskate.com, you can trust that you are getting genuine FlyingEagleSkate products backed by our dedication to excellence. We are here to support your skating journey, every step of the way.\u003c/p\u003e",
+            "content_mobile": "\u003cp\u003eWe promise to deliver only the best to our customers. When you shop with flyingeagleskate.com, you can trust that you are getting genuine FlyingEagleSkate products backed by our dedication to excellence. We are here to support your skating journey, every step of the way.\u003c/p\u003e",
+            "text_align": "left"
+          },
+          "blocks": {}
+        },
+        "1781674508721485ff8b": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "text": "Our Promise",
+            "text_align": "left",
+            "text_align_mobile": "left",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        },
+        "1781674508721ffb66ff": {
+          "type": "button-group",
+          "settings": {
+            "layout": {
+              "align-items": "center",
+              "column-gap": "14px",
+              "flex-direction": "row",
+              "flex-wrap": "nowrap",
+              "justify-content": "center",
+              "row-gap": "14px"
+            },
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "8px"
+            }
+          },
+          "disabled": true,
+          "blocks": {
+            "178167450872164524ef": {
+              "type": "button",
+              "settings": {
+                "style": "primary",
+                "text": "Shop all",
+                "typography": "body2"
+              },
+              "blocks": {}
+            },
+            "1781674508721e1e3112": {
+              "type": "button",
+              "settings": {
+                "style": "secondary",
+                "text": "Shop this",
+                "typography": "body2"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "1781674508721e1e3112",
+            "178167450872164524ef"
+          ]
+        }
+      },
+      "block_order": [
+        "1781674508721485ff8b",
+        "17816745087210528615",
+        "1781674508721ffb66ff"
+      ],
+      "name": "t:sections.rich_text.presets.presets_0.name"
+    },
+    "17816745440885a557e0": {
+      "type": "text-columns-with-image",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "center",
+          "column-gap": "0px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "30px"
+        },
+        "show_card_background": "hidden",
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "0px",
+            "padding-block-start": "0px",
+            "padding-inline-end": "0px",
+            "padding-inline-start": "0px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "0px",
+          "padding-inline-end": "0px",
+          "padding-inline-start": "0px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17816745440886657a00": {
+          "type": "$card-group",
+          "settings": {
+            "desktop_columns": "1",
+            "image_width": "100%"
+          },
+          "blocks": {
+            "17816745440881752d4a": {
+              "type": "$card",
+              "settings": {
+                "button_text": "",
+                "layout": {
+                  "@media (--mobile)": {
+                    "column-gap": "8px",
+                    "row-gap": "8px"
+                  },
+                  "align-items": "flex-start",
+                  "column-gap": "16px",
+                  "flex-direction": "column",
+                  "flex-wrap": "nowrap",
+                  "justify-content": "flex-start",
+                  "row-gap": "16px"
+                }
+              },
+              "blocks": {
+                "1781674544088544e67b": {
+                  "type": "$title",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "178167454408880acb3d": {
+                  "type": "$text",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "178167454408890e6347": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/1.webp"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "178167454408890e6347",
+                "1781674544088544e67b",
+                "178167454408880acb3d"
+              ]
+            }
+          },
+          "block_order": [
+            "17816745440881752d4a"
+          ]
+        },
+        "1781674544088dff7d7a": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Our Mission",
+            "text_align": "left",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "disabled": true,
+          "blocks": {}
+        },
+        "1781674544088ebf2255": {
+          "type": "$view-more",
+          "settings": {},
+          "disabled": true,
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1781674544088dff7d7a",
+        "17816745440886657a00",
+        "1781674544088ebf2255"
+      ],
+      "name": "t:sections.text_columns_with_image.presets.presets_0.name"
+    },
+    "1781746833304a105720": {
+      "type": "rich-text",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "14px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "14px"
+          },
+          "align-items": "center",
+          "column-gap": "28px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "10px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "20px",
+          "padding-block-start": "20px",
+          "padding-inline-end": "100px",
+          "padding-inline-start": "100px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "178174683330575da5c7": {
+          "type": "button-group",
+          "settings": {
+            "layout": {
+              "align-items": "center",
+              "column-gap": "14px",
+              "flex-direction": "row",
+              "flex-wrap": "nowrap",
+              "justify-content": "center",
+              "row-gap": "14px"
+            },
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "8px"
+            }
+          },
+          "disabled": true,
+          "blocks": {
+            "1781746833305f1f33fc": {
+              "type": "button",
+              "settings": {
+                "style": "secondary",
+                "text": "Shop this",
+                "typography": "body2"
+              },
+              "blocks": {}
+            },
+            "1781746833305f3c637a": {
+              "type": "button",
+              "settings": {
+                "style": "primary",
+                "text": "Shop all",
+                "typography": "body2"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "1781746833305f1f33fc",
+            "1781746833305f3c637a"
+          ]
+        },
+        "1781746833305990e2aa": {
+          "type": "rich-text",
+          "settings": {
+            "content": "Working Time :(9:00 AM - 11:30 PM GMT + 8)\u003cbr\u003eEmail:\u0026nbsp;\u0026nbsp;\u003cstrong\u003esupport@flyingeagleskate.com\u003c/strong\u003e\u0026nbsp;(After-sales Support)",
+            "content_mobile": "\u003cp\u003eWorking Time :(9:00 AM - 11:30 PM GMT + 8)\u003cbr\u003eEmail:\u0026nbsp;\u0026nbsp;\u003cstrong\u003esupport@flyingeagleskate.com\u003c/strong\u003e\u0026nbsp;(After-sales Support)\u003c/p\u003e",
+            "text_align": "left"
+          },
+          "blocks": {}
+        },
+        "1781746833305cfd3e51": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "text": "Contact Us",
+            "text_align": "left",
+            "text_align_mobile": "left",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1781746833305cfd3e51",
+        "1781746833305990e2aa",
+        "178174683330575da5c7"
+      ],
+      "custom_css": [],
+      "name": "t:sections.rich_text.presets.presets_0.name"
+    },
+    "main-page": {
+      "type": "main-page",
+      "settings": {
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "40px",
+            "padding-left": "0",
+            "padding-right": "0",
+            "padding-top": "40px"
+          },
+          "padding-bottom": "80px",
+          "padding-left": "210px",
+          "padding-right": "210px",
+          "padding-top": "80px"
+        }
+      },
+      "disabled": true,
+      "blocks": {}
+    }
+  },
+  "order": [
+    "main-page",
+    "1781667437435abb508c",
+    "17816674635855ee2b31",
+    "178166776523877c3fb7",
+    "17816675394413923d77",
+    "1781674342328fcbcff8",
+    "17816744616406722872",
+    "1781674508720752215f",
+    "17816745440885a557e0",
+    "1781746833304a105720",
+    "175878268191223cf486",
+    "17587828551248944846",
+    "17588682962966cdbaff",
+    "17588682740718e279fc"
+  ]
+}

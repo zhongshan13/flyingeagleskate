@@ -1,0 +1,879 @@
+{
+  "sections": {
+    "175878268191223cf486": {
+      "type": "shopline://apps/高阶组件库/sections/carousel-images-with-text/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "autoplay": false,
+        "autoplay_speed": 3,
+        "best_mobile_style": false,
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 16,
+        "body_pc_font_size": 16,
+        "btn_background": "#111111",
+        "btn_border_color": "#111111",
+        "btn_border_opacity": 100,
+        "btn_border_radius": 0,
+        "btn_border_thickness": 1,
+        "btn_font_color": "#FFFFFF",
+        "btn_font_family": "Abhaya Libre",
+        "btn_hover_animation": "1",
+        "btn_letter_spacing": 0,
+        "btn_line_height": 1.6,
+        "btn_m_font_size": 12,
+        "btn_pc_font_size": 13,
+        "btn_shadow_blur": 5,
+        "btn_shadow_color": "#000000",
+        "btn_shadow_offset_x": 0,
+        "btn_shadow_offset_y": 4,
+        "btn_shadow_opacity": 0,
+        "btn_style": "primary",
+        "button_text": "",
+        "col": 4,
+        "container_bg_color": "#eeede8",
+        "container_config": {
+          "mobile": {
+            "bottom": 40,
+            "left": 20,
+            "right": 20,
+            "top": 40
+          },
+          "pc": {
+            "bottom": 60,
+            "left": 40,
+            "right": 40,
+            "top": 60
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1420,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_ratio": "0.75",
+        "image_shadow_blur": 5,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 0,
+        "link": "",
+        "mobile_paginate_style": "touch",
+        "paginate_style": "tip_arrow",
+        "show_divider": false,
+        "sub_title": "impove",
+        "sub_title_font_color": "#000000",
+        "sub_title_font_family": "Abhaya Libre",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1,
+        "sub_title_m_font_size": 20,
+        "sub_title_pc_font_size": 20,
+        "text": "A sheet is more than just a layer of fabric—it’s the silent centerpiece of your bedroom, the first thing you touch when you crawl into bed, and the backdrop to your most relaxed moments. At [Brand Name], we redefine what a sheet can be: not just utilitarian, but an extension of your style, a feast for the senses, and a daily dose of joy.",
+        "title": "Bedding",
+        "title_font_color": "#000000",
+        "title_font_family": "Abhaya Libre:800",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 32
+      },
+      "disabled": true,
+      "blocks": {
+        "17587826819143c62642": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景_7188280228308862117.png",
+            "link": "",
+            "title": "Duvet Sets"
+          },
+          "blocks": {}
+        },
+        "1758782681914a78916f": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景2_7188285005184899581.png",
+            "link": "",
+            "title": "Comforters"
+          },
+          "blocks": {}
+        },
+        "1758782681914acb7049": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景3_7188287289016984592.png",
+            "link": "",
+            "title": "Quilts \u0026 Coverlets"
+          },
+          "blocks": {}
+        },
+        "1758782681914bdbdd88": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景1_7188283871598759811.png",
+            "link": "",
+            "title": "Bed Blankets"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17587826819143c62642",
+        "1758782681914bdbdd88",
+        "1758782681914a78916f",
+        "1758782681914acb7049"
+      ],
+      "name": "t:sections.carousel-images-with-text.presets_0.name"
+    },
+    "17587828551248944846": {
+      "type": "shopline://apps/高阶组件库/sections/gallery/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "bg_color": "",
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 14,
+        "body_pc_font_size": 16,
+        "container_bg_color_gradient": "",
+        "container_config": {
+          "mobile": {
+            "bottom": 20,
+            "left": 20,
+            "right": 20,
+            "top": 20
+          },
+          "pc": {
+            "bottom": 60,
+            "left": 20,
+            "right": 20,
+            "top": 60
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1420,
+        "desc": "A sheet is more than just a layer of fabric—it’s the silent centerpiece of your bedroom, the first thing you touch when you crawl into bed, and the backdrop to your most relaxed moments. At [Brand Name], we redefine what a sheet can be: not just utilitarian, but an extension of your style, a feast for the senses, and a daily dose of joy.",
+        "desc_width": 100,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_gap": 40,
+        "image_round": 20,
+        "image_shadow_blur": 10,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 25,
+        "is_full_screen": false,
+        "is_hover_scale": true,
+        "is_mobile_scroll": false,
+        "is_show_navigation_button": false,
+        "m_cols": 2,
+        "mb_image_gap": 10,
+        "mb_img_height": 332,
+        "mb_show": true,
+        "pc_img_height": 332,
+        "pc_show": true,
+        "slider_color": "#111111",
+        "sub_title_font_color": "#ffffff",
+        "sub_title_font_family": "Abhaya Libre",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1.2,
+        "sub_title_m_font_size": 18,
+        "sub_title_pc_font_size": 20,
+        "text_align": "bottomRight",
+        "text_show_type": "hover",
+        "title": "Bedding",
+        "title_align": "left",
+        "title_font_color": "#000000",
+        "title_font_family": "Abhaya Libre:800",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 32
+      },
+      "disabled": true,
+      "blocks": {
+        "17587828551260aafd40": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products. Add images for emphasis.",
+            "image": {},
+            "link": "",
+            "mask_opacity": 20,
+            "title": "The title"
+          },
+          "blocks": {}
+        },
+        "17587828551266051593": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products. Add images for emphasis.",
+            "image": {},
+            "link": "",
+            "mask_opacity": 20,
+            "title": "The title"
+          },
+          "blocks": {}
+        },
+        "1758782855126b07e1ca": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products. Add images for emphasis.",
+            "image": {},
+            "link": "",
+            "mask_opacity": 20,
+            "title": "The title"
+          },
+          "blocks": {}
+        },
+        "1758782855126b9c009e": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景_7188280228308862117.png",
+            "link": "",
+            "mask_opacity": 0,
+            "title": "Duvet Sets"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1758782855126b9c009e",
+        "17587828551260aafd40",
+        "17587828551266051593",
+        "1758782855126b07e1ca"
+      ],
+      "name": "t:sections.gallery.name"
+    },
+    "17588682740718e279fc": {
+      "type": "featured-collection",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "60px",
+          "padding-top": "60px"
+        }
+      },
+      "disabled": true,
+      "blocks": {
+        "1758868274073a6c7a49": {
+          "type": "$tabs",
+          "settings": {
+            "desktop_columns": 4
+          },
+          "blocks": {
+            "175886827407346d73fc": {
+              "type": "$collection",
+              "settings": {
+                "tab_title": ""
+              },
+              "disabled": true,
+              "blocks": {
+                "1758868274073cb03057": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "17588682740731f783a4": {
+                      "type": "product-image",
+                      "settings": {},
+                      "blocks": {
+                        "175886827407314f8d51": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "175886827407330ec8e9": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "175886827407330ec8e9"
+                          ]
+                        },
+                        "1758868274073ad158b8": {
+                          "type": "product-card/_layer",
+                          "settings": {},
+                          "blocks": {
+                            "1758868274073891baea": {
+                              "type": "product-card/_discount-tag",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758868274073891baea"
+                          ]
+                        }
+                      },
+                      "block_order": [
+                        "1758868274073ad158b8",
+                        "175886827407314f8d51"
+                      ]
+                    },
+                    "1758868274073dba3c2b": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "1758868274074863a9ce": {
+                          "type": "product-card/_description",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074ca9298a": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074f5d0b15": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074f969505": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "1758868274074f5d0b15",
+                        "1758868274074f969505",
+                        "1758868274074863a9ce",
+                        "1758868274074ca9298a"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "17588682740731f783a4",
+                    "1758868274073dba3c2b"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758868274073cb03057"
+              ]
+            },
+            "17588682740735dc9554": {
+              "type": "$collection",
+              "settings": {
+                "collection": "12271768315700277458441755"
+              },
+              "blocks": {
+                "1758868274073a289781": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "17588682740736833a7f": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "17588682740730ace9f5": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "17588682740736b87abd": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274073956bed2": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "disabled": true,
+                          "blocks": {}
+                        },
+                        "1758868274073e292881": {
+                          "type": "product-card/_description",
+                          "settings": {},
+                          "disabled": true,
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "17588682740730ace9f5",
+                        "17588682740736b87abd",
+                        "1758868274073e292881",
+                        "1758868274073956bed2"
+                      ]
+                    },
+                    "17588682740736935eff": {
+                      "type": "product-image",
+                      "settings": {},
+                      "blocks": {
+                        "1758868274073adf5d1a": {
+                          "type": "product-card/_layer",
+                          "settings": {},
+                          "blocks": {
+                            "17588682740732e6f1d4": {
+                              "type": "product-card/_discount-tag",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "17588682740732e6f1d4"
+                          ]
+                        },
+                        "1758868274073fd7549b": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "1758868274073320ebed": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758868274073320ebed"
+                          ]
+                        }
+                      },
+                      "block_order": [
+                        "1758868274073adf5d1a",
+                        "1758868274073fd7549b"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "17588682740736935eff",
+                    "17588682740736833a7f"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758868274073a289781"
+              ]
+            },
+            "1758868274073f2a4a4c": {
+              "type": "$collection",
+              "settings": {
+                "tab_title": ""
+              },
+              "disabled": true,
+              "blocks": {
+                "1758868274074bd8451c": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "175886827407435e0f23": {
+                      "type": "product-image",
+                      "settings": {},
+                      "blocks": {
+                        "1758868274074e010503": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "17588682740743e04629": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "17588682740743e04629"
+                          ]
+                        },
+                        "1758868274074f624bfb": {
+                          "type": "product-card/_layer",
+                          "settings": {},
+                          "blocks": {
+                            "1758868274074ab783b9": {
+                              "type": "product-card/_discount-tag",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758868274074ab783b9"
+                          ]
+                        }
+                      },
+                      "block_order": [
+                        "1758868274074f624bfb",
+                        "1758868274074e010503"
+                      ]
+                    },
+                    "17588682740747f189d6": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "17588682740741333213": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "175886827407475799f5": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "175886827407492e109d": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074cb7f248": {
+                          "type": "product-card/_description",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "175886827407492e109d",
+                        "175886827407475799f5",
+                        "1758868274074cb7f248",
+                        "17588682740741333213"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "175886827407435e0f23",
+                    "17588682740747f189d6"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758868274074bd8451c"
+              ]
+            }
+          },
+          "block_order": [
+            "17588682740735dc9554",
+            "175886827407346d73fc",
+            "1758868274073f2a4a4c"
+          ]
+        },
+        "1758868274073e884343": {
+          "type": "heading",
+          "settings": {
+            "text": "More to Explore",
+            "text_align": "left"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1758868274073e884343",
+        "1758868274073a6c7a49"
+      ],
+      "name": "t:sections.featured_collection.presets.presets_0.name"
+    },
+    "17588682962966cdbaff": {
+      "type": "blog",
+      "settings": {
+        "blog": "68d4a8cecca4f335f5792b44",
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "60px",
+          "padding-top": "60px"
+        }
+      },
+      "disabled": true,
+      "blocks": {
+        "1758868296297043ab2e": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Blog",
+            "text_align": "left",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        },
+        "175886829629737d484e": {
+          "type": "$articles",
+          "settings": {
+            "desktop_columns": "4",
+            "limit": 4
+          },
+          "blocks": {
+            "17588682962979804724": {
+              "type": "article/card",
+              "settings": {},
+              "blocks": {
+                "175886829629752cd1e7": {
+                  "type": "article/_info",
+                  "settings": {},
+                  "blocks": {
+                    "17588682962972c7733c": {
+                      "type": "article/_excerpt",
+                      "settings": {},
+                      "blocks": {}
+                    },
+                    "1758868296297b995a44": {
+                      "type": "article/_title",
+                      "settings": {},
+                      "blocks": {}
+                    },
+                    "1758868296297c809ea2": {
+                      "type": "article/_date-author",
+                      "settings": {
+                        "show_author": false,
+                        "show_date": false
+                      },
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "1758868296297b995a44",
+                    "1758868296297c809ea2",
+                    "17588682962972c7733c"
+                  ]
+                },
+                "1758868296297ab5882a": {
+                  "type": "article/_cover",
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1758868296297ab5882a",
+                "175886829629752cd1e7"
+              ]
+            }
+          },
+          "block_order": [
+            "17588682962979804724"
+          ]
+        }
+      },
+      "block_order": [
+        "1758868296297043ab2e",
+        "175886829629737d484e"
+      ],
+      "name": "t:sections.blog.presets.presets_0.name"
+    },
+    "1781748042050ccccd3d": {
+      "type": "rich-text",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "14px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "14px"
+          },
+          "align-items": "center",
+          "column-gap": "28px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "28px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-left": "20px",
+            "padding-right": "20px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "100px",
+          "padding-left": "30px",
+          "padding-right": "30px",
+          "padding-top": "100px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17817480420524d97bef": {
+          "type": "rich-text",
+          "settings": {
+            "content": "\u003cp\u003e\u003cstrong\u003ePrivacy Policy\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003ePRIVACY STATEMENT\u003c/strong\u003e\u003cstrong\u003e\u003cbr\u003e\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eWe take your privacy seriously and this privacy statement explains how\u0026nbsp;\u003ca href=\"https://flyingeagleskate.com/\"\u003e\u003cu\u003ehttps://flyingeagleskate.com/\u003c/u\u003e\u003c/a\u003e\u0026nbsp;(collectively, “we,” “us,” or “our”) collect, use, share and process your information.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eCollection and Use of Personal Data\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003ePersonal data is information that can be used to directly or indirectly identify you. Personal data also includes anonymous data that is linked to information that can be used to directly or indirectly identify you. Personal data does not include data that has been irreversibly anonymized or aggregated so that it can no longer enable us, whether in combination with other information or otherwise, to identify you.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003ePromoting safety and security\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eWe abide by the principles of legality, legitimacy, and transparency, use, and process the least data within a limited scope of purpose, and take technical and administrative measures to protect the security of the data. We use personal data to help verify accounts and user activity, as well as to promote safety and security, such as by monitoring fraud and investigating suspicious or potentially illegal activity or violations of our terms or policies. Such processing is based on our legitimate interest in helping ensure the safety of our products and services.\u003c/p\u003e\n\u003cp\u003eHere is a description of the types of personal data we may collect and how we may use it:\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eWhat Personal Data We Collect\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eⅰ. Data you provide:\u0026nbsp;\u003c/p\u003e\n\u003cp\u003eWe collect the personal data you provide when you use our products and services or otherwise interact with us, such as when you create an account,\u0026nbsp;contact us, participate in an online survey, use our online help or online chat tool. If you make a purchase, we collect personal data in connection with the purchase. This data includes your payment data, such as your credit or debit card number and other card information, and other account and authentication information, as well as billing, shipping, and contact details.\u003c/p\u003e\n\u003cp\u003eⅱ. Data about use of our services and products:\u003c/p\u003e\n\u003cp\u003eWhen you visit our website/application, we may collect data about the type of device you use, your device's unique identifier, the IP address of your device, your operating system, the type of Internet browser that you use, usage information, diagnostic information, and location information from or about the computers, phones, or other devices on which you install or access our products or services. Where available, our services may use GPS, your IP address, and other technologies to determine a device's approximate location to allow us to improve our products and services.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eHow We Use Your Personal Data\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eGenerally speaking, we use personal data to provide, improve, and develop our products and services, to communicate with you, to offer you targeted advertisements and services, and to protect us and our customers.\u003c/p\u003e\n\u003cp\u003eⅰ. Providing, improving, and developing our products and services:\u003c/p\u003e\n\u003cp\u003eWe use personal data to help us provide, improve, and develop our products, services, and advertising. This includes using personal data for purposes such as data analysis, research, and audits. Such processing is based on our legitimate interest in offering you products and services and for business continuity. If you enter a contest, or other promotion, we may use the personal data you provide to administer those programs. Some of these activities have additional rules, which may contain further data about how we use personal data, so we encourage you to read those rules carefully before participating.\u003c/p\u003e\n\u003cp\u003eⅱ. Communicating with you:\u003c/p\u003e\n\u003cp\u003eSubject to your prior express consent, we may use personal data to send you marketing communications in relation to our own products and services, communicate with you about your account or transactions, and inform you about our policies and terms. If you no longer wish to receive email communications for marketing purposes, please\u0026nbsp;contact us to opt-out. We also may use your data to process and respond to your requests when you\u0026nbsp;contact us. Subject to your prior express consent, we may share your personal data with third party partners who may send you marketing communications in relation to their products and services. Subject to your prior express consent, we may use personal data to personalize your experience with our products and services and on third-party websites and applications and to determine the effectiveness of our promotional campaigns.\u003c/p\u003e\n\u003cp\u003eNOTE:\u0026nbsp;For any of the uses of your data described above that require your prior express consent, note that you may withdraw your consent by\u0026nbsp;contacting us.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eDefinition of \"Cookies\"\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eCookies are small pieces of text used to store information on web browsers. Cookies are widely used to store and receive identifiers and other information on computers, phones, and other devices. We also use other technologies, including data we store on your web browser or device, identifiers associated with your device, and other software, for similar purposes. In this Cookie Statement, we refer to all of these technologies as \"cookies.\"\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eUse of Cookies\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eWe use cookies to provide, protect, and improve our products and services, such as by personalizing content, offering and measuring advertisements, understanding user behavior, and providing a safer experience. Please note that the specific cookies we may use vary depending on the specific websites and services you use.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eDisclosure of Personal Data\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eWe make certain personal data available to strategic partners that work with us to provide our products and services or help us market to customers. Personal data will only be shared by us with these companies in order to provide or improve our products, services, and advertising; it will not be shared with third parties for their own marketing purposes without your prior express consent.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eData Disclosure or Storage, Transfer, and Processing\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eⅰ. Fulfilment of legal obligations:\u003c/p\u003e\n\u003cp\u003eDue to the mandatory laws of the European Economic Area or the country in which the user lives, certain legal acts exist or have occurred and certain legal obligations need to be fulfilled. Treatment of personal data of EEA residents ---As described below, if you reside within the European Economic Area (EEA), our processing of your personal data will be legitimized: Whenever we require your consent for the processing of your personal data such processing will be justified pursuant to Article 6(1) of the General Data Protection Regulation (EU) (\"GDPR\").\u003c/p\u003e\n\u003cp\u003eⅱ. For the purpose of reasonable implementation or application of this article:\u003c/p\u003e\n\u003cp\u003eWe may share personal data with all our-affiliated companies. In the event of a merger, reorganization, acquisition, joint venture, assignment, spin-off, transfer, or sale or disposition of all or any portion of our business, including in connection with any bankruptcy or similar proceedings, we may transfer any and all personal data to the relevant third party.\u0026nbsp; We may also disclose personal data if we determine in good faith that disclosure is reasonably necessary to protect our rights and pursue available remedies, enforce our terms and conditions, investigate fraud, or protect our operations or users.\u003c/p\u003e\n\u003cp\u003eⅲ. Legal Compliance and Security or Protect Other Rights\u003c/p\u003e\n\u003cp\u003eIt may be necessary—by law, legal process, litigation, and/or requests from public and governmental authorities within or outside your country of residence—for us to disclose personal data. We may also disclose personal data if we determine that for purposes of national security, law enforcement, or other issues of public importance, disclosure is necessary or appropriate.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eYour Rights\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eWe take reasonable steps to ensure that your personal data is accurate, complete, and up to date. You have the right to access, correct, or delete the personal data that we collect. You are also entitled to restrict or object, at any time, to the further processing of your personal data. You have the right to receive your personal data in a structured and standard format. You may lodge a complaint with the competent data protection authority regarding the processing of your personal data.\u0026nbsp; To protect the privacy and the security of your personal data, we may request data from you to enable us to confirm your identity and right to access such data, as well as to search for and provide you with the personal data we maintain. There are instances where applicable laws or regulatory requirements allow or require us to refuse to provide or delete some or all of the personal data that we maintain. You may\u0026nbsp;contact us\u0026nbsp;to exercise your rights. We will respond to your request in a reasonable timeframe, and in any event in less than 30 days.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eThird-Party Websites and Services\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eWhen a customer operates a link to a third-party website that has a relationship with us, we do not assume any obligation or responsibility for such policy because of the third party's privacy policy. Our website, products, and services may contain links to or the ability for you to access third-party websites, products, and services. We are not responsible for the privacy practices employed by those third parties, nor are we responsible for the information or content their products and services contain. This Privacy Statement applies solely to data collected by us through our products and services. We encourage you to read the privacy policies of any third party before proceeding to use their websites, products, or services.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eData Security, Integrity, and Retention\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eWe use reasonable technical, administrative, and physical security measures designed to safeguard and help prevent unauthorized access to your data, and to correctly use the data we collect. We will retain your personal data for as long as it is necessary to fulfill the purposes outlined in this Privacy Statement, unless a longer retention period is required or permitted by law.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eChanges to this Privacy Statement\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eWe may periodically change this Privacy Statement to keep pace with new technologies, industry practices, and regulatory requirements, among other reasons.\u0026nbsp; Your continued use of our products and services after the effective date of the Privacy Statement means that you accept the revised Privacy Statement. If you do not agree to the revised contact us Privacy Statement, please refrain from using our products or services and\u0026nbsp;contact us\u0026nbsp;to close any account you may have created.\u003c/p\u003e",
+            "text_align": "left"
+          },
+          "blocks": {}
+        },
+        "17817480420524e03685": {
+          "type": "button-group",
+          "settings": {
+            "layout": {
+              "align-items": "center",
+              "column-gap": "14px",
+              "flex-direction": "row",
+              "flex-wrap": "nowrap",
+              "justify-content": "center",
+              "row-gap": "14px"
+            },
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "8px"
+            }
+          },
+          "disabled": true,
+          "blocks": {
+            "178174804205225bed48": {
+              "type": "button",
+              "settings": {
+                "style": "secondary",
+                "text": "Shop this",
+                "typography": "body2"
+              },
+              "blocks": {}
+            },
+            "1781748042052f66c65b": {
+              "type": "button",
+              "settings": {
+                "style": "primary",
+                "text": "Shop all",
+                "typography": "body2"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "178174804205225bed48",
+            "1781748042052f66c65b"
+          ]
+        },
+        "1781748042052d74dd87": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Privacy Policy",
+            "text_align": "center",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1781748042052d74dd87",
+        "17817480420524d97bef",
+        "17817480420524e03685"
+      ],
+      "custom_css": [],
+      "name": "t:sections.rich_text.presets.presets_0.name"
+    },
+    "main-page": {
+      "type": "main-page",
+      "settings": {
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "40px",
+            "padding-left": "0",
+            "padding-right": "0",
+            "padding-top": "40px"
+          },
+          "padding-bottom": "80px",
+          "padding-left": "210px",
+          "padding-right": "210px",
+          "padding-top": "80px"
+        }
+      },
+      "disabled": true,
+      "blocks": {}
+    }
+  },
+  "order": [
+    "main-page",
+    "175878268191223cf486",
+    "17587828551248944846",
+    "17588682962966cdbaff",
+    "17588682740718e279fc",
+    "1781748042050ccccd3d"
+  ]
+}

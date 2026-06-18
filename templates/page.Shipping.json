@@ -1,0 +1,879 @@
+{
+  "sections": {
+    "175878268191223cf486": {
+      "type": "shopline://apps/高阶组件库/sections/carousel-images-with-text/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "autoplay": false,
+        "autoplay_speed": 3,
+        "best_mobile_style": false,
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 16,
+        "body_pc_font_size": 16,
+        "btn_background": "#111111",
+        "btn_border_color": "#111111",
+        "btn_border_opacity": 100,
+        "btn_border_radius": 0,
+        "btn_border_thickness": 1,
+        "btn_font_color": "#FFFFFF",
+        "btn_font_family": "Abhaya Libre",
+        "btn_hover_animation": "1",
+        "btn_letter_spacing": 0,
+        "btn_line_height": 1.6,
+        "btn_m_font_size": 12,
+        "btn_pc_font_size": 13,
+        "btn_shadow_blur": 5,
+        "btn_shadow_color": "#000000",
+        "btn_shadow_offset_x": 0,
+        "btn_shadow_offset_y": 4,
+        "btn_shadow_opacity": 0,
+        "btn_style": "primary",
+        "button_text": "",
+        "col": 4,
+        "container_bg_color": "#eeede8",
+        "container_config": {
+          "mobile": {
+            "bottom": 40,
+            "left": 20,
+            "right": 20,
+            "top": 40
+          },
+          "pc": {
+            "bottom": 60,
+            "left": 40,
+            "right": 40,
+            "top": 60
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1420,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_ratio": "0.75",
+        "image_shadow_blur": 5,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 0,
+        "link": "",
+        "mobile_paginate_style": "touch",
+        "paginate_style": "tip_arrow",
+        "show_divider": false,
+        "sub_title": "impove",
+        "sub_title_font_color": "#000000",
+        "sub_title_font_family": "Abhaya Libre",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1,
+        "sub_title_m_font_size": 20,
+        "sub_title_pc_font_size": 20,
+        "text": "A sheet is more than just a layer of fabric—it’s the silent centerpiece of your bedroom, the first thing you touch when you crawl into bed, and the backdrop to your most relaxed moments. At [Brand Name], we redefine what a sheet can be: not just utilitarian, but an extension of your style, a feast for the senses, and a daily dose of joy.",
+        "title": "Bedding",
+        "title_font_color": "#000000",
+        "title_font_family": "Abhaya Libre:800",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 32
+      },
+      "disabled": true,
+      "blocks": {
+        "17587826819143c62642": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景_7188280228308862117.png",
+            "link": "",
+            "title": "Duvet Sets"
+          },
+          "blocks": {}
+        },
+        "1758782681914a78916f": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景2_7188285005184899581.png",
+            "link": "",
+            "title": "Comforters"
+          },
+          "blocks": {}
+        },
+        "1758782681914acb7049": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景3_7188287289016984592.png",
+            "link": "",
+            "title": "Quilts \u0026 Coverlets"
+          },
+          "blocks": {}
+        },
+        "1758782681914bdbdd88": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景1_7188283871598759811.png",
+            "link": "",
+            "title": "Bed Blankets"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17587826819143c62642",
+        "1758782681914bdbdd88",
+        "1758782681914a78916f",
+        "1758782681914acb7049"
+      ],
+      "name": "t:sections.carousel-images-with-text.presets_0.name"
+    },
+    "17587828551248944846": {
+      "type": "shopline://apps/高阶组件库/sections/gallery/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "bg_color": "",
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 14,
+        "body_pc_font_size": 16,
+        "container_bg_color_gradient": "",
+        "container_config": {
+          "mobile": {
+            "bottom": 20,
+            "left": 20,
+            "right": 20,
+            "top": 20
+          },
+          "pc": {
+            "bottom": 60,
+            "left": 20,
+            "right": 20,
+            "top": 60
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1420,
+        "desc": "A sheet is more than just a layer of fabric—it’s the silent centerpiece of your bedroom, the first thing you touch when you crawl into bed, and the backdrop to your most relaxed moments. At [Brand Name], we redefine what a sheet can be: not just utilitarian, but an extension of your style, a feast for the senses, and a daily dose of joy.",
+        "desc_width": 100,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_gap": 40,
+        "image_round": 20,
+        "image_shadow_blur": 10,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 25,
+        "is_full_screen": false,
+        "is_hover_scale": true,
+        "is_mobile_scroll": false,
+        "is_show_navigation_button": false,
+        "m_cols": 2,
+        "mb_image_gap": 10,
+        "mb_img_height": 332,
+        "mb_show": true,
+        "pc_img_height": 332,
+        "pc_show": true,
+        "slider_color": "#111111",
+        "sub_title_font_color": "#ffffff",
+        "sub_title_font_family": "Abhaya Libre",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1.2,
+        "sub_title_m_font_size": 18,
+        "sub_title_pc_font_size": 20,
+        "text_align": "bottomRight",
+        "text_show_type": "hover",
+        "title": "Bedding",
+        "title_align": "left",
+        "title_font_color": "#000000",
+        "title_font_family": "Abhaya Libre:800",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 32
+      },
+      "disabled": true,
+      "blocks": {
+        "17587828551260aafd40": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products. Add images for emphasis.",
+            "image": {},
+            "link": "",
+            "mask_opacity": 20,
+            "title": "The title"
+          },
+          "blocks": {}
+        },
+        "17587828551266051593": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products. Add images for emphasis.",
+            "image": {},
+            "link": "",
+            "mask_opacity": 20,
+            "title": "The title"
+          },
+          "blocks": {}
+        },
+        "1758782855126b07e1ca": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products. Add images for emphasis.",
+            "image": {},
+            "link": "",
+            "mask_opacity": 20,
+            "title": "The title"
+          },
+          "blocks": {}
+        },
+        "1758782855126b9c009e": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景_7188280228308862117.png",
+            "link": "",
+            "mask_opacity": 0,
+            "title": "Duvet Sets"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1758782855126b9c009e",
+        "17587828551260aafd40",
+        "17587828551266051593",
+        "1758782855126b07e1ca"
+      ],
+      "name": "t:sections.gallery.name"
+    },
+    "17588682740718e279fc": {
+      "type": "featured-collection",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "60px",
+          "padding-top": "60px"
+        }
+      },
+      "disabled": true,
+      "blocks": {
+        "1758868274073a6c7a49": {
+          "type": "$tabs",
+          "settings": {
+            "desktop_columns": 4
+          },
+          "blocks": {
+            "175886827407346d73fc": {
+              "type": "$collection",
+              "settings": {
+                "tab_title": ""
+              },
+              "disabled": true,
+              "blocks": {
+                "1758868274073cb03057": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "17588682740731f783a4": {
+                      "type": "product-image",
+                      "settings": {},
+                      "blocks": {
+                        "175886827407314f8d51": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "175886827407330ec8e9": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "175886827407330ec8e9"
+                          ]
+                        },
+                        "1758868274073ad158b8": {
+                          "type": "product-card/_layer",
+                          "settings": {},
+                          "blocks": {
+                            "1758868274073891baea": {
+                              "type": "product-card/_discount-tag",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758868274073891baea"
+                          ]
+                        }
+                      },
+                      "block_order": [
+                        "1758868274073ad158b8",
+                        "175886827407314f8d51"
+                      ]
+                    },
+                    "1758868274073dba3c2b": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "1758868274074863a9ce": {
+                          "type": "product-card/_description",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074ca9298a": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074f5d0b15": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074f969505": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "1758868274074f5d0b15",
+                        "1758868274074f969505",
+                        "1758868274074863a9ce",
+                        "1758868274074ca9298a"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "17588682740731f783a4",
+                    "1758868274073dba3c2b"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758868274073cb03057"
+              ]
+            },
+            "17588682740735dc9554": {
+              "type": "$collection",
+              "settings": {
+                "collection": "12271768315700277458441755"
+              },
+              "blocks": {
+                "1758868274073a289781": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "17588682740736833a7f": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "17588682740730ace9f5": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "17588682740736b87abd": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274073956bed2": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "disabled": true,
+                          "blocks": {}
+                        },
+                        "1758868274073e292881": {
+                          "type": "product-card/_description",
+                          "settings": {},
+                          "disabled": true,
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "17588682740730ace9f5",
+                        "17588682740736b87abd",
+                        "1758868274073e292881",
+                        "1758868274073956bed2"
+                      ]
+                    },
+                    "17588682740736935eff": {
+                      "type": "product-image",
+                      "settings": {},
+                      "blocks": {
+                        "1758868274073adf5d1a": {
+                          "type": "product-card/_layer",
+                          "settings": {},
+                          "blocks": {
+                            "17588682740732e6f1d4": {
+                              "type": "product-card/_discount-tag",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "17588682740732e6f1d4"
+                          ]
+                        },
+                        "1758868274073fd7549b": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "1758868274073320ebed": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758868274073320ebed"
+                          ]
+                        }
+                      },
+                      "block_order": [
+                        "1758868274073adf5d1a",
+                        "1758868274073fd7549b"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "17588682740736935eff",
+                    "17588682740736833a7f"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758868274073a289781"
+              ]
+            },
+            "1758868274073f2a4a4c": {
+              "type": "$collection",
+              "settings": {
+                "tab_title": ""
+              },
+              "disabled": true,
+              "blocks": {
+                "1758868274074bd8451c": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "175886827407435e0f23": {
+                      "type": "product-image",
+                      "settings": {},
+                      "blocks": {
+                        "1758868274074e010503": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "17588682740743e04629": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "17588682740743e04629"
+                          ]
+                        },
+                        "1758868274074f624bfb": {
+                          "type": "product-card/_layer",
+                          "settings": {},
+                          "blocks": {
+                            "1758868274074ab783b9": {
+                              "type": "product-card/_discount-tag",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758868274074ab783b9"
+                          ]
+                        }
+                      },
+                      "block_order": [
+                        "1758868274074f624bfb",
+                        "1758868274074e010503"
+                      ]
+                    },
+                    "17588682740747f189d6": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "17588682740741333213": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "175886827407475799f5": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "175886827407492e109d": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074cb7f248": {
+                          "type": "product-card/_description",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "175886827407492e109d",
+                        "175886827407475799f5",
+                        "1758868274074cb7f248",
+                        "17588682740741333213"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "175886827407435e0f23",
+                    "17588682740747f189d6"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758868274074bd8451c"
+              ]
+            }
+          },
+          "block_order": [
+            "17588682740735dc9554",
+            "175886827407346d73fc",
+            "1758868274073f2a4a4c"
+          ]
+        },
+        "1758868274073e884343": {
+          "type": "heading",
+          "settings": {
+            "text": "More to Explore",
+            "text_align": "left"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1758868274073e884343",
+        "1758868274073a6c7a49"
+      ],
+      "name": "t:sections.featured_collection.presets.presets_0.name"
+    },
+    "17588682962966cdbaff": {
+      "type": "blog",
+      "settings": {
+        "blog": "68d4a8cecca4f335f5792b44",
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "60px",
+          "padding-top": "60px"
+        }
+      },
+      "disabled": true,
+      "blocks": {
+        "1758868296297043ab2e": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Blog",
+            "text_align": "left",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        },
+        "175886829629737d484e": {
+          "type": "$articles",
+          "settings": {
+            "desktop_columns": "4",
+            "limit": 4
+          },
+          "blocks": {
+            "17588682962979804724": {
+              "type": "article/card",
+              "settings": {},
+              "blocks": {
+                "175886829629752cd1e7": {
+                  "type": "article/_info",
+                  "settings": {},
+                  "blocks": {
+                    "17588682962972c7733c": {
+                      "type": "article/_excerpt",
+                      "settings": {},
+                      "blocks": {}
+                    },
+                    "1758868296297b995a44": {
+                      "type": "article/_title",
+                      "settings": {},
+                      "blocks": {}
+                    },
+                    "1758868296297c809ea2": {
+                      "type": "article/_date-author",
+                      "settings": {
+                        "show_author": false,
+                        "show_date": false
+                      },
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "1758868296297b995a44",
+                    "1758868296297c809ea2",
+                    "17588682962972c7733c"
+                  ]
+                },
+                "1758868296297ab5882a": {
+                  "type": "article/_cover",
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1758868296297ab5882a",
+                "175886829629752cd1e7"
+              ]
+            }
+          },
+          "block_order": [
+            "17588682962979804724"
+          ]
+        }
+      },
+      "block_order": [
+        "1758868296297043ab2e",
+        "175886829629737d484e"
+      ],
+      "name": "t:sections.blog.presets.presets_0.name"
+    },
+    "1781748042050ccccd3d": {
+      "type": "rich-text",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "14px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "14px"
+          },
+          "align-items": "center",
+          "column-gap": "28px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "28px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-left": "20px",
+            "padding-right": "20px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "100px",
+          "padding-left": "30px",
+          "padding-right": "30px",
+          "padding-top": "100px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17817480420524d97bef": {
+          "type": "rich-text",
+          "settings": {
+            "content": "\u003cp\u003eOur goal is to offer you the best shipping options, no matter where you live. We deliver to hundreds of customers across the world every day, and we strive to provide you with services of the highest level.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eWe offer free shipping for all skates.\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eNote: Affected by Covid-19, there will be some delay on the delivery.\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eNote:\u0026nbsp;\u003cstrong\u003eAfter receiving your order, some roller skates will cost some time to process. It will cost 2-4 Working days. After shipment, it can arrive within one week. Thanks for your understanding!\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eShipping time:\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eProcess time: 2-4 Business Days.\u003c/p\u003e\n\u003cp\u003eDelivery time: 7-20\u0026nbsp; Business Days(will varies for different locations)\u003c/p\u003e\n\u003cp\u003eUS: 7-15 Business Days (The time limit for shipments from overseas warehouses in the United States is 3-8 working days,Please note that the inventory in overseas warehouses changes at any time.If the skates in overseas warehouses are out of stock, we will arrange delivery for you from our domestic warehouse.)\u003c/p\u003e\n\u003cp\u003eCanada \u0026amp; Australia: 10-20 Business Days\u003c/p\u003e\n\u003cp\u003eOr email us at\u0026nbsp;\u003cstrong\u003esupport@flyingeagleskate.com\u003c/strong\u003e, we love to help you out.\u003c/p\u003e",
+            "text_align": "left"
+          },
+          "blocks": {}
+        },
+        "17817480420524e03685": {
+          "type": "button-group",
+          "settings": {
+            "layout": {
+              "align-items": "center",
+              "column-gap": "14px",
+              "flex-direction": "row",
+              "flex-wrap": "nowrap",
+              "justify-content": "center",
+              "row-gap": "14px"
+            },
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "8px"
+            }
+          },
+          "disabled": true,
+          "blocks": {
+            "178174804205225bed48": {
+              "type": "button",
+              "settings": {
+                "style": "secondary",
+                "text": "Shop this",
+                "typography": "body2"
+              },
+              "blocks": {}
+            },
+            "1781748042052f66c65b": {
+              "type": "button",
+              "settings": {
+                "style": "primary",
+                "text": "Shop all",
+                "typography": "body2"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "178174804205225bed48",
+            "1781748042052f66c65b"
+          ]
+        },
+        "1781748042052d74dd87": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Shipping",
+            "text_align": "center",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1781748042052d74dd87",
+        "17817480420524d97bef",
+        "17817480420524e03685"
+      ],
+      "custom_css": [],
+      "name": "t:sections.rich_text.presets.presets_0.name"
+    },
+    "main-page": {
+      "type": "main-page",
+      "settings": {
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "40px",
+            "padding-left": "0",
+            "padding-right": "0",
+            "padding-top": "40px"
+          },
+          "padding-bottom": "80px",
+          "padding-left": "210px",
+          "padding-right": "210px",
+          "padding-top": "80px"
+        }
+      },
+      "disabled": true,
+      "blocks": {}
+    }
+  },
+  "order": [
+    "main-page",
+    "175878268191223cf486",
+    "17587828551248944846",
+    "17588682962966cdbaff",
+    "17588682740718e279fc",
+    "1781748042050ccccd3d"
+  ]
+}

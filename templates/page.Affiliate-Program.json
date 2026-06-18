@@ -1,0 +1,2382 @@
+{
+  "sections": {
+    "175878268191223cf486": {
+      "type": "shopline://apps/高阶组件库/sections/carousel-images-with-text/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "autoplay": false,
+        "autoplay_speed": 3,
+        "best_mobile_style": false,
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 16,
+        "body_pc_font_size": 16,
+        "btn_background": "#111111",
+        "btn_border_color": "#111111",
+        "btn_border_opacity": 100,
+        "btn_border_radius": 0,
+        "btn_border_thickness": 1,
+        "btn_font_color": "#FFFFFF",
+        "btn_font_family": "Abhaya Libre",
+        "btn_hover_animation": "1",
+        "btn_letter_spacing": 0,
+        "btn_line_height": 1.6,
+        "btn_m_font_size": 12,
+        "btn_pc_font_size": 13,
+        "btn_shadow_blur": 5,
+        "btn_shadow_color": "#000000",
+        "btn_shadow_offset_x": 0,
+        "btn_shadow_offset_y": 4,
+        "btn_shadow_opacity": 0,
+        "btn_style": "primary",
+        "button_text": "",
+        "col": 4,
+        "container_bg_color": "#eeede8",
+        "container_config": {
+          "mobile": {
+            "bottom": 40,
+            "left": 20,
+            "right": 20,
+            "top": 40
+          },
+          "pc": {
+            "bottom": 60,
+            "left": 40,
+            "right": 40,
+            "top": 60
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1420,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_ratio": "0.75",
+        "image_shadow_blur": 5,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 0,
+        "link": "",
+        "mobile_paginate_style": "touch",
+        "paginate_style": "tip_arrow",
+        "show_divider": false,
+        "sub_title": "impove",
+        "sub_title_font_color": "#000000",
+        "sub_title_font_family": "Abhaya Libre",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1,
+        "sub_title_m_font_size": 20,
+        "sub_title_pc_font_size": 20,
+        "text": "A sheet is more than just a layer of fabric—it’s the silent centerpiece of your bedroom, the first thing you touch when you crawl into bed, and the backdrop to your most relaxed moments. At [Brand Name], we redefine what a sheet can be: not just utilitarian, but an extension of your style, a feast for the senses, and a daily dose of joy.",
+        "title": "Bedding",
+        "title_font_color": "#000000",
+        "title_font_family": "Abhaya Libre:800",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 32
+      },
+      "disabled": true,
+      "blocks": {
+        "17587826819143c62642": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景_7188280228308862117.png",
+            "link": "",
+            "title": "Duvet Sets"
+          },
+          "blocks": {}
+        },
+        "1758782681914a78916f": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景2_7188285005184899581.png",
+            "link": "",
+            "title": "Comforters"
+          },
+          "blocks": {}
+        },
+        "1758782681914acb7049": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景3_7188287289016984592.png",
+            "link": "",
+            "title": "Quilts \u0026 Coverlets"
+          },
+          "blocks": {}
+        },
+        "1758782681914bdbdd88": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景1_7188283871598759811.png",
+            "link": "",
+            "title": "Bed Blankets"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17587826819143c62642",
+        "1758782681914bdbdd88",
+        "1758782681914a78916f",
+        "1758782681914acb7049"
+      ],
+      "name": "t:sections.carousel-images-with-text.presets_0.name"
+    },
+    "17587828551248944846": {
+      "type": "shopline://apps/高阶组件库/sections/gallery/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "bg_color": "",
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 14,
+        "body_pc_font_size": 16,
+        "container_bg_color_gradient": "",
+        "container_config": {
+          "mobile": {
+            "bottom": 20,
+            "left": 20,
+            "right": 20,
+            "top": 20
+          },
+          "pc": {
+            "bottom": 60,
+            "left": 20,
+            "right": 20,
+            "top": 60
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1420,
+        "desc": "A sheet is more than just a layer of fabric—it’s the silent centerpiece of your bedroom, the first thing you touch when you crawl into bed, and the backdrop to your most relaxed moments. At [Brand Name], we redefine what a sheet can be: not just utilitarian, but an extension of your style, a feast for the senses, and a daily dose of joy.",
+        "desc_width": 100,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_gap": 40,
+        "image_round": 20,
+        "image_shadow_blur": 10,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 25,
+        "is_full_screen": false,
+        "is_hover_scale": true,
+        "is_mobile_scroll": false,
+        "is_show_navigation_button": false,
+        "m_cols": 2,
+        "mb_image_gap": 10,
+        "mb_img_height": 332,
+        "mb_show": true,
+        "pc_img_height": 332,
+        "pc_show": true,
+        "slider_color": "#111111",
+        "sub_title_font_color": "#ffffff",
+        "sub_title_font_family": "Abhaya Libre",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1.2,
+        "sub_title_m_font_size": 18,
+        "sub_title_pc_font_size": 20,
+        "text_align": "bottomRight",
+        "text_show_type": "hover",
+        "title": "Bedding",
+        "title_align": "left",
+        "title_font_color": "#000000",
+        "title_font_family": "Abhaya Libre:800",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 32
+      },
+      "disabled": true,
+      "blocks": {
+        "17587828551260aafd40": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products. Add images for emphasis.",
+            "image": {},
+            "link": "",
+            "mask_opacity": 20,
+            "title": "The title"
+          },
+          "blocks": {}
+        },
+        "17587828551266051593": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products. Add images for emphasis.",
+            "image": {},
+            "link": "",
+            "mask_opacity": 20,
+            "title": "The title"
+          },
+          "blocks": {}
+        },
+        "1758782855126b07e1ca": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products. Add images for emphasis.",
+            "image": {},
+            "link": "",
+            "mask_opacity": 20,
+            "title": "The title"
+          },
+          "blocks": {}
+        },
+        "1758782855126b9c009e": {
+          "type": "$image",
+          "settings": {
+            "background_position": "center",
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景_7188280228308862117.png",
+            "link": "",
+            "mask_opacity": 0,
+            "title": "Duvet Sets"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1758782855126b9c009e",
+        "17587828551260aafd40",
+        "17587828551266051593",
+        "1758782855126b07e1ca"
+      ],
+      "name": "t:sections.gallery.name"
+    },
+    "17588682740718e279fc": {
+      "type": "featured-collection",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "0px",
+            "padding-inline-end": "0px",
+            "padding-inline-start": "0px"
+          },
+          "padding-block-end": "60px",
+          "padding-block-start": "60px",
+          "padding-inline-end": "100px",
+          "padding-inline-start": "100px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "1758868274073a6c7a49": {
+          "type": "$tabs",
+          "settings": {
+            "desktop_columns": 5,
+            "desktop_full_width": false
+          },
+          "blocks": {
+            "175886827407346d73fc": {
+              "type": "$collection",
+              "settings": {
+                "tab_title": ""
+              },
+              "disabled": true,
+              "blocks": {
+                "1758868274073cb03057": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "17588682740731f783a4": {
+                      "type": "product-image",
+                      "settings": {},
+                      "blocks": {
+                        "175886827407314f8d51": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "175886827407330ec8e9": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "175886827407330ec8e9"
+                          ]
+                        },
+                        "1758868274073ad158b8": {
+                          "type": "product-card/_layer",
+                          "settings": {},
+                          "blocks": {
+                            "1758868274073891baea": {
+                              "type": "product-card/_discount-tag",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758868274073891baea"
+                          ]
+                        }
+                      },
+                      "block_order": [
+                        "1758868274073ad158b8",
+                        "175886827407314f8d51"
+                      ]
+                    },
+                    "1758868274073dba3c2b": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "1758868274074863a9ce": {
+                          "type": "product-card/_description",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074ca9298a": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074f5d0b15": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074f969505": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "1758868274074f5d0b15",
+                        "1758868274074f969505",
+                        "1758868274074863a9ce",
+                        "1758868274074ca9298a"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "17588682740731f783a4",
+                    "1758868274073dba3c2b"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758868274073cb03057"
+              ]
+            },
+            "17588682740735dc9554": {
+              "type": "$collection",
+              "settings": {
+                "collection": "shopline://resource/collections/new-skate",
+                "tab_title": ""
+              },
+              "blocks": {
+                "1758868274073a289781": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "17588682740736833a7f": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "17588682740730ace9f5": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "17588682740736b87abd": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274073956bed2": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "disabled": true,
+                          "blocks": {}
+                        },
+                        "1758868274073e292881": {
+                          "type": "product-card/_description",
+                          "settings": {},
+                          "disabled": true,
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "17588682740730ace9f5",
+                        "17588682740736b87abd",
+                        "1758868274073e292881",
+                        "1758868274073956bed2"
+                      ]
+                    },
+                    "17588682740736935eff": {
+                      "type": "product-image",
+                      "settings": {
+                        "aspect_ratio": "1/1"
+                      },
+                      "blocks": {
+                        "1758868274073adf5d1a": {
+                          "type": "product-card/_layer",
+                          "settings": {},
+                          "blocks": {
+                            "17588682740732e6f1d4": {
+                              "type": "product-card/_discount-tag",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "17588682740732e6f1d4"
+                          ]
+                        },
+                        "1758868274073fd7549b": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "1758868274073320ebed": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758868274073320ebed"
+                          ]
+                        }
+                      },
+                      "block_order": [
+                        "1758868274073adf5d1a",
+                        "1758868274073fd7549b"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "17588682740736935eff",
+                    "17588682740736833a7f"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758868274073a289781"
+              ]
+            },
+            "1758868274073f2a4a4c": {
+              "type": "$collection",
+              "settings": {
+                "tab_title": ""
+              },
+              "disabled": true,
+              "blocks": {
+                "1758868274074bd8451c": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "175886827407435e0f23": {
+                      "type": "product-image",
+                      "settings": {},
+                      "blocks": {
+                        "1758868274074e010503": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "17588682740743e04629": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "17588682740743e04629"
+                          ]
+                        },
+                        "1758868274074f624bfb": {
+                          "type": "product-card/_layer",
+                          "settings": {},
+                          "blocks": {
+                            "1758868274074ab783b9": {
+                              "type": "product-card/_discount-tag",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758868274074ab783b9"
+                          ]
+                        }
+                      },
+                      "block_order": [
+                        "1758868274074f624bfb",
+                        "1758868274074e010503"
+                      ]
+                    },
+                    "17588682740747f189d6": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "17588682740741333213": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "175886827407475799f5": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "175886827407492e109d": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "1758868274074cb7f248": {
+                          "type": "product-card/_description",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "175886827407492e109d",
+                        "175886827407475799f5",
+                        "1758868274074cb7f248",
+                        "17588682740741333213"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "175886827407435e0f23",
+                    "17588682740747f189d6"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758868274074bd8451c"
+              ]
+            }
+          },
+          "block_order": [
+            "17588682740735dc9554",
+            "175886827407346d73fc",
+            "1758868274073f2a4a4c"
+          ]
+        },
+        "1758868274073e884343": {
+          "type": "heading",
+          "settings": {
+            "text": "Products available for affiliate program",
+            "text_align": "left"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1758868274073e884343",
+        "1758868274073a6c7a49"
+      ],
+      "name": "t:sections.featured_collection.presets.presets_0.name"
+    },
+    "17588682962966cdbaff": {
+      "type": "blog",
+      "settings": {
+        "blog": "68d4a8cecca4f335f5792b44",
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "60px",
+          "padding-top": "60px"
+        }
+      },
+      "disabled": true,
+      "blocks": {
+        "1758868296297043ab2e": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Blog",
+            "text_align": "left",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        },
+        "175886829629737d484e": {
+          "type": "$articles",
+          "settings": {
+            "desktop_columns": "4",
+            "limit": 4
+          },
+          "blocks": {
+            "17588682962979804724": {
+              "type": "article/card",
+              "settings": {},
+              "blocks": {
+                "175886829629752cd1e7": {
+                  "type": "article/_info",
+                  "settings": {},
+                  "blocks": {
+                    "17588682962972c7733c": {
+                      "type": "article/_excerpt",
+                      "settings": {},
+                      "blocks": {}
+                    },
+                    "1758868296297b995a44": {
+                      "type": "article/_title",
+                      "settings": {},
+                      "blocks": {}
+                    },
+                    "1758868296297c809ea2": {
+                      "type": "article/_date-author",
+                      "settings": {
+                        "show_author": false,
+                        "show_date": false
+                      },
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "1758868296297b995a44",
+                    "1758868296297c809ea2",
+                    "17588682962972c7733c"
+                  ]
+                },
+                "1758868296297ab5882a": {
+                  "type": "article/_cover",
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1758868296297ab5882a",
+                "175886829629752cd1e7"
+              ]
+            }
+          },
+          "block_order": [
+            "17588682962979804724"
+          ]
+        }
+      },
+      "block_order": [
+        "1758868296297043ab2e",
+        "175886829629737d484e"
+      ],
+      "name": "t:sections.blog.presets.presets_0.name"
+    },
+    "17816775024587ae8219": {
+      "type": "slideshow",
+      "settings": {
+        "auto_switch": true,
+        "desktop_height": "fit-first-image",
+        "image_full_screen": true,
+        "mobile_height": "fit-first-image",
+        "mobile_text_layout": "text-in-image",
+        "pagination_style": "progress",
+        "switch_interval": 7
+      },
+      "disabled": false,
+      "blocks": {
+        "178167750246077601a3": {
+          "type": "$image",
+          "settings": {
+            "desktop_image": "shopline://files/images/4d5a0a169c9a9d48e6211c59f600015f (2).webp",
+            "image_mask_opacity": 0
+          },
+          "blocks": {
+            "1781677502460ef4b946": {
+              "type": "$group",
+              "settings": {},
+              "disabled": true,
+              "blocks": {
+                "17816775024606c98770": {
+                  "type": "text",
+                  "settings": {
+                    "text": "And optional subtext",
+                    "typography": "body2"
+                  },
+                  "blocks": {}
+                },
+                "178167750246070d06d1": {
+                  "type": "text",
+                  "settings": {
+                    "text": "Subtitle",
+                    "typography": "body2"
+                  },
+                  "blocks": {}
+                },
+                "1781677502460dde3ab7": {
+                  "type": "heading",
+                  "settings": {
+                    "text": "Two Line\nTitle Slide"
+                  },
+                  "blocks": {}
+                },
+                "1781677502460fcc664d": {
+                  "type": "button-group",
+                  "settings": {},
+                  "blocks": {
+                    "178167750246014748c9": {
+                      "type": "button",
+                      "settings": {
+                        "style": "primary",
+                        "text": "Shop all",
+                        "typography": "body2"
+                      },
+                      "blocks": {}
+                    },
+                    "178167750246020d0816": {
+                      "type": "button",
+                      "settings": {
+                        "style": "secondary",
+                        "text": "Shop this",
+                        "typography": "body2"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "178167750246020d0816",
+                    "178167750246014748c9"
+                  ]
+                }
+              },
+              "block_order": [
+                "178167750246070d06d1",
+                "1781677502460dde3ab7",
+                "17816775024606c98770",
+                "1781677502460fcc664d"
+              ]
+            }
+          },
+          "block_order": [
+            "1781677502460ef4b946"
+          ]
+        }
+      },
+      "block_order": [
+        "178167750246077601a3"
+      ],
+      "name": "t:sections.slideshow.presets.presets_0.name"
+    },
+    "1781678743616424e443": {
+      "type": "text-columns-with-image",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "center",
+          "column-gap": "30px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "30px"
+        },
+        "show_card_background": "hidden",
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "0px",
+            "padding-block-start": "0px",
+            "padding-inline-end": "0px",
+            "padding-inline-start": "0px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "0px",
+          "padding-inline-end": "100px",
+          "padding-inline-start": "100px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "1781678743618032bfa2": {
+          "type": "$card-group",
+          "settings": {
+            "image_width": "100%"
+          },
+          "blocks": {
+            "1781678743618bd7b639": {
+              "type": "$card",
+              "settings": {
+                "button_text": "",
+                "layout": {
+                  "@media (--mobile)": {
+                    "align-items": "center",
+                    "column-gap": "8px",
+                    "justify-content": "center",
+                    "row-gap": "8px"
+                  },
+                  "align-items": "flex-start",
+                  "column-gap": "16px",
+                  "flex-direction": "column",
+                  "flex-wrap": "nowrap",
+                  "justify-content": "flex-start",
+                  "row-gap": "16px"
+                }
+              },
+              "blocks": {
+                "17816787436185582a94": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/5e5c9e2051e803a38b311fd3a8036fdf.webp"
+                  },
+                  "blocks": {}
+                },
+                "17816787436186df9ce8": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv class=\"cols_item_text cols_item_text-color-1 mce__content\"\u003e\n\u003cp\u003e\u003cstrong\u003eSign Up: Simply sign up, fill out our application form, and get access to your affiliate dashboard.\u003c/strong\u003e\u003c/p\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                },
+                "1781678743618da27f60": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Step 01"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "17816787436185582a94",
+                "1781678743618da27f60",
+                "17816787436186df9ce8"
+              ]
+            },
+            "1781678743618c1468ac": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "1781678743618201c369": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv id=\"shoplaza-section-1735884618332\" class=\"shoplaza-section\" data-section-id=\"1735884618332\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-3 mce__content\"\u003e\n\u003cp\u003eEarn Commissions: You earn commissions for every sale generated through your affiliate link.\u003c/p\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735877796538\" class=\"shoplaza-section\" data-section-id=\"1735877796538\" data-section-type=\"shoplazza://apps/public/blocks/image_with_text/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"image_with_text page-container\"\u003e\n\u003cdiv class=\"image_with_text-container image_text_container\"\u003e\n\u003cdiv class=\"image_with_text-image\"\u003e\u0026nbsp;\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                },
+                "17816787436187832f36": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Step 03"
+                  },
+                  "blocks": {}
+                },
+                "1781678743618c1a7811": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/d7d23d6580ccbcda5c1ffc78b78c8101.webp"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781678743618c1a7811",
+                "17816787436187832f36",
+                "1781678743618201c369"
+              ]
+            },
+            "1781678743618dc9eeed": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "17816787436182148b75": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Step 02"
+                  },
+                  "blocks": {}
+                },
+                "1781678743618b498ceb": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv class=\"cols_item_text cols_item_text-color-2 mce__content\"\u003e\n\u003cp\u003ePromote: Share your unique affiliate link through your website, blog, social media, or email.\u003c/p\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                },
+                "1781678743618cbc661e": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/ebc4359b80459c5d62047feb36b025ed.webp"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781678743618cbc661e",
+                "17816787436182148b75",
+                "1781678743618b498ceb"
+              ]
+            }
+          },
+          "block_order": [
+            "1781678743618bd7b639",
+            "1781678743618dc9eeed",
+            "1781678743618c1468ac"
+          ]
+        },
+        "17816787436183c46093": {
+          "type": "$view-more",
+          "settings": {},
+          "disabled": true,
+          "blocks": {}
+        },
+        "17816787436183c6350f": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Text columns with images",
+            "text_align": "left",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "disabled": true,
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17816787436183c6350f",
+        "1781678743618032bfa2",
+        "17816787436183c46093"
+      ],
+      "name": "t:sections.text_columns_with_image.presets.presets_0.name"
+    },
+    "17816797798351643791": {
+      "type": "text-columns-with-image",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "0px"
+          },
+          "align-items": "center",
+          "column-gap": "30px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "30px"
+        },
+        "show_card_background": "hidden",
+        "size": {
+          "@media (--mobile)": {
+            "height": "100%",
+            "width": "100%"
+          },
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px",
+            "padding-inline-end": "0px",
+            "padding-inline-start": "0px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "60px",
+          "padding-inline-end": "0px",
+          "padding-inline-start": "0px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "178167977983670b4f73": {
+          "type": "$view-more",
+          "settings": {},
+          "disabled": true,
+          "blocks": {}
+        },
+        "17816797798367eb1162": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Text columns with images",
+            "text_align": "left",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "disabled": true,
+          "blocks": {}
+        },
+        "1781679779836e97a9f7": {
+          "type": "$card-group",
+          "settings": {
+            "content_alignment": "center",
+            "desktop_columns": "2",
+            "image_aspect_ratio": "unset",
+            "image_width": "100%"
+          },
+          "blocks": {
+            "1781679779836b24f638": {
+              "type": "$card",
+              "settings": {
+                "button_text": "",
+                "link": ""
+              },
+              "blocks": {
+                "17816797798368abe722": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Step 01"
+                  },
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "1781679779836a94dbcc": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv class=\"cols_item_text cols_item_text-color-1 mce__content\"\u003e\n\u003cp\u003e\u003cstrong\u003eSign Up: Simply sign up, fill out our application form, and get access to your affiliate dashboard.\u003c/strong\u003e\u003c/p\u003e\n\u003c/div\u003e"
+                  },
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "1781679779836bc4053e": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/ChatGPT Image 2026年6月17日 17_56_24.webp",
+                    "open_in_new_tab": false,
+                    "size": {
+                      "@media (--mobile)": {
+                        "height": "100%",
+                        "width": "100%"
+                      },
+                      "height": "auto",
+                      "width": "100%"
+                    },
+                    "spacing": {
+                      "@media (--mobile)": {
+                        "padding-block-start": "0px",
+                        "padding-inline-end": "0px",
+                        "padding-inline-start": "0px"
+                      },
+                      "padding-inline-end": "100px",
+                      "padding-inline-start": "150px"
+                    },
+                    "url": "https://app.impact.com/campaign-promo-signup/Flyingeagleskate.brand?execution=e2s1\u0026spm=..page_12046007.shoplazza%3A%2F%2Fapps%2Fpublic%2Fblocks%2Fimage_with_text%2F56125487021326335_1.1\u0026spm_prev=..index.footer_1.1#/?viewkey=signUpPreStart"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781679779836bc4053e",
+                "17816797798368abe722",
+                "1781679779836a94dbcc"
+              ]
+            },
+            "1781679779836f588dad": {
+              "type": "$card",
+              "settings": {
+                "button_text": "",
+                "layout": {
+                  "@media (--mobile)": {
+                    "column-gap": "8px",
+                    "row-gap": "0px"
+                  },
+                  "align-items": "flex-start",
+                  "column-gap": "16px",
+                  "flex-direction": "column",
+                  "flex-wrap": "nowrap",
+                  "justify-content": "flex-start",
+                  "row-gap": "16px"
+                }
+              },
+              "blocks": {
+                "1781679779836765eb1e": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv class=\"cols_item_text cols_item_text-color-2 mce__content\"\u003e\n\u003cp\u003ePromote: Share your unique affiliate link through your website, blog, social media, or email.\u003c/p\u003e\n\u003c/div\u003e"
+                  },
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "178167977983688ffbab": {
+                  "type": "image/image",
+                  "settings": {
+                    "aspect_ratio": "unset",
+                    "image": "shopline://files/images/img_v3_0212o_c8b37021-1724-4eee-a984-8c0b32ade25g 1.webp",
+                    "size": {
+                      "@media (--mobile)": {
+                        "width": "100%"
+                      },
+                      "height": "auto",
+                      "width": "100%"
+                    },
+                    "spacing": {
+                      "@media (--mobile)": {
+                        "padding-inline-end": "0px",
+                        "padding-inline-start": "0px"
+                      },
+                      "padding-inline-end": "150px",
+                      "padding-inline-start": "100px"
+                    }
+                  },
+                  "blocks": {}
+                },
+                "178167977983699ce1c9": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Step 02"
+                  },
+                  "disabled": true,
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "178167977983688ffbab",
+                "178167977983699ce1c9",
+                "1781679779836765eb1e"
+              ]
+            }
+          },
+          "block_order": [
+            "1781679779836b24f638",
+            "1781679779836f588dad"
+          ]
+        }
+      },
+      "block_order": [
+        "17816797798367eb1162",
+        "1781679779836e97a9f7",
+        "178167977983670b4f73"
+      ],
+      "custom_css": [],
+      "name": "t:sections.text_columns_with_image.presets.presets_0.name"
+    },
+    "178168038560042db088": {
+      "type": "rich-text",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "14px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "14px"
+          },
+          "align-items": "center",
+          "column-gap": "28px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "28px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "0px",
+            "padding-block-start": "24px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "30px",
+          "padding-inline-end": "30px",
+          "padding-inline-start": "30px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "178168038560136c8b4e": {
+          "type": "rich-text",
+          "settings": {
+            "content": "\u003cdiv id=\"shoplaza-section-1735805478532\" class=\"shoplaza-section\" data-section-id=\"1735805478532\" data-section-type=\"shoplazza://apps/public/blocks/rich_text/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"rich__container  rich__narrow \" data-type=\"center\"\u003e\n\u003cdiv class=\"rich__blocks rich_text rich__enlarge-text\"\u003eHere is how you can join our Affiliate Program:\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735884618332\" class=\"shoplaza-section\" data-section-id=\"1735884618332\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\u0026nbsp;\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e",
+            "content_mobile": "\u003cdiv id=\"shoplaza-section-1735805478532\" class=\"shoplaza-section\" data-section-id=\"1735805478532\" data-section-type=\"shoplazza://apps/public/blocks/rich_text/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"rich__container  rich__narrow \" data-type=\"center\"\u003e\n\u003cdiv class=\"rich__blocks rich_text rich__enlarge-text\"\u003eHere is how you can join our Affiliate Program:\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735884618332\" class=\"shoplaza-section\" data-section-id=\"1735884618332\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\u0026nbsp;\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e"
+          },
+          "blocks": {}
+        },
+        "17816803856017c6cd0d": {
+          "type": "button-group",
+          "settings": {
+            "layout": {
+              "align-items": "center",
+              "column-gap": "14px",
+              "flex-direction": "row",
+              "flex-wrap": "nowrap",
+              "justify-content": "center",
+              "row-gap": "14px"
+            },
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "8px"
+            }
+          },
+          "disabled": true,
+          "blocks": {
+            "17816803856017f4b007": {
+              "type": "button",
+              "settings": {
+                "style": "primary",
+                "text": "Shop all",
+                "typography": "body2"
+              },
+              "blocks": {}
+            },
+            "17816803856019092746": {
+              "type": "button",
+              "settings": {
+                "style": "secondary",
+                "text": "Shop this",
+                "typography": "body2"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "17816803856019092746",
+            "17816803856017f4b007"
+          ]
+        },
+        "1781680385601b2987c9": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "How To Get Started?",
+            "text_align": "center",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1781680385601b2987c9",
+        "178168038560136c8b4e",
+        "17816803856017c6cd0d"
+      ],
+      "name": "t:sections.rich_text.presets.presets_0.name"
+    },
+    "17816804865456a8b046": {
+      "type": "image-with-text",
+      "settings": {
+        "color_scheme": "scheme-4",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "flex-start",
+            "column-gap": "10px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "10px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "0",
+          "flex-direction": "row",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "50px"
+        },
+        "overlap": false,
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "20px",
+            "padding-block-start": "0px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "0px",
+          "padding-inline-end": "0px",
+          "padding-inline-start": "400px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17816804865466dbf16e": {
+          "type": "image/image",
+          "settings": {
+            "aspect_ratio": "unset",
+            "image": "shopline://files/images/c771590d091b14b293e4b002a43f1a46.webp",
+            "size": {
+              "@media (--mobile)": {
+                "width": "100%"
+              },
+              "height": "auto",
+              "width": "60%"
+            },
+            "spacing": {
+              "padding-inline-start": "0px"
+            }
+          },
+          "blocks": {}
+        },
+        "1781680486546aadd2ce": {
+          "type": "$group",
+          "settings": {
+            "color_scheme": "scheme-1",
+            "layout": {
+              "@media (--mobile)": {
+                "align-items": "center",
+                "column-gap": "8px",
+                "flex-direction": "column",
+                "justify-content": "center",
+                "row-gap": "8px"
+              },
+              "align-items": "flex-start",
+              "column-gap": "20px",
+              "flex-direction": "column",
+              "flex-wrap": "nowrap",
+              "justify-content": "center",
+              "row-gap": "20px"
+            },
+            "spacing": {
+              "@media (--mobile)": {
+                "padding-block-end": "15px",
+                "padding-block-start": "15px",
+                "padding-inline-end": "0px",
+                "padding-inline-start": "0px"
+              },
+              "padding-block-end": "32px",
+              "padding-block-start": "32px",
+              "padding-inline-end": "0px",
+              "padding-inline-start": "150px"
+            }
+          },
+          "blocks": {
+            "17816804865460b009c2": {
+              "type": "rich-text",
+              "settings": {
+                "content": "\u003cp\u003e√ Publishers\u003c/p\u003e\n\u003cp\u003e√ Cycling Forums\u003c/p\u003e\n\u003cp\u003e√ Social Media Influencers\u003c/p\u003e\n\u003cp\u003e√ Website Owners\u003c/p\u003e\n\u003cp\u003e√ Tech Reviewers\u003c/p\u003e\n\u003cp\u003e√ Travel Bloggers\u003c/p\u003e\n\u003cp\u003e√ And More…\u003c/p\u003e",
+                "content_mobile": "\u003cp\u003e√ Publishers\u003c/p\u003e\n\u003cp\u003e√ Cycling Forums\u003c/p\u003e\n\u003cp\u003e√ Social Media Influencers\u003c/p\u003e\n\u003cp\u003e√ Website Owners\u003c/p\u003e\n\u003cp\u003e√ Tech Reviewers\u003c/p\u003e\n\u003cp\u003e√ Travel Bloggers\u003c/p\u003e\n\u003cp\u003e√ And More…\u003c/p\u003e",
+                "size": {
+                  "@media (--mobile)": {
+                    "width": "100%"
+                  },
+                  "height": "auto",
+                  "width": "100%"
+                },
+                "spacing": {
+                  "@media (--mobile)": {
+                    "padding-block-end": "0px",
+                    "padding-block-start": "0px",
+                    "padding-inline-end": "0px",
+                    "padding-inline-start": "0px"
+                  },
+                  "padding-block-end": "0px",
+                  "padding-block-start": "0px",
+                  "padding-inline-end": "0px",
+                  "padding-inline-start": "0px"
+                },
+                "text_align": "left",
+                "typography": "body3"
+              },
+              "blocks": {}
+            },
+            "17816804865461805e26": {
+              "type": "button",
+              "settings": {
+                "spacing": {
+                  "padding-block-end": "12px",
+                  "padding-block-start": "12px",
+                  "padding-inline-end": "20px",
+                  "padding-inline-start": "20px"
+                },
+                "text": "Optional button",
+                "typography": "body2"
+              },
+              "disabled": true,
+              "blocks": {}
+            },
+            "1781680486546a0c5381": {
+              "type": "subheading",
+              "settings": {
+                "subtitle": "",
+                "text": "Subtitle",
+                "typography": "body3"
+              },
+              "blocks": {}
+            },
+            "1781680486546b50b7fd": {
+              "type": "heading",
+              "settings": {
+                "text": "Who Can Apply?",
+                "typography": "title3"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "1781680486546a0c5381",
+            "1781680486546b50b7fd",
+            "17816804865460b009c2",
+            "17816804865461805e26"
+          ]
+        }
+      },
+      "block_order": [
+        "17816804865466dbf16e",
+        "1781680486546aadd2ce"
+      ],
+      "custom_css": [],
+      "name": "t:sections.image_with_text.presets.presets_0.name"
+    },
+    "17816812548651912ceb": {
+      "type": "rich-text",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "14px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "14px"
+          },
+          "align-items": "center",
+          "column-gap": "28px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "8px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "100px",
+          "padding-inline-end": "30px",
+          "padding-inline-start": "30px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "1781681254866216b4ea": {
+          "type": "button-group",
+          "settings": {
+            "layout": {
+              "align-items": "center",
+              "column-gap": "14px",
+              "flex-direction": "row",
+              "flex-wrap": "nowrap",
+              "justify-content": "center",
+              "row-gap": "14px"
+            },
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "8px"
+            }
+          },
+          "disabled": true,
+          "blocks": {
+            "1781681254866885ae96": {
+              "type": "button",
+              "settings": {
+                "style": "secondary",
+                "text": "Shop this",
+                "typography": "body2"
+              },
+              "blocks": {}
+            },
+            "1781681254866a4d820a": {
+              "type": "button",
+              "settings": {
+                "style": "primary",
+                "text": "Shop all",
+                "typography": "body2"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "1781681254866885ae96",
+            "1781681254866a4d820a"
+          ]
+        },
+        "1781681254866b1d468b": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "How To Contact Us?",
+            "text_align": "center",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        },
+        "1781681254866ccffe30": {
+          "type": "rich-text",
+          "settings": {
+            "content": "\u003cdiv id=\"shoplaza-section-1735805478532\" class=\"shoplaza-section\" data-section-id=\"1735805478532\" data-section-type=\"shoplazza://apps/public/blocks/rich_text/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"rich__container  rich__narrow \" data-type=\"center\"\u003e\n\u003cdiv class=\"rich__blocks rich_text rich__enlarge-text\"\u003e\n\u003cdiv id=\"shoplaza-section-1735884665674\" class=\"shoplaza-section\" data-section-id=\"1735884665674\" data-section-type=\"shoplazza://apps/public/blocks/rich_text/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"rich__container  rich__narrow \" data-type=\"center\"\u003e\n\u003cdiv class=\"rich__blocks rich_text rich__enlarge-text\"\u003e\u003cstrong\u003eYou can contact us via email affiliate@flyingeagleskate.com\u003c/strong\u003e\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735884618332\" class=\"shoplaza-section\" data-section-id=\"1735884618332\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\u0026nbsp;\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e",
+            "content_mobile": "\u003cdiv id=\"shoplaza-section-1735805478532\" class=\"shoplaza-section\" data-section-id=\"1735805478532\" data-section-type=\"shoplazza://apps/public/blocks/rich_text/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"rich__container  rich__narrow \" data-type=\"center\"\u003e\n\u003cdiv class=\"rich__blocks rich_text rich__enlarge-text\"\u003e\n\u003cdiv id=\"shoplaza-section-1735884665674\" class=\"shoplaza-section\" data-section-id=\"1735884665674\" data-section-type=\"shoplazza://apps/public/blocks/rich_text/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"rich__container  rich__narrow \" data-type=\"center\"\u003e\n\u003cdiv class=\"rich__blocks rich_text rich__enlarge-text\"\u003e\u003cstrong\u003eYou can contact us via email affiliate@flyingeagleskate.com\u003c/strong\u003e\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735884618332\" class=\"shoplaza-section\" data-section-id=\"1735884618332\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\u0026nbsp;\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "1781681254866b1d468b",
+        "1781681254866ccffe30",
+        "1781681254866216b4ea"
+      ],
+      "name": "t:sections.rich_text.presets.presets_0.name"
+    },
+    "1781681373746d306821": {
+      "type": "rich-text",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "14px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "14px"
+          },
+          "align-items": "center",
+          "column-gap": "28px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "8px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "0px",
+            "padding-block-start": "24px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "60px",
+          "padding-inline-end": "30px",
+          "padding-inline-start": "30px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17816813737463085099": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Why Join FlyingEagle Affiliate Program?",
+            "text_align": "center",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        },
+        "1781681373746380bfd6": {
+          "type": "button-group",
+          "settings": {
+            "layout": {
+              "align-items": "center",
+              "column-gap": "14px",
+              "flex-direction": "row",
+              "flex-wrap": "nowrap",
+              "justify-content": "center",
+              "row-gap": "14px"
+            },
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "8px"
+            }
+          },
+          "disabled": true,
+          "blocks": {
+            "178168137374663a1955": {
+              "type": "button",
+              "settings": {
+                "style": "primary",
+                "text": "Shop all",
+                "typography": "body2"
+              },
+              "blocks": {}
+            },
+            "178168137374693b2610": {
+              "type": "button",
+              "settings": {
+                "style": "secondary",
+                "text": "Shop this",
+                "typography": "body2"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "178168137374693b2610",
+            "178168137374663a1955"
+          ]
+        },
+        "17816813737465e3e6b3": {
+          "type": "rich-text",
+          "settings": {
+            "content": "\u003cdiv id=\"shoplaza-section-1735805478532\" class=\"shoplaza-section\" data-section-id=\"1735805478532\" data-section-type=\"shoplazza://apps/public/blocks/rich_text/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"rich__container  rich__narrow \" data-type=\"center\"\u003e\n\u003cdiv class=\"rich__blocks rich_text rich__enlarge-text\"\u003eAs a FlyingEagle Affiliate, you will earn commission for each sale you\u003cbr\u003epromote. Here’s why you should join us.\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e",
+            "content_mobile": "\u003cdiv id=\"shoplaza-section-1735805478532\" class=\"shoplaza-section\" data-section-id=\"1735805478532\" data-section-type=\"shoplazza://apps/public/blocks/rich_text/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"rich__container  rich__narrow \" data-type=\"center\"\u003e\n\u003cdiv class=\"rich__blocks rich_text rich__enlarge-text\"\u003eAs a FlyingEagle Affiliate, you will earn commission for each sale you\u003cbr\u003epromote. Here’s why you should join us.\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735884618332\" class=\"shoplaza-section\" data-section-id=\"1735884618332\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\u0026nbsp;\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17816813737463085099",
+        "17816813737465e3e6b3",
+        "1781681373746380bfd6"
+      ],
+      "name": "t:sections.rich_text.presets.presets_0.name"
+    },
+    "1781681590707446e643": {
+      "type": "text-columns-with-image",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "stretch",
+          "column-gap": "0px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "0px"
+        },
+        "show_card_background": "hidden",
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "0px",
+          "padding-inline-end": "100px",
+          "padding-inline-start": "100px"
+        }
+      },
+      "disabled": true,
+      "blocks": {
+        "17816815907081d0bab2": {
+          "type": "$view-more",
+          "settings": {},
+          "disabled": true,
+          "blocks": {}
+        },
+        "17816815907089e936a0": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Text columns with images",
+            "text_align": "left",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "disabled": true,
+          "blocks": {}
+        },
+        "1781681590708da2c826": {
+          "type": "$card-group",
+          "settings": {
+            "content_alignment": "left",
+            "image_width": "100%"
+          },
+          "blocks": {
+            "17816815907086675760": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "17816815907082b27f95": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Great Commission"
+                  },
+                  "blocks": {}
+                },
+                "17816815907085727c2b": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/d173e5c5ce811cab3751051503b7b855.webp"
+                  },
+                  "blocks": {}
+                },
+                "17816815907086820b37": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv class=\"cols_item_text cols_item_text-color-1 mce__content\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-1 mce__content\"\u003e\n\u003cp\u003eEarn Generous Commissions Up To 3%\u003c/p\u003e\n\u003c/div\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "17816815907085727c2b",
+                "17816815907082b27f95",
+                "17816815907086820b37"
+              ]
+            },
+            "1781681590708a8b86b7": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "1781681590708a0e65fd": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv id=\"shoplaza-section-1735884618332\" class=\"shoplaza-section\" data-section-id=\"1735884618332\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-3 mce__content\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-3 mce__content\"\u003e\n\u003cp\u003eJust Sign Up \u0026amp; Start Right Away\u003c/p\u003e\n\u003c/div\u003e\n\u003cbr\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735877796538\" class=\"shoplaza-section\" data-section-id=\"1735877796538\" data-section-type=\"shoplazza://apps/public/blocks/image_with_text/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"image_with_text page-container\"\u003e\n\u003cdiv class=\"image_with_text-container image_text_container\"\u003e\n\u003cdiv class=\"image_with_text-image\"\u003e\u0026nbsp;\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                },
+                "1781681590708d6c581f": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/fcd70bed5af0e71cb3247a4eead68db5.webp"
+                  },
+                  "blocks": {}
+                },
+                "1781681590708e07a201": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Step 03",
+                    "typography": "title5"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781681590708d6c581f",
+                "1781681590708e07a201",
+                "1781681590708a0e65fd"
+              ]
+            },
+            "1781681590708fe925ec": {
+              "type": "$card",
+              "settings": {
+                "button_text": "",
+                "layout": {
+                  "@media (--mobile)": {
+                    "column-gap": "8px",
+                    "row-gap": "8px"
+                  },
+                  "align-items": "flex-start",
+                  "column-gap": "16px",
+                  "flex-direction": "column",
+                  "flex-wrap": "nowrap",
+                  "justify-content": "flex-start",
+                  "row-gap": "16px"
+                }
+              },
+              "blocks": {
+                "178168159070855b8d2b": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/4bdc66524de1bb31604f80daa990b165.webp"
+                  },
+                  "blocks": {}
+                },
+                "178168159070865b50f3": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv class=\"cols_item_text cols_item_text-color-2 mce__content\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-2 mce__content\"\u003e\n\u003cp\u003eExtended 30-Day Tracking for Your Sales\u003c/p\u003e\n\u003c/div\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                },
+                "1781681590708a220f66": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Long Cookie Period"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "178168159070855b8d2b",
+                "1781681590708a220f66",
+                "178168159070865b50f3"
+              ]
+            },
+            "178168160209821cef0e": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "17816816020982d8feee": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv id=\"shoplaza-section-1735884618332\" class=\"shoplaza-section\" data-section-id=\"1735884618332\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-3 mce__content\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-4 mce__content\"\u003e\n\u003cp\u003e100% Free. No Costs, All Rewards\u003c/p\u003e\n\u003c/div\u003e\n\u003cbr\u003e\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735877796538\" class=\"shoplaza-section\" data-section-id=\"1735877796538\" data-section-type=\"shoplazza://apps/public/blocks/image_with_text/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"image_with_text page-container\"\u003e\n\u003cdiv class=\"image_with_text-container image_text_container\"\u003e\n\u003cdiv class=\"image_with_text-image\"\u003e\u0026nbsp;\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                },
+                "17816816020984bc0068": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Free of Charge"
+                  },
+                  "blocks": {}
+                },
+                "1781681602098c793f2b": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/20ffaeb4ac618c766f6fac209507a76b.webp"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781681602098c793f2b",
+                "17816816020984bc0068",
+                "17816816020982d8feee"
+              ]
+            },
+            "1781681604689c1742e6": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "178168160468949118ad": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Own Your Account"
+                  },
+                  "blocks": {}
+                },
+                "178168160468984eb0c1": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv id=\"shoplaza-section-1735884618332\" class=\"shoplaza-section\" data-section-id=\"1735884618332\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-3 mce__content\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-5 mce__content\"\u003e\n\u003cp\u003eFull Control of Your Affiliate Profile\u003c/p\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                },
+                "1781681604689eeb21ce": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/ef0be3ffcf0e43ef6c41f2293c3f3ab8 (1).webp"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781681604689eeb21ce",
+                "178168160468949118ad",
+                "178168160468984eb0c1"
+              ]
+            },
+            "17816816075148e1f139": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "178168160751469e034a": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv id=\"shoplaza-section-1735884618332\" class=\"shoplaza-section\" data-section-id=\"1735884618332\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-3 mce__content\"\u003e\n\u003cdiv id=\"shoplaza-section-1735805457519\" class=\"shoplaza-section\" data-section-id=\"1735805457519\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-6 mce__content\"\u003e\n\u003cdiv id=\"shoplaza-section-1735805457519\" class=\"shoplaza-section\" data-section-id=\"1735805457519\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-6 mce__content\"\u003e\n\u003cp\u003eStore/ Promotional Banners \u0026amp; Much More\u003c/p\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735805519255\" class=\"shoplaza-section\" data-section-id=\"1735805519255\" data-section-type=\"shoplazza://apps/public/blocks/customize_page/56125487021326335\"\u003e\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735885426743\" class=\"shoplaza-section\" data-section-id=\"1735885426743\" data-section-type=\"featured_collection\" data-section-style=\"\"\u003e\n\u003cdiv class=\"featured__collection-wrapper \"\u003e\n\u003cdiv class=\"text-center items-center page-container\"\u003e\n\u003cdiv class=\"justify-between items-center flex break-words featured-collection-title-wrap \"\u003e\u0026nbsp;\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735805519255\" class=\"shoplaza-section\" data-section-id=\"1735805519255\" data-section-type=\"shoplazza://apps/public/blocks/customize_page/56125487021326335\"\u003e\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735885426743\" class=\"shoplaza-section\" data-section-id=\"1735885426743\" data-section-type=\"featured_collection\" data-section-style=\"\"\u003e\n\u003cdiv class=\"featured__collection-wrapper \"\u003e\u0026nbsp;\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                },
+                "178168160751499c05ee": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Promotional Material"
+                  },
+                  "blocks": {}
+                },
+                "1781681607514ae36a9e": {
+                  "type": "image/image",
+                  "settings": {
+                    "image": "shopline://files/images/93aedf82772f830dfd165514bcc3e1e9.webp"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781681607514ae36a9e",
+                "178168160751499c05ee",
+                "178168160751469e034a"
+              ]
+            }
+          },
+          "block_order": [
+            "17816815907086675760",
+            "1781681590708fe925ec",
+            "1781681590708a8b86b7",
+            "178168160209821cef0e",
+            "1781681604689c1742e6",
+            "17816816075148e1f139"
+          ]
+        }
+      },
+      "block_order": [
+        "17816815907089e936a0",
+        "1781681590708da2c826",
+        "17816815907081d0bab2"
+      ],
+      "name": "t:sections.text_columns_with_image.presets.presets_0.name"
+    },
+    "178168260861125ca44c": {
+      "type": "text-columns-with-image",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "center",
+          "column-gap": "30px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "30px"
+        },
+        "show_card_background": "hidden",
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "0px",
+            "padding-block-start": "0px",
+            "padding-inline-end": "0px",
+            "padding-inline-start": "0px"
+          },
+          "padding-block-end": "0px",
+          "padding-block-start": "30px",
+          "padding-inline-end": "100px",
+          "padding-inline-start": "100px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17816826086120224cba": {
+          "type": "$view-more",
+          "settings": {},
+          "disabled": true,
+          "blocks": {}
+        },
+        "1781682608612186fe6a": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Text columns with images",
+            "text_align": "left",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "disabled": true,
+          "blocks": {}
+        },
+        "178168260861230db867": {
+          "type": "$card-group",
+          "settings": {
+            "image_width": "100%"
+          },
+          "blocks": {
+            "178168260861218e4038": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "1781682608612017c9dc": {
+                  "type": "image/image",
+                  "settings": {
+                    "border_radius": 6,
+                    "image": "shopline://files/images/fcd70bed5af0e71cb3247a4eead68db5_7572480565552631324.webp"
+                  },
+                  "blocks": {}
+                },
+                "1781682608612385b946": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Simple Process"
+                  },
+                  "blocks": {}
+                },
+                "1781682608612d0455ac": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv class=\"cols_item_text cols_item_text-color-3 mce__content\"\u003e\n\u003cp\u003eJust Sign Up \u0026amp; Start Right Away\u003c/p\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781682608612017c9dc",
+                "1781682608612385b946",
+                "1781682608612d0455ac"
+              ]
+            },
+            "17816826086124491fad": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "17816826086120d32f42": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv class=\"cols_item_text cols_item_text-color-1 mce__content\"\u003e\n\u003cp\u003eEarn Generous Commissions Up To 3%\u003c/p\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                },
+                "1781682608612462182f": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Great Commission"
+                  },
+                  "blocks": {}
+                },
+                "1781682608612819f4d4": {
+                  "type": "image/image",
+                  "settings": {
+                    "border_radius": 6,
+                    "image": "shopline://files/images/d173e5c5ce811cab3751051503b7b855_7572479835257184454.webp"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781682608612819f4d4",
+                "1781682608612462182f",
+                "17816826086120d32f42"
+              ]
+            },
+            "17816826086129f2279d": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "17816826086128b7cdcf": {
+                  "type": "image/image",
+                  "settings": {
+                    "border_radius": 6,
+                    "image": "shopline://files/images/4bdc66524de1bb31604f80daa990b165_7572480346073091587.webp"
+                  },
+                  "blocks": {}
+                },
+                "1781682608612baca293": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv class=\"cols_item_text cols_item_text-color-2 mce__content\"\u003e\n\u003cp\u003eExtended 30-Day Tracking for Your Sales\u003c/p\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                },
+                "1781682608612ecc77ec": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Long Cookie Period"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "17816826086128b7cdcf",
+                "1781682608612ecc77ec",
+                "1781682608612baca293"
+              ]
+            },
+            "1781682629602b9aed8d": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "17816826296021117804": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Free of Charge"
+                  },
+                  "blocks": {}
+                },
+                "178168262960275f82ee": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv class=\"cols_item_text cols_item_text-color-4 mce__content\"\u003e\n\u003cp\u003e100% Free. No Costs, All Rewards\u003c/p\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                },
+                "1781682629602ca67b61": {
+                  "type": "image/image",
+                  "settings": {
+                    "border_radius": 6,
+                    "image": "shopline://files/images/20ffaeb4ac618c766f6fac209507a76b_7572480873380979114.webp"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781682629602ca67b61",
+                "17816826296021117804",
+                "178168262960275f82ee"
+              ]
+            },
+            "17816826330125590137": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "178168263301127ddd7a": {
+                  "type": "image/image",
+                  "settings": {
+                    "border_radius": 6,
+                    "image": "shopline://files/images/ef0be3ffcf0e43ef6c41f2293c3f3ab8.webp"
+                  },
+                  "blocks": {}
+                },
+                "1781682633011abea9a4": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Own Your Account"
+                  },
+                  "blocks": {}
+                },
+                "1781682633011d98376b": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv class=\"cols_item_text cols_item_text-color-5 mce__content\"\u003e\n\u003cp\u003eFull Control of Your Affiliate Profile\u003c/p\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "178168263301127ddd7a",
+                "1781682633011abea9a4",
+                "1781682633011d98376b"
+              ]
+            },
+            "17816826360825401f57": {
+              "type": "$card",
+              "settings": {
+                "button_text": ""
+              },
+              "blocks": {
+                "178168263608268454ae": {
+                  "type": "$title",
+                  "settings": {
+                    "title": "Promotional Material"
+                  },
+                  "blocks": {}
+                },
+                "17816826360827ef9203": {
+                  "type": "$text",
+                  "settings": {
+                    "text": "\u003cdiv id=\"shoplaza-section-1735805457519\" class=\"shoplaza-section\" data-section-id=\"1735805457519\" data-section-type=\"shoplazza://apps/public/blocks/images_text_cols/56125487021326335\" data-section-style=\"\"\u003e\n\u003cdiv class=\"page-container\"\u003e\n\u003cdiv class=\"cols-container\"\u003e\n\u003cdiv class=\"cols_item_text cols_item_text-color-6 mce__content\"\u003e\n\u003cp\u003eStore/ Promotional Banners \u0026amp; Much More\u003c/p\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735805519255\" class=\"shoplaza-section\" data-section-id=\"1735805519255\" data-section-type=\"shoplazza://apps/public/blocks/customize_page/56125487021326335\"\u003e\u003c/div\u003e\n\u003cdiv id=\"shoplaza-section-1735885426743\" class=\"shoplaza-section\" data-section-id=\"1735885426743\" data-section-type=\"featured_collection\" data-section-style=\"\"\u003e\n\u003cdiv class=\"featured__collection-wrapper \"\u003e\u0026nbsp;\u003c/div\u003e\n\u003c/div\u003e"
+                  },
+                  "blocks": {}
+                },
+                "1781682636082a79d91b": {
+                  "type": "image/image",
+                  "settings": {
+                    "border_radius": 6,
+                    "image": "shopline://files/images/93aedf82772f830dfd165514bcc3e1e9_7572481214294008277.webp"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1781682636082a79d91b",
+                "178168263608268454ae",
+                "17816826360827ef9203"
+              ]
+            }
+          },
+          "block_order": [
+            "17816826086124491fad",
+            "17816826086129f2279d",
+            "178168260861218e4038",
+            "1781682629602b9aed8d",
+            "17816826330125590137",
+            "17816826360825401f57"
+          ]
+        }
+      },
+      "block_order": [
+        "1781682608612186fe6a",
+        "178168260861230db867",
+        "17816826086120224cba"
+      ],
+      "name": "t:sections.text_columns_with_image.presets.presets_0.name"
+    },
+    "main-page": {
+      "type": "main-page",
+      "settings": {
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "40px",
+            "padding-left": "0",
+            "padding-right": "0",
+            "padding-top": "40px"
+          },
+          "padding-bottom": "80px",
+          "padding-left": "210px",
+          "padding-right": "210px",
+          "padding-top": "80px"
+        }
+      },
+      "disabled": true,
+      "blocks": {}
+    }
+  },
+  "order": [
+    "main-page",
+    "175878268191223cf486",
+    "17587828551248944846",
+    "17588682962966cdbaff",
+    "17816775024587ae8219",
+    "17816797798351643791",
+    "178168038560042db088",
+    "1781678743616424e443",
+    "17816804865456a8b046",
+    "1781681590707446e643",
+    "17816812548651912ceb",
+    "1781681373746d306821",
+    "178168260861125ca44c",
+    "17588682740718e279fc"
+  ]
+}

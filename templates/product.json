@@ -1,0 +1,683 @@
+{
+  "sections": {
+    "1760958043506a517a3e": {
+      "type": "image-with-text",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "flex-start",
+            "column-gap": "10px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "10px"
+          },
+          "align-items": "center",
+          "column-gap": "0",
+          "flex-direction": "row",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "50px"
+        },
+        "overlap": false,
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "20px",
+            "padding-block-start": "30px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "60px",
+          "padding-block-start": "60px",
+          "padding-inline-end": "30px",
+          "padding-inline-start": "30px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "1760958043507477e727": {
+          "type": "$group",
+          "settings": {
+            "color_scheme": "scheme-1"
+          },
+          "blocks": {
+            "17609580435075467f3a": {
+              "type": "rich-text",
+              "settings": {
+                "content": "\u003cspan style=\"color: #000000;\"\u003eWe don’t chase thread counts. Not because they don’t matter—but because true quality goes far beyond threads per square inch. Here’s what we prioritize instead:\u003c/span\u003e\u003cbr\u003e\n\u003cul\u003e\n\u003cli\u003e\u003cspan style=\"color: #000000;\"\u003e​Finest Organic Materials: We start with the purest, ethically sourced organic cotton, silk, or linen—fibers chosen for their strength, softness, and ability to age gracefully. No shortcuts, no compromises.\u003c/span\u003e\u003c/li\u003e\n\u003cli\u003e\u003cspan style=\"color: #000000;\"\u003e​Meticulous Weaving: Every thread is woven with care, using time-honored techniques that preserve the integrity of the fabric. No rough edges, no fraying—just smooth, durable construction.\u003c/span\u003e\u003c/li\u003e\n\u003cli\u003e\u003cspan style=\"color: #000000;\"\u003e​Gentle Finishing: Harsh chemicals? Never. We use plant-based dyes, natural softeners, and low-impact processes to finish our threads, ensuring they stay breathable, hypoallergenic, and kind to your skin.\u003c/span\u003e\u003c/li\u003e\n\u003c/ul\u003e",
+                "text_align": "left"
+              },
+              "blocks": {}
+            },
+            "17609580435075b51d25": {
+              "type": "heading",
+              "settings": {
+                "text": "WHAT REALLY MAKES OUR THREADS UNBEATABLE?​​",
+                "text_align": "left",
+                "typography": "typography-default"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "17609580435075b51d25",
+            "17609580435075467f3a"
+          ]
+        },
+        "17609580435078276496": {
+          "type": "image/image",
+          "settings": {
+            "image": "shopline://shop_images/蒙版.png"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17609580435078276496",
+        "1760958043507477e727"
+      ],
+      "name": "t:sections.image_with_text.presets.presets_0.name"
+    },
+    "17612247083760d91d4b": {
+      "type": "apps",
+      "settings": {
+        "sync_margins_with_theme": true
+      },
+      "disabled": false,
+      "blocks": {
+        "17612247083770daa696": {
+          "type": "shopline://apps/商品评价/blocks/comment-list/bd4a09d9-7542-4e11-931c-19fe441576aa",
+          "settings": {
+            "head_text_align": "left",
+            "hide_component": false,
+            "mb_comment_num": "6",
+            "mb_header_size": "3",
+            "mb_turn_page": "2",
+            "mobile_sort_type": "1",
+            "padding_config": {
+              "mobile": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "pc": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              }
+            },
+            "pc_comment_num": "12",
+            "pc_header_size": "3",
+            "pc_turn_page": "2",
+            "sort_by": "1"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17612247083770daa696"
+      ]
+    },
+    "1767841433227c6dd843": {
+      "type": "breadcrumb",
+      "settings": {},
+      "disabled": false,
+      "blocks": {
+        "17678414332282683494": {
+          "type": "breadcrumb/breadcrumb",
+          "settings": {
+            "size": {
+              "height": "50px",
+              "width": "100%"
+            }
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17678414332282683494"
+      ],
+      "name": "t:sections.breadcrumb.presets.presets_0.name"
+    },
+    "1781659880851d9565cf": {
+      "type": "apps",
+      "settings": {
+        "sync_margins_with_theme": true
+      },
+      "disabled": false,
+      "blocks": {
+        "178165988085220912ec": {
+          "type": "shopline://apps/组合销售/blocks/bundle-products/23a516e0-73c0-4bee-abea-2054ab3b348c",
+          "settings": {},
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "178165988085220912ec"
+      ]
+    },
+    "main-product-info": {
+      "type": "main-product",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "has_default_variant": true,
+        "hide_other_variants": false,
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "column-gap": "60px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "row-gap": "20px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "20px",
+            "padding-block-start": "20px"
+          },
+          "padding-block-end": "60px",
+          "padding-block-start": "30px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "main": {
+          "type": "$product-main",
+          "settings": {},
+          "blocks": {
+            "info": {
+              "type": "$product-info",
+              "settings": {
+                "layout": {
+                  "column-gap": "20px",
+                  "flex-direction": "column",
+                  "flex-wrap": "nowrap",
+                  "row-gap": "12px"
+                }
+              },
+              "blocks": {
+                "17585312199928990148": {
+                  "type": "product-inventory",
+                  "settings": {
+                    "inventory_threshold": 10,
+                    "show_inventory_quantity": true
+                  },
+                  "blocks": {},
+                  "block_order": []
+                },
+                "17585317442823ef963b": {
+                  "type": "product/_detail-sell-info",
+                  "settings": {
+                    "direction": "horizontal"
+                  },
+                  "disabled": false,
+                  "blocks": {
+                    "17585317442833f6c7a3": {
+                      "type": "product/_detail-sell-info-row",
+                      "settings": {
+                        "custom_info_icon": "shopline://shop_images/14-day returns.png",
+                        "info_icon": "leaf",
+                        "info_text": "14-day returns"
+                      },
+                      "blocks": {}
+                    },
+                    "1758531744283508d0ec": {
+                      "type": "product/_detail-sell-info-row",
+                      "settings": {
+                        "custom_info_icon": "shopline://shop_images/Secure payments.png",
+                        "info_icon": "package",
+                        "info_text": "Secure payments"
+                      },
+                      "blocks": {}
+                    },
+                    "175853174428350ef62e": {
+                      "type": "product/_detail-sell-info-row",
+                      "settings": {
+                        "custom_info_icon": "shopline://shop_images/Chat with us.png",
+                        "info_icon": "checkmark",
+                        "info_text": "Chat with us"
+                      },
+                      "disabled": false,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "175853174428350ef62e",
+                    "1758531744283508d0ec",
+                    "17585317442833f6c7a3"
+                  ]
+                },
+                "1760957753895fcad9be": {
+                  "type": "product/_detail-breadcrumb",
+                  "settings": {
+                    "layout": {
+                      "align-items": "flex-start",
+                      "column-gap": "10px",
+                      "flex-wrap": "nowrap",
+                      "row-gap": "5px"
+                    },
+                    "show_breadcrumb_desktop": true,
+                    "show_breadcrumb_mobile": false,
+                    "size": {
+                      "height": "auto",
+                      "width": "100%"
+                    }
+                  },
+                  "blocks": {},
+                  "block_order": []
+                },
+                "1760957770880a3c014c": {
+                  "type": "product/_detail-additional",
+                  "settings": {
+                    "custom_page": "",
+                    "description": "Crafted from premium cotton and filled with ultra-fine microfiber for a soft, breathable feel. Designed to deliver year-round comfort.",
+                    "enabled_fold": true,
+                    "icon": "faq",
+                    "title": "Materials"
+                  },
+                  "blocks": {},
+                  "block_order": []
+                },
+                "17609578264267074e81": {
+                  "type": "product/_detail-additional",
+                  "settings": {
+                    "custom_page": "",
+                    "description": "\u003cul\u003e\n\u003cli\u003eMachine wash separately in cold water (below 30°C) on a gentle cycle\u003c/li\u003e\n\u003cli\u003eTumble dry on low to medium heat; avoid high heat to protect fabric integrity\u003c/li\u003e\n\u003cli\u003eRemove promptly after drying to prevent wrinkles\u003c/li\u003e\n\u003cli\u003eIron on low heat (110–120°C) with a thin cloth barrier if needed\u003c/li\u003e\n\u003cli\u003eAvoid bleach and harsh detergents\u003c/li\u003e\n\u003cli\u003eStore fully dry in a cool, well-ventilated space\u003c/li\u003e\n\u003c/ul\u003e",
+                    "enabled_fold": true,
+                    "icon": "customer",
+                    "title": "Care \u0026 Use"
+                  },
+                  "blocks": {},
+                  "block_order": []
+                },
+                "1760957874744f784e7c": {
+                  "type": "product/_detail-additional",
+                  "settings": {
+                    "custom_page": "",
+                    "description": "\u003cul\u003e\n\u003cli\u003eWe want you to love your purchase. Enjoy 14-day postage-paid returns for a worry-free shopping experience.\u003c/li\u003e\n\u003cli\u003eReturn or exchange within 14 days of receipt\u003c/li\u003e\n\u003cli\u003eItems must be unused and in their original packaging\u003c/li\u003e\n\u003cli\u003ePostage covered for domestic returns\u003c/li\u003e\n\u003c/ul\u003e",
+                    "enabled_fold": true,
+                    "icon": "package",
+                    "title": "Returns"
+                  },
+                  "blocks": {},
+                  "block_order": []
+                },
+                "1760957950001fe6eec8": {
+                  "type": "product/_detail-additional",
+                  "settings": {
+                    "custom_page": "",
+                    "description": "\u003cul\u003e\n\u003cli\u003eResponsibly crafted with low-impact dyes and minimal water use\u003c/li\u003e\n\u003cli\u003eEthically sourced cotton from verified suppliers\u003c/li\u003e\n\u003cli\u003eDurable design reduces waste through long-lasting quality\u003c/li\u003e\n\u003cli\u003eShipped in recyclable, eco-conscious packaging\u003c/li\u003e\n\u003c/ul\u003e",
+                    "enabled_fold": true,
+                    "icon": "gift",
+                    "title": "Sustainability"
+                  },
+                  "blocks": {},
+                  "block_order": []
+                },
+                "1765168633493ec6c49b": {
+                  "type": "shopline://apps/Flash Sales/blocks/promotion-product-banner/a73216bd-13e9-49c3-9b0b-3e7fca874620",
+                  "settings": {},
+                  "disabled": false,
+                  "blocks": {}
+                },
+                "1766998062894674f19d": {
+                  "type": "image/image",
+                  "settings": {
+                    "aspect_ratio": "unset",
+                    "border_radius": 0,
+                    "image": "shopline://shop_images/seel2.png",
+                    "mask_opacity": 0,
+                    "size": {
+                      "height": "auto",
+                      "width": "100%"
+                    }
+                  },
+                  "blocks": {},
+                  "block_order": []
+                },
+                "17669981118011c8f3c3": {
+                  "type": "image/image",
+                  "settings": {
+                    "aspect_ratio": "unset",
+                    "border_radius": 0,
+                    "image": "shopline://shop_images/seel.png",
+                    "mask_opacity": 0,
+                    "size": {
+                      "height": "auto",
+                      "width": "100%"
+                    }
+                  },
+                  "blocks": {},
+                  "block_order": []
+                },
+                "17678609719623d4c9f1": {
+                  "type": "image/image",
+                  "settings": {
+                    "aspect_ratio": "unset",
+                    "border_radius": 0,
+                    "image": "${product.metafields.my_fields.icon.value}",
+                    "mask_opacity": 0,
+                    "size": {
+                      "height": "auto",
+                      "width": "50%"
+                    }
+                  },
+                  "disabled": true,
+                  "blocks": {},
+                  "block_order": []
+                },
+                "17678618265371439aa5": {
+                  "type": "text",
+                  "settings": {
+                    "background_color": "rgba(0,0,0,0)",
+                    "background_opacity": 100,
+                    "border_radius": 0,
+                    "size": {
+                      "height": "auto",
+                      "width": "100%"
+                    },
+                    "spacing": {
+                      "padding-bottom": "0px",
+                      "padding-left": "0px",
+                      "padding-right": "0px",
+                      "padding-top": "0px"
+                    },
+                    "text": "{{{product | get_metafield(\"my_fields\", \"ShamSet\") | metafield_text()}}}",
+                    "text_align": "center",
+                    "text_align_mobile": "center",
+                    "typography": "typography-default",
+                    "use_custom_background_style": true
+                  },
+                  "disabled": true,
+                  "blocks": {},
+                  "block_order": []
+                },
+                "buy-buttons": {
+                  "type": "product/_detail-buy-buttons",
+                  "settings": {},
+                  "blocks": {}
+                },
+                "description": {
+                  "type": "product-description",
+                  "settings": {
+                    "content": "",
+                    "product": "",
+                    "spacing": {
+                      "@media (--mobile)": {
+                        "padding-block-end": "20px",
+                        "padding-block-start": "20px",
+                        "padding-inline-end": "0px",
+                        "padding-inline-start": "0px"
+                      },
+                      "padding-block-end": "0px",
+                      "padding-block-start": "0px",
+                      "padding-inline-end": "0px",
+                      "padding-inline-start": "0px"
+                    },
+                    "text_align": "left"
+                  },
+                  "disabled": false,
+                  "blocks": {}
+                },
+                "price": {
+                  "type": "product/_detail-price",
+                  "settings": {
+                    "origin_price_desktop_font_size": "body2",
+                    "origin_price_mobile_font_size": "mobile-body1",
+                    "sale_font_bold": true,
+                    "sale_price_desktop_font_size": "body1",
+                    "sale_price_mobile_font_size": "mobile-body1",
+                    "save_price_desktop_font_size": "body3"
+                  },
+                  "blocks": {}
+                },
+                "quantity-selector": {
+                  "type": "product/_detail-quantity-selector",
+                  "settings": {
+                    "layout_direction": "column",
+                    "width": "half"
+                  },
+                  "blocks": {}
+                },
+                "title": {
+                  "type": "product/_detail-heading",
+                  "settings": {
+                    "desktop_font_size": "title5"
+                  },
+                  "blocks": {}
+                },
+                "variant-picker": {
+                  "type": "product/_detail-variant-picker",
+                  "settings": {
+                    "desktop_layout_direction": "column",
+                    "enabled_color_swatch": true
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "title",
+                "price",
+                "17678618265371439aa5",
+                "17678609719623d4c9f1",
+                "1765168633493ec6c49b",
+                "1760957753895fcad9be",
+                "variant-picker",
+                "quantity-selector",
+                "17585312199928990148",
+                "buy-buttons",
+                "17585317442823ef963b",
+                "description",
+                "1760957770880a3c014c",
+                "1760957874744f784e7c",
+                "17609578264267074e81",
+                "1760957950001fe6eec8",
+                "1766998062894674f19d",
+                "17669981118011c8f3c3"
+              ]
+            },
+            "media-group": {
+              "type": "$product-media-group",
+              "settings": {},
+              "blocks": {
+                "media": {
+                  "type": "$product-media",
+                  "settings": {
+                    "desktop_image_fill_type": "cover",
+                    "desktop_layout": "thumbnail-flatten",
+                    "desktop_thumbnail_position": "beside",
+                    "desktop_thumbnail_size": "medium",
+                    "desktop_zoom_type": "slider",
+                    "mobile_image_fill_type": "contain",
+                    "mobile_layout": "show-thumbnail",
+                    "show_zoom_icon": false
+                  },
+                  "disabled": false,
+                  "blocks": {
+                    "media-layer": {
+                      "type": "$product-media-layer",
+                      "settings": {},
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "media-layer"
+                  ]
+                }
+              },
+              "block_order": [
+                "media"
+              ]
+            }
+          },
+          "block_order": [
+            "media-group",
+            "info"
+          ]
+        }
+      },
+      "block_order": [
+        "main"
+      ],
+      "custom_css": []
+    },
+    "recommended-product": {
+      "type": "recommended-product",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "20px",
+            "padding-top": "20px"
+          },
+          "padding-bottom": "60px",
+          "padding-top": "60px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "recommended-product__heading": {
+          "type": "heading",
+          "settings": {
+            "text": "You May Also Like",
+            "text_align": "left"
+          },
+          "blocks": {}
+        },
+        "recommended-product__list": {
+          "type": "product-list/list",
+          "settings": {
+            "desktop_columns": 4,
+            "desktop_enable_slider": true,
+            "mobile_columns": 2,
+            "mobile_enable_slider": true,
+            "page_size": 4
+          },
+          "blocks": {
+            "recommended-product__list__card": {
+              "type": "product-card/card",
+              "settings": {
+                "product": ""
+              },
+              "blocks": {
+                "recommended-product__list__card__image": {
+                  "type": "product-image",
+                  "settings": {
+                    "aspect_ratio": "1/1",
+                    "product": ""
+                  },
+                  "blocks": {
+                    "recommended-product__list__card__image__layer-1": {
+                      "type": "product-card/_layer",
+                      "settings": {
+                        "layout": {
+                          "align-items": "flex-end"
+                        }
+                      },
+                      "blocks": {},
+                      "block_order": []
+                    },
+                    "recommended-product__list__card__image__layer-2": {
+                      "type": "product-card/_layer",
+                      "settings": {
+                        "layout": {
+                          "justify-content": "flex-end"
+                        }
+                      },
+                      "blocks": {
+                        "recommended-product__list__card__image__layer-2__quick-add": {
+                          "type": "product-card/_quick-add",
+                          "settings": {},
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "recommended-product__list__card__image__layer-2__quick-add"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "recommended-product__list__card__image__layer-1",
+                    "recommended-product__list__card__image__layer-2"
+                  ]
+                },
+                "recommended-product__list__card__info": {
+                  "type": "product-card/_info",
+                  "settings": {},
+                  "blocks": {
+                    "recommended-product__list__card__info__buy-button": {
+                      "type": "product-buy-button",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    },
+                    "recommended-product__list__card__info__description": {
+                      "type": "product-card/_description",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    },
+                    "recommended-product__list__card__info__price": {
+                      "type": "product-price",
+                      "settings": {},
+                      "blocks": {}
+                    },
+                    "recommended-product__list__card__info__title": {
+                      "type": "product-title",
+                      "settings": {},
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "recommended-product__list__card__info__title",
+                    "recommended-product__list__card__info__price",
+                    "recommended-product__list__card__info__description",
+                    "recommended-product__list__card__info__buy-button"
+                  ]
+                }
+              },
+              "block_order": [
+                "recommended-product__list__card__image",
+                "recommended-product__list__card__info"
+              ]
+            }
+          },
+          "block_order": [
+            "recommended-product__list__card"
+          ]
+        }
+      },
+      "block_order": [
+        "recommended-product__heading",
+        "recommended-product__list"
+      ]
+    }
+  },
+  "order": [
+    "1767841433227c6dd843",
+    "main-product-info",
+    "1760958043506a517a3e",
+    "recommended-product",
+    "17612247083760d91d4b",
+    "1781659880851d9565cf"
+  ]
+}

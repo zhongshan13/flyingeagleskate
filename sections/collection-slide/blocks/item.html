@@ -1,0 +1,40 @@
+{{#var collection = block.settings.collection /}}
+<div class="collection-slide" {{{block.shopline_attributes}}}>
+    <div class="collection-image">
+        {{#if collection.image}}
+            <img src="{{collection.image | image_url()}}">
+        {{#else/}}
+            {{#placeholder_svg "image" class="empty-image-class" /}}
+        {{/if}}
+    </div>
+    <div class="collection-overlay">
+        <a href="{{collection.url}}" class="collection-button">
+            {{block.settings.title | default(collection.title)}}
+        </a>
+    </div>
+</div>
+
+{{#schema}}
+    {
+        "name":"item",
+        "tag":"",
+        "settings":[
+            {
+                "type":"collection",
+                "id":"collection",
+                "label":"collection"
+            },
+            {
+                "type":"text",
+                "id":"title",
+                "label":"title"
+            }
+        ],
+        "blocks":[
+
+        ],
+        "presets":[
+
+        ]
+    }
+{{/schema}}

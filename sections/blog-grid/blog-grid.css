@@ -1,0 +1,118 @@
+blog-grid{
+    display: block;
+}
+
+blog-grid .blog-grid-container{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+blog-grid .blog-grid-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+blog-grid .blog-grid-body {
+    display: flex;
+    align-items: stretch;
+}
+
+blog-grid .blog_collection-image-wrapper {
+    width: 60%;
+}
+
+blog-grid .blog_collection-list-inner {
+    width: 40%;
+    height: 100%;
+    margin-left: 40px;
+    padding-left: 40px;
+    border-left: 1px solid #E6E6E6;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+blog-grid .blog_collection-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 16/9;
+}
+blog-grid .blog_collection-item{
+    display: flex;
+}
+blog-grid .blog_collection-item.main{
+    gap: 16px;
+    flex-direction: column;
+}
+blog-grid .blog_collection-item.main .article-title{
+    text-align: center;
+}
+blog-grid .blog_collection-item.main 
+blog-grid .blog_collection-item.main .blog_collection-image-link {
+    display: block;
+
+}
+blog-grid .blog_collection-item.main .blog_collection-item-desc {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    justify-content: center;
+    align-items: center;
+}
+blog-grid .article-time{
+    opacity: .4;
+}
+blog-grid .blog_collection-item-title{
+    opacity: 0.6;
+}
+@media (min-width: 960px) {
+    blog-grid .blog_collection-item.main .blog_collection-item-desc .article-title{
+        max-width: 500px;
+    }
+}
+
+blog-grid .blog_collection-list {
+    display: grid;
+    gap: 24px;
+}
+
+blog-grid .blog_collection-list .blog_collection-item {
+    display: grid;
+    grid-template-columns: minmax(120px, 40%) 1fr;
+    gap: 20px;
+}
+
+blog-grid .blog_collection-list .blog_collection-image-link {
+
+}
+
+blog-grid .article-title a {
+    color: inherit;
+    text-decoration: none;
+}
+
+@media (max-width: 959px) {
+    blog-grid .blog-grid-container{
+        gap: 20px;
+    }
+    blog-grid .blog-grid-body {
+        display: block;
+    }
+
+    blog-grid .blog_collection-image-wrapper,
+    blog-grid .blog_collection-list-inner {
+        width: 100%;
+    }
+
+    blog-grid .blog_collection-list-inner {
+        margin-top: 32px;
+        margin-left: 0;
+        padding-left: 0;
+        border-left: 0;
+    }
+    blog-grid .blog_collection-list-inner-title{
+        display: none;
+    }
+}

@@ -1,0 +1,38 @@
+.view-add-button {
+  white-space: normal !important;
+  padding: 0;
+  border-radius: 50%;
+  border: 0;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all cubic-bezier(0.4, 0, 0.2, 1) 0.3s;  
+}
+.view-add-button:hover{
+  transform: scale(1.1);
+}
+
+.view-add-button::after {
+  content: unset !important;
+}
+
+.view-add-button .icon-loading {
+  display: none;
+  width: 18px;
+  height: 18px;
+  animation: animation-button-loading linear 1.5s infinite;
+}
+
+.view-add-button.loading {
+  pointer-events: none;
+}
+
+.view-add-button.loading .icon-view-add {
+  display: none;
+}
+
+.view-add-button.loading .icon-loading {
+  display: block;
+}

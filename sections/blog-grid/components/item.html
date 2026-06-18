@@ -1,0 +1,20 @@
+{{#var article = props.article /}}
+{{#var class = props.class /}}
+
+<article class="blog_collection-item {{class}}">
+    <a href="{{article.url}}" class="blog_collection-image-link">
+        <img
+            src="{{article.image | image_url()}}"
+            alt="{{article.title}}"
+            loading="lazy"
+        >
+    </a>
+    <div class="blog_collection-item-desc">
+        <div class="article-title title4">
+            <a href="{{article.url}}">
+                {{article.title}}
+            </a>
+        </div>
+        <span class="body4 blog_collection-item-title">{{ article.published_at | date(format = "%b %d, %Y") }}</span>
+    </div>
+</article>
