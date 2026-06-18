@@ -1,0 +1,95 @@
+<div class="table-group {{ block.settings | class_list() }}"
+{{{ block.shopline_attributes }}}>
+  <table class="reward-table" style="--cloumn-group:{{block.settings.cloumn_group}};">
+      <thead>
+        {{#blocks}}
+          {{#if forblock.type == "$table-heading"}}
+            {{#block /}}
+          {{/if}}
+        {{/blocks}}
+      </thead>
+      <tbody>
+        {{#blocks}}
+          {{#if forblock.type == "$table-info"}}
+            {{#block /}}
+          {{/if}}
+        {{/blocks}}
+      </tbody>
+  </table>
+</div>
+
+{{#schema}}
+{
+  "name": "表格",
+  "icon": "",
+  "tag":"",
+  "settings": [
+    {
+        "type":"range",
+        "id":"cloumn_group",
+        "label":"表格列数",
+        "min":1,
+        "max":4,
+        "step":1,
+        "default":3
+    },
+    {
+      "type": "style.spacing",
+      "id": "spacing",
+      "label": "t:sections.image_with_text.settings.spacing.label",
+      "default": {
+        "padding-block-start": "0",
+        "padding-inline-end": "0",
+        "padding-block-end": "0",
+        "padding-inline-start": "0",
+        "@media (--mobile)": {
+          "padding-block-start": "0",
+        "padding-inline-end": "0",
+        "padding-block-end": "0",
+        "padding-inline-start": "0"
+        }
+      }
+    },
+    {
+      "type": "style.size",
+      "id": "size",
+      "label": "t:sections.image_with_text.settings.size.label",
+      "default": {
+        "width": "100%",
+        "height": "auto"
+      }
+    }
+  ],
+  "blocks": [
+    {
+        "type":"$table-heading",
+        "limit":1
+    },
+     {
+        "type":"$table-info"
+    }
+  ],
+ "presets": [
+    {
+      "name": "表格",
+      "blocks": [
+        {
+            "type":"$table-heading"
+        },
+        {
+            "type":"$table-info"
+        },
+        {
+            "type":"$table-info"
+        },
+        {
+            "type":"$table-info"
+        },
+        {
+            "type":"$table-info"
+        }
+      ]
+    }
+  ]
+}
+{{/schema}}

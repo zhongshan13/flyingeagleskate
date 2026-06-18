@@ -1,0 +1,50 @@
+{{#var number = 0 /}}
+{{#blocks}}
+    {{#set number = number | plus(1) /}}
+{{/blocks}}
+<div class="card-group {{ block.settings | class_list() }}"
+style="--number:{{number}};"
+{{{ block.shopline_attributes }}}>
+    {{#content "blocks" /}}
+</div>
+
+{{#schema}}
+{
+  "name": "卡片组",
+  "icon": "",
+   "tag":"",
+  "settings": [
+    {
+      "type": "style.size",
+      "id": "size",
+      "label": "t:sections.image_with_text.settings.size.label",
+      "default": {
+        "width": "100%",
+        "height": "auto"
+      }
+    }
+  ],
+  "blocks": [
+    {
+        "type":"$card",
+        "limit":4
+    }
+  ],
+ "presets": [
+    {
+      "name": "卡片组",
+      "blocks": [
+        {
+            "type":"$card"
+        },
+        {
+            "type":"$card"
+        },
+        {
+            "type":"$card"
+        }
+      ]
+    }
+  ]
+}
+{{/schema}}

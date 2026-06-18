@@ -1,0 +1,27 @@
+{{#var table_text = block.settings.text | split("<li>") /}}
+
+<tr>
+    {{#for item in table_text}}
+        {{#var text = item | strip_html() | trim() /}}
+         {{#if text}}
+            <td class="body2">{{text}}</td>
+         {{/if}}
+    {{/for}}
+   
+</tr>
+
+{{#schema}}
+{
+  "name": "表格一列内容",
+  "icon": "",
+  "tag":"",
+  "settings": [
+    {
+        "type":"richtext",
+        "id":"text",
+        "label":"表格内容项",
+        "default":"<ul> <li>3,000+</li> <li>$5</li> <li>Available</li> </ul>"
+    }
+  ]
+}
+{{/schema}}

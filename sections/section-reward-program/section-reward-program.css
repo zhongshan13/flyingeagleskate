@@ -1,0 +1,102 @@
+.section-reward-program .card-group {
+  display: grid;
+  grid-template-columns: repeat(var(--number), 1fr);
+  gap: 25px;
+}
+
+.section-reward-program .page-width {
+  max-width: var(--max-width);
+}
+
+.section-reward-program .card-group .card:hover {
+
+  transform: translateY(-8px);
+  border-color: rgb(var(--color-entry-line));
+  background: rgba(var(--color-card-background), 0.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.section-reward-program .card-group .card {
+  cursor: pointer;
+  --fe-card-soft: rgba(var(--color-card-background), 0.03);
+  background: var(--fe-card-soft);
+  border-radius: 20px;
+  padding: 30px 20px;
+  border: 1px solid rgba(var(--color-card-background), 0.1);
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  text-decoration: none;
+  color: inherit;
+}
+
+.section-reward-program .card-group .card:active {
+  transform: scale(0.96);
+}
+
+.section-reward-program .card-group .card .card-content {
+  color: rgb(var(--color-light-text));
+}
+
+.section-reward-program .card-group .card .card-content a {
+  text-decoration: underline;
+}
+
+.section-reward-program .card-group .card .image-icon {
+  position: relative;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.section-reward-program .card-group .card .image-icon img {
+  width: 50px;
+  height: 50px;
+  display: inline-block;
+}
+
+.section-reward-program .button:hover {
+  transform: scale(1.03);
+  background: rgb(var(--color-button-secondary-background));
+  color: rgb(var(--color-button-secondary-text));
+}
+
+.section-reward-program .button {
+  padding: 14px 45px;
+  transition: 0.2s ease;
+}
+
+.section-reward-program .button:hover::after {
+  box-shadow: 0 0 0 calc(var(--button-border-thickness) + 1px) rgba(var(--color-button-secondary-border), var(--border-opacity)), 0 0 0 calc(var(--button-border-thickness) + 1px) rgba(var(--color-button-secondary-background), var(--alpha-button-background));
+}
+
+.section-reward-program .card .sub-title {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: rgb(var(--color-button-background));
+  color: rgb(var(--color-button-text));
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  font-weight: 900;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media screen and (max-width:959px) {
+  .section-reward-program .card-group {
+    grid-template-columns: 1fr;
+  }
+
+  .section-reward-program .card-group .card {
+    padding: 20px 15px;
+  }
+}

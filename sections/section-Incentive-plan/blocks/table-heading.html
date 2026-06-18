@@ -1,0 +1,26 @@
+{{#var table_title = block.settings.title | split("<li>") /}}
+<tr>
+    {{#for item in table_title}}
+        {{#var title = item | strip_html() | trim() /}}
+         {{#if title}}
+            <th class="body5">{{title}}</th>
+         {{/if}}
+    {{/for}}
+   
+</tr>
+
+{{#schema}}
+{
+  "name": "表格标题",
+  "icon": "",
+  "tag":"",
+  "settings": [
+    {
+        "type":"richtext",
+        "id":"title",
+        "label":"标题",
+        "default":"<ul> <li>Video Views Milestone</li> <li>Cash Reward</li> <li>Status</li> </ul>"
+    }
+  ]
+}
+{{/schema}}

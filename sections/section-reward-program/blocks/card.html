@@ -1,0 +1,61 @@
+{{#var wrapper_tag = "div" /}}
+
+{{#if block.settings.url }}
+  {{#set wrapper_tag = "a" /}}
+{{/if}}
+<{{wrapper_tag}} class="card" href="{{#if block.settings.url}}{{block.settings.url}}{{#else /}}javascript:;{{/if}}"
+{{{ block.shopline_attributes }}}>
+    {{#if block.settings.image}}
+        <div class="image-icon">
+            {{#component "image" data=block.settings.image /}}
+            {{#if block.settings.subtitle}}
+                <span class="sub-title">{{block.settings.subtitle}}</span>
+            {{/if}}
+        </div>
+    {{/if}}
+    {{#if block.settings.title}}
+        <h3 class="card-title title3">{{block.settings.title}}</h3>
+    {{/if}}
+    {{#if block.settings.text}}
+        <div class="card-content body3">{{{block.settings.text}}}</div>
+    {{/if}}
+</{{wrapper_tag}} >
+
+{{#schema}}
+{
+  "name": "卡片",
+  "icon": "",
+  "tag":"",
+  "settings": [
+    {
+        "type":"image",
+        "id":"image",
+        "label":"图标"
+    },
+    {
+        "type":"text",
+        "id":"subtitle",
+        "label":"图标右上角小标题",
+        "default":"1"
+    },
+    {
+        "type":"text",
+        "id":"title",
+        "label":"标题",
+        "default":"Title"
+    },
+    {
+        "type":"richtext",
+        "id":"text",
+        "label":"标题",
+        "default":"text"
+    },
+    {
+        "type":"url",
+        "id":"url",
+        "label":"跳转链接",
+        "default":""
+    }
+  ]
+}
+{{/schema}}

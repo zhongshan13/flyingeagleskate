@@ -1,0 +1,141 @@
+{{#component "stylesheet" src="./section-Incentive-plan.css" | asset_url() /}}
+
+<section
+  class="
+    section-Incentive-plan color-{{ section.settings.color_scheme.id }}
+  "
+  data-section-id="{{ section.id }}"
+>
+  <div class="page-width" style="--max-width:{{section.settings.max_width}}px;">
+    <div class="{{ section.settings | class_list() }}">
+      {{#content "blocks" /}}
+    </div>
+  </div>
+</section>
+
+{{#schema}}
+{
+  "name": "Section Incentive Plan",
+  "icon": "",
+  "tag":"",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.text_columns_with_image.settings.color_scheme.label",
+      "default": "scheme-1"
+    },
+    {
+        "type":"range",
+        "id":"max_width",
+        "label":"组件最大宽度",
+        "min":1000,
+        "max":2000,
+        "step":1,
+        "unit":"px",
+        "default":1100
+    },
+    {
+      "type": "style.layout",
+      "id": "layout",
+      "label": "t:sections.text_columns_with_image.settings.layout.label",
+      "default": {
+        "flex-direction": "column",
+        "flex-wrap": "nowrap",
+        "align-items": "center",
+        "justify-content": "center",
+        "row-gap": "30px",
+        "column-gap": "30px",
+        "@media (--mobile)": {
+          "row-gap": "20px",
+          "column-gap": "20px"
+        }
+      }
+    },
+    {
+      "type": "style.spacing",
+      "id": "spacing",
+      "label": "t:sections.text_columns_with_image.settings.spacing.label",
+      "default": {
+        "padding-block-start": "80px",
+        "padding-inline-start": "0",
+        "padding-block-end": "80px",
+        "padding-inline-end": "0",
+        "@media (--mobile)": {
+          "padding-block-start": "24px",
+          "padding-block-end": "24px"
+        }
+      }
+    },
+    {
+      "type": "style.size",
+      "id": "size",
+      "label": "t:sections.text_columns_with_image.settings.size.label",
+      "default": {
+        "width": "100%",
+        "height": "auto"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "limit": 1
+    },
+    {
+      "type": "rich-text",
+      "limit": 1
+    },
+    {
+      "type": "$table-group",
+      "limit": 1
+    },
+    {
+      "type": "$card-group",
+      "limit": 1
+    }
+  ],
+ "presets": [
+    {
+      "category": "自定义",
+      "name": "Section Incentive Plan",
+      "blocks": [
+        {
+          "type":"$card-group",
+          "blocks": [
+            {
+                "type":"$card"
+            },
+            {
+                "type":"$card"
+            },
+            {
+                "type":"$card"
+            }
+          ]
+        },
+         {
+          "type":"$table-group",
+          "blocks": [
+            {
+                "type":"$table-heading"
+            },
+            {
+                "type":"$table-info"
+            },
+            {
+                "type":"$table-info"
+            },
+            {
+                "type":"$table-info"
+            },
+            {
+                "type":"$table-info"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+{{/schema}}
