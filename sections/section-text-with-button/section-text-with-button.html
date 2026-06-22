@@ -1,0 +1,120 @@
+{{#component "stylesheet" src="./section-text-with-button.css" | asset_url() /}}
+
+<section
+  class="
+    section-text-with-button color-{{ section.settings.color_scheme.id }}
+  "
+  data-section-id="{{ section.id }}"
+  style="--backrgound-inear:{{section.settings.color_background}};"
+>
+<div class="fe-torn-divider">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M0,0V119.72C15.82,109.12,32.32,103,49.82,103c17.5,0,33.5,6.12,49.32,16.72,15.83-10.6,32.33-16.72,49.83-16.72s33.5,6.12,49.32,16.72c15.83-10.6,32.33-16.72,49.83-16.72s33.5,6.12,49.32,16.72c15.83-10.6,32.33-16.72,49.83-16.72s33.5,6.12,49.32,16.72c15.83-10.6,32.33-16.72,49.83-16.72s33.5,6.12,49.32,16.72c15.83-10.6,32.33-16.72,49.83-16.72s33.5,6.12,49.32,16.72c15.83-10.6,32.33-16.72,49.83-16.72s33.5,6.12,49.32,16.72c15.83-10.6,32.33-16.72,49.83-16.72s33.5,6.12,49.32,16.72c15.83-10.6,32.33-16.72,49.83-16.72s33.5,6.12,49.32,16.72c15.83-10.6,32.33-16.72,49.83-16.72S1184.17,109.12,1200,119.72V0Z" class="shape-fill"></path>
+        </svg>
+    </div>
+    <div class="fe-bg-overlay"></div>
+  <div class="page-width">
+    <div class="{{ section.settings | class_list() }}">
+        {{#content "blocks" /}}
+    </div>
+  </div>
+</section>
+
+{{#schema}}
+{
+  "name": "文本与按钮",
+  "icon": "",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.image_with_text.settings.color_scheme.label",
+      "default": "scheme-1"
+    },
+     {
+      "type": "color_background",
+      "id": "color_background",
+      "label": "背景色",
+      "default": "linear-gradient(135deg, #222222 0%, #1a1a1a 100%)"
+    },
+    {
+      "type": "style.layout",
+      "id": "layout",
+      "label": "t:sections.image_with_text.settings.layout.label",
+      "default": {
+        "flex-direction": "column",
+        "flex-wrap": "nowrap",
+        "align-items": "center",
+        "justify-content": "center",
+        "row-gap": "20px",
+        "column-gap": "0",
+        "@media (--mobile)": {
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "align-items": "flex-start",
+          "justify-content": "center",
+          "row-gap": "10px",
+          "column-gap": "10px"
+        }
+      }
+    },
+    {
+      "type": "style.spacing",
+      "id": "spacing",
+      "label": "t:sections.image_with_text.settings.spacing.label",
+      "default": {
+        "padding-block-start": "60px",
+        "padding-inline-end": "30px",
+        "padding-block-end": "60px",
+        "padding-inline-start": "30px",
+        "@media (--mobile)": {
+          "padding-block-start": "30px",
+          "padding-inline-end": "20px",
+          "padding-block-end": "20px",
+          "padding-inline-start": "20px"
+        }
+      }
+    },
+    {
+      "type": "style.size",
+      "id": "size",
+      "label": "t:sections.image_with_text.settings.size.label",
+      "default": {
+        "width": "100%",
+        "height": "auto"
+      }
+    }
+  ],
+  "blocks": [
+      {
+        "type":"heading",
+        "limit":1
+      },
+      {
+        "type":"rich-text",
+        "limit":2
+      },
+      {
+        "type":"button-group",
+        "limit":1
+      }
+  ],
+ "presets": [
+    {
+      "category": "自定义",
+      "name": "文本与按钮",
+      "blocks": [
+        {
+        "type":"heading"
+      },
+      {
+        "type":"rich-text"
+      },
+      {
+        "type":"button-group"
+      }
+      ]
+    }
+  ]
+}
+{{/schema}}

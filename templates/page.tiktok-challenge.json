@@ -261,7 +261,6 @@
         "178178136983248185cb",
         "1781781369832d07dc6c"
       ],
-      "custom_css": [],
       "name": "Section Reward Program"
     },
     "1782092606637ac4445b": {
@@ -526,6 +525,142 @@
       ],
       "name": "t:sections.carousel-images-with-text.presets_0.name"
     },
+    "17820974062346343a19": {
+      "type": "section-text-with-button",
+      "settings": {
+        "color_scheme": "scheme-8",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "flex-start",
+            "column-gap": "10px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "10px"
+          },
+          "align-items": "center",
+          "column-gap": "0",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "0px"
+        },
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "20px",
+            "padding-block-start": "30px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "60px",
+          "padding-block-start": "60px",
+          "padding-inline-end": "30px",
+          "padding-inline-start": "30px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17820974106235407288": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "spacing": {
+              "padding-block-end": "20px"
+            },
+            "text": "What is the FlyingEagleSkate TikTok Challenge Event?",
+            "text_align": "center",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title2"
+          },
+          "blocks": {},
+          "block_order": []
+        },
+        "17820975567271cb8a76": {
+          "type": "rich-text",
+          "settings": {
+            "content": "\u003cp class=\"fe-highlight\"\u003e\u003cspan style=\"font-size: 20px;\"\u003e\u003cstrong\u003eYou're not just a customer. You're part of our crew.\u003c/strong\u003e\u003c/span\u003e\u003c/p\u003e\n\u003cp\u003e\u003cspan style=\"font-size: 18px;\"\u003eTo encourage you to rock your ride with FlyingEagleSkate, we're launching an epic TikTok challenge event.\u003c/span\u003e\u003c/p\u003e\n\u003cp\u003e\u003cspan style=\"font-size: 18px;\"\u003eShow us how you innovate, create, and spark with us.\u003c/span\u003e\u003c/p\u003e\n\u003cp class=\"fe-reward\"\u003e\u003cspan style=\"font-size: 22px;\"\u003eIt's easy, fun, and up to\u0026nbsp;\u003cstrong\u003e$100 CASH REWARD!\u003c/strong\u003e\u003c/span\u003e\u003c/p\u003e",
+            "content_mobile": "\u003cp class=\"fe-highlight\"\u003e\u003cspan style=\"font-size: 18px;\"\u003e\u003cstrong\u003eYou're not just a customer. You're part of our crew.\u003c/strong\u003e\u003c/span\u003e\u003c/p\u003e\n\u003cp\u003e\u003cspan style=\"font-size: 18px;\"\u003eTo encourage you to rock your ride with FlyingEagleSkate, we're launching an epic TikTok challenge event.\u003c/span\u003e\u003c/p\u003e\n\u003cp\u003e\u003cspan style=\"font-size: 18px;\"\u003eShow us how you innovate, create, and spark with us.\u003c/span\u003e\u003c/p\u003e\n\u003cp class=\"fe-reward\"\u003e\u003cspan style=\"font-size: 18px;\"\u003eIt's easy, fun, and up to\u0026nbsp;\u003cstrong\u003e$100 CASH REWARD!\u003c/strong\u003e\u003c/span\u003e\u003c/p\u003e",
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-block-end": "12px",
+              "padding-block-start": "0px",
+              "padding-inline-end": "0px",
+              "padding-inline-start": "0px"
+            },
+            "text_align": "center",
+            "typography": "body3"
+          },
+          "blocks": {},
+          "block_order": []
+        },
+        "1782097621624dce7899": {
+          "type": "button-group",
+          "settings": {
+            "spacing": {
+              "padding-block-end": "0px",
+              "padding-block-start": "20px",
+              "padding-inline-end": "0px",
+              "padding-inline-start": "0px"
+            }
+          },
+          "blocks": {
+            "17820976216248d60016": {
+              "type": "button",
+              "settings": {
+                "link": "",
+                "style": "primary",
+                "text": "SUBMIT NOW"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "17820976216248d60016"
+          ]
+        },
+        "17820978270000df4d5b": {
+          "type": "rich-text",
+          "settings": {
+            "content": "\u003cspan style=\"color: #777777;\"\u003e\u003cem\u003eFilming requirements. Do not drive on prohibited roads.\u003c/em\u003e\u003c/span\u003e",
+            "content_mobile": "",
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-block-end": "0px",
+              "padding-block-start": "30px",
+              "padding-inline-end": "0px",
+              "padding-inline-start": "0px"
+            },
+            "text_align": "center",
+            "typography": "body3"
+          },
+          "blocks": {},
+          "block_order": []
+        }
+      },
+      "block_order": [
+        "17820974106235407288",
+        "17820975567271cb8a76",
+        "1782097621624dce7899",
+        "17820978270000df4d5b"
+      ],
+      "custom_css": [],
+      "name": "文本与按钮"
+    },
     "main-page": {
       "type": "main-page",
       "settings": {
@@ -549,6 +684,7 @@
   "order": [
     "main-page",
     "1782092606637ac4445b",
+    "17820974062346343a19",
     "1782092624093458468b",
     "178178136264013ad301",
     "1781781369832d405e23"
