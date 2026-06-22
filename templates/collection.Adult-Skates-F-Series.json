@@ -488,7 +488,7 @@
             "padding-inline-end": "20px",
             "padding-inline-start": "20px"
           },
-          "padding-block-end": "100px",
+          "padding-block-end": "57px",
           "padding-block-start": "70px",
           "padding-inline-end": "30px",
           "padding-inline-start": "30px"
@@ -576,6 +576,7 @@
         "178167647328766fe803",
         "1781676473287ed242aa"
       ],
+      "custom_css": [],
       "name": "t:sections.rich_text.presets.presets_0.name"
     },
     "main-collection-cover": {
@@ -728,8 +729,7 @@
       },
       "block_order": [
         "main-collection-products__card"
-      ],
-      "custom_css": []
+      ]
     },
     "undefined": {
       "type": "undefined",

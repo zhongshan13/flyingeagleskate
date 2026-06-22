@@ -1,0 +1,105 @@
+accordion-group{
+    display: block;
+}
+
+accordion-group .accordion-group-container{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+accordion-group .accordion-header{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    padding: 12px 10px;
+    border: 0;
+    color: #222;
+    background-color: #E4E5E7;
+    cursor: pointer;
+    text-align: left;
+    justify-content: space-between;
+}
+accordion-group .accordion-header:hover .accordion-title{
+    font-weight: 700;
+}
+accordion-group .accordion-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+accordion-group .accordion-icon svg{
+    display: block;
+}
+accordion-group .accordion.is-open .accordion-icon{
+    transform: rotate(90deg);
+}
+accordion-group .accordion-body{
+    display: none;
+}
+
+accordion-group .accordion.is-open .accordion-body{
+    display: block;
+}
+
+accordion-group .accordion-content{
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+accordion-group .accordion-image{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+   gap: 10px;
+}
+
+accordion-group .accordion-image img{
+    width: 100%;
+    max-height: 100%;
+}
+
+accordion-group .accordion-image-group{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 6px;
+}
+
+accordion-group .accordion-spec{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+accordion-group .spec-item{
+    display: flex;
+    align-items: baseline;
+    flex-direction: column;
+    gap: 20px;
+}
+
+accordion-group .spec-name{
+    font-weight: 700;
+}
+
+accordion-group .spec-value{
+    margin: 0;
+}
+
+accordion-group .accordion-spec{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 16px;
+}
+@media(max-width:959px){
+    accordion-group .accordion-image-group{
+        grid-template-columns: repeat(1,1fr);
+    }
+    accordion-group .accordion-spec{
+        grid-template-columns: repeat(1,1fr);
+    }
+}

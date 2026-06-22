@@ -1,0 +1,77 @@
+{{#component "stylesheet" src="./product-description.css" | asset_url() /}}
+{{#component "script" src="./product-description.js" | asset_url() /}}
+
+<section
+    class="product-description-section color-{{section.settings.color_scheme.id}} {{section.settings.spacing | class_list()}}"
+    data-section-id="{{section.id}}"
+    >
+    <product-description class="is-open">
+        <div class="page-width">
+            <div class="product-description-container">
+                <div class="product-description-header" role="button" tabindex="0" aria-expanded="true">
+                    <div class="product-description-title title4">
+                        {{section.settings.title}}
+                    </div>
+                    <div class="product-description-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 13" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M11.4859 3.48896C11.1898 3.19281 10.7096 3.19281 10.4135 3.48896L5.99995 7.90248L1.58643 3.48896L1.49243 3.409C1.19609 3.19577 0.780514 3.22242 0.513981 3.48896C0.217833 3.7851 0.217833 4.26525 0.513981 4.5614L5.46373 9.51115C5.49334 9.54076 5.5248 9.56742 5.55772 9.59111C5.56596 9.59703 5.57428 9.60277 5.58269 9.60832C5.87704 9.80267 6.27704 9.77028 6.53617 9.51115L11.4859 4.5614L11.5659 4.46741C11.7791 4.17106 11.7525 3.75549 11.4859 3.48896Z" fill="black"></path>
+                        </svg>
+                    </div>
+                </div>
+                <div class="product-description-body body2">
+                    {{{product.description}}}
+                </div>
+            </div>
+        </div>
+    </product-description>
+</section>
+
+{{#schema}}
+{
+  "name": "product description",
+  "icon": "",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "配色",
+      "default": "scheme-1"
+    },
+    {
+        "type":"text",
+        "id":"title",
+        "label":"title",
+        "default":"Description"
+    },
+    {
+      "type": "style.spacing",
+      "id": "spacing",
+      "label": "间隔",
+      "default": {
+        "padding-top": "0px",
+        "padding-right": "0px",
+        "padding-bottom": "0px",
+        "padding-left": "0px",
+        "@media (--mobile)": {
+          "padding-top": "0px",
+          "padding-right": "0px",
+          "padding-bottom": "0px",
+          "padding-left": "0px"
+        }
+      }
+    }
+  ],
+  "blocks": [
+
+  ],
+  "presets": [
+    {
+        "category":"category",
+        "name":"product description",
+        "blocks":[
+
+        ]
+    }
+  ]
+}
+{{/schema}}

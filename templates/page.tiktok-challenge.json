@@ -1,0 +1,556 @@
+{
+  "sections": {
+    "178178136264013ad301": {
+      "type": "section-Incentive-plan",
+      "settings": {
+        "color_scheme": "scheme-9",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "center",
+          "column-gap": "30px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "30px"
+        },
+        "max_width": 1100,
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px"
+          },
+          "padding-block-end": "80px",
+          "padding-block-start": "80px",
+          "padding-inline-end": "0",
+          "padding-inline-start": "0"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17817813626406a5550b": {
+          "type": "$card-group",
+          "settings": {},
+          "blocks": {
+            "17817813626405ded5e8": {
+              "type": "$card",
+              "settings": {
+                "image": "shopline://files/images/hash井号.svg",
+                "text": "Upload to TikTok. Use hashtag:\u003cbr\u003e\u003cspan class=\"fe-tag\"\u003e#flyingeaglechallenge\u003c/span\u003e\u003cbr\u003eTag:\u0026nbsp;\u003cspan class=\"fe-tag\"\u003e@flyingeagleskate\u003c/span\u003e",
+                "title": "POST \u0026 TAG"
+              },
+              "blocks": {}
+            },
+            "17817813626406f7aec0": {
+              "type": "$card",
+              "settings": {
+                "image": "shopline://files/images/相机 (1).svg",
+                "text": "Showcase your FlyingEagle in action. Be creative and unique!",
+                "title": "CREATE YOUR VIDEO"
+              },
+              "blocks": {}
+            },
+            "1781781362640a4aca42": {
+              "type": "$card",
+              "settings": {
+                "image": "shopline://files/images/播放.svg",
+                "text": "Based on your video's performance, claim your cash reward below!",
+                "title": "CLAIM REWARD"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "17817813626406f7aec0",
+            "17817813626405ded5e8",
+            "1781781362640a4aca42"
+          ]
+        },
+        "1781781362640c82e174": {
+          "type": "$table-group",
+          "settings": {},
+          "blocks": {
+            "17817813626400f64d04": {
+              "type": "$table-info",
+              "settings": {},
+              "blocks": {}
+            },
+            "17817813626402937362": {
+              "type": "$table-info",
+              "settings": {},
+              "blocks": {}
+            },
+            "17817813626407e7e583": {
+              "type": "$table-heading",
+              "settings": {},
+              "blocks": {}
+            },
+            "1781781362640a40baf9": {
+              "type": "$table-info",
+              "settings": {},
+              "blocks": {}
+            },
+            "1781781362640c834ff3": {
+              "type": "$table-info",
+              "settings": {
+                "text": "\u003cul\u003e\n\u003cli\u003e100,000+\u003c/li\u003e\n\u003cli\u003e$100\u003c/li\u003e\n\u003cli\u003e🔥 Top Reward\u003c/li\u003e\n\u003c/ul\u003e"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "17817813626407e7e583",
+            "1781781362640a40baf9",
+            "17817813626400f64d04",
+            "17817813626402937362",
+            "1781781362640c834ff3"
+          ]
+        }
+      },
+      "block_order": [
+        "17817813626406a5550b",
+        "1781781362640c82e174"
+      ],
+      "name": "Section Incentive Plan"
+    },
+    "1781781369832d405e23": {
+      "type": "section-reward-program",
+      "settings": {
+        "color_scheme": "scheme-8",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "center",
+          "column-gap": "30px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "0px"
+        },
+        "max_width": 1100,
+        "size": {
+          "height": "auto",
+          "width": "100%"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "24px",
+            "padding-block-start": "24px"
+          },
+          "padding-block-end": "80px",
+          "padding-block-start": "80px",
+          "padding-inline-end": "0",
+          "padding-inline-start": "0"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "178178136983214b052c": {
+          "type": "heading",
+          "settings": {
+            "spacing": {
+              "padding-block-end": "8px"
+            },
+            "text": "How To Claim"
+          },
+          "blocks": {}
+        },
+        "178178136983248185cb": {
+          "type": "$card-group",
+          "settings": {},
+          "blocks": {
+            "17817813698322eb6632": {
+              "type": "$card",
+              "settings": {
+                "image": "shopline://files/images/image-icon.svg",
+                "text": "Take a\u0026nbsp;\u003cstrong\u003escreenshot\u003c/strong\u003e\u0026nbsp;of the TikTok video analytics",
+                "title": ""
+              },
+              "blocks": {}
+            },
+            "17817813698329a6edb6": {
+              "type": "$card",
+              "settings": {
+                "image": "shopline://files/images/document-icon.svg",
+                "subtitle": "2",
+                "text": "Click\u0026nbsp;\u003cspan style=\"color: #ffcc00;\"\u003e\u003ca class=\"fe-inline-link\" style=\"color: #ffcc00;\" href=\"https://forms.zohopublic.com/winnie0716333gm1/form/EventRegistration/formperma/ST8i_us3MIPZS484XuZFML8yA_wY_E19NV8sqUe26fc\" target=\"_blank\" rel=\"noopener\"\u003eSubmit\u003c/a\u003e\u0026nbsp;\u003c/span\u003eto fill the form and upload links.",
+                "title": ""
+              },
+              "blocks": {}
+            },
+            "17817813698329cecbb4": {
+              "type": "$card",
+              "settings": {
+                "image": "shopline://files/images/shield-icon.svg",
+                "subtitle": "3",
+                "text": "We will\u0026nbsp;\u003cstrong\u003everify and send\u003c/strong\u003e\u0026nbsp;your payment via PayPal",
+                "title": ""
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "17817813698322eb6632",
+            "17817813698329a6edb6",
+            "17817813698329cecbb4"
+          ]
+        },
+        "1781781369832d07dc6c": {
+          "type": "button-group",
+          "settings": {
+            "spacing": {
+              "padding-block-end": "0px",
+              "padding-block-start": "35px",
+              "padding-inline-end": "0px",
+              "padding-inline-start": "0px"
+            }
+          },
+          "blocks": {
+            "1781781373616c38aeef": {
+              "type": "button",
+              "settings": {
+                "link": "",
+                "open_in_new_tab": true,
+                "size": {
+                  "height": "auto",
+                  "width": "auto"
+                },
+                "spacing": {
+                  "padding-block-end": "10px",
+                  "padding-block-start": "10px",
+                  "padding-inline-end": "20px",
+                  "padding-inline-start": "20px"
+                },
+                "style": "primary",
+                "text": "SUBMIT MY ENTRY",
+                "typography": "body2"
+              },
+              "blocks": {},
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "1781781373616c38aeef"
+          ]
+        },
+        "1781781369832f4db9a3": {
+          "type": "rich-text",
+          "settings": {
+            "content": "Once your video views hit a reward milestone, follow these steps:",
+            "spacing": {
+              "padding-block-end": "30px",
+              "padding-block-start": "0px",
+              "padding-inline-end": "0px",
+              "padding-inline-start": "0px"
+            }
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "178178136983214b052c",
+        "1781781369832f4db9a3",
+        "178178136983248185cb",
+        "1781781369832d07dc6c"
+      ],
+      "custom_css": [],
+      "name": "Section Reward Program"
+    },
+    "1782092606637ac4445b": {
+      "type": "slideshow",
+      "settings": {
+        "auto_switch": true,
+        "desktop_height": "fit-first-image",
+        "image_full_screen": true,
+        "mobile_height": "fit-first-image",
+        "mobile_text_layout": "text-in-image",
+        "pagination_style": "progress",
+        "switch_interval": 7
+      },
+      "disabled": false,
+      "blocks": {
+        "1782092606638076fd20": {
+          "type": "$image",
+          "settings": {
+            "desktop_image": "shopline://files/images/image.webp",
+            "image_mask_opacity": 4
+          },
+          "blocks": {
+            "17820926066384ddb513": {
+              "type": "$group",
+              "settings": {},
+              "disabled": true,
+              "blocks": {
+                "17820926066382123cb9": {
+                  "type": "button-group",
+                  "settings": {},
+                  "blocks": {
+                    "17820926066380513b30": {
+                      "type": "button",
+                      "settings": {
+                        "style": "primary",
+                        "text": "Shop all",
+                        "typography": "body2"
+                      },
+                      "blocks": {}
+                    },
+                    "1782092606638ca11ec3": {
+                      "type": "button",
+                      "settings": {
+                        "style": "secondary",
+                        "text": "Shop this",
+                        "typography": "body2"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "1782092606638ca11ec3",
+                    "17820926066380513b30"
+                  ]
+                },
+                "1782092606638ab21207": {
+                  "type": "heading",
+                  "settings": {
+                    "text": "Two Line\nTitle Slide"
+                  },
+                  "blocks": {}
+                },
+                "1782092606638bd40002": {
+                  "type": "text",
+                  "settings": {
+                    "text": "Subtitle",
+                    "typography": "body2"
+                  },
+                  "blocks": {}
+                },
+                "1782092606638d830abd": {
+                  "type": "text",
+                  "settings": {
+                    "text": "And optional subtext",
+                    "typography": "body2"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "1782092606638bd40002",
+                "1782092606638ab21207",
+                "1782092606638d830abd",
+                "17820926066382123cb9"
+              ]
+            }
+          },
+          "block_order": [
+            "17820926066384ddb513"
+          ]
+        }
+      },
+      "block_order": [
+        "1782092606638076fd20"
+      ],
+      "name": "t:sections.slideshow.presets.presets_0.name"
+    },
+    "1782092624093458468b": {
+      "type": "shopline://apps/高阶组件库/sections/carousel-images-with-text/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "autoplay": true,
+        "autoplay_speed": 3,
+        "best_mobile_style": false,
+        "body_font_color": "#000000",
+        "body_font_family": "Montserrat:400",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 16,
+        "body_pc_font_size": 16,
+        "btn_background": "#111111",
+        "btn_border_color": "#111111",
+        "btn_border_opacity": 100,
+        "btn_border_radius": 0,
+        "btn_border_thickness": 1,
+        "btn_font_color": "#FFFFFF",
+        "btn_font_family": "Montserrat:500",
+        "btn_hover_animation": "1",
+        "btn_letter_spacing": 0,
+        "btn_line_height": 1.6,
+        "btn_m_font_size": 12,
+        "btn_pc_font_size": 13,
+        "btn_shadow_blur": 5,
+        "btn_shadow_color": "#000000",
+        "btn_shadow_offset_x": 0,
+        "btn_shadow_offset_y": 4,
+        "btn_shadow_opacity": 0,
+        "btn_style": "primary",
+        "button_text": "",
+        "col": 4,
+        "container_bg_color": "#1d1d1d",
+        "container_config": {
+          "mobile": {
+            "bottom": 40,
+            "left": 20,
+            "right": 20,
+            "top": 40
+          },
+          "pc": {
+            "bottom": 30,
+            "left": 40,
+            "lock": true,
+            "right": 40,
+            "top": 30
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1420,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_ratio": "1.5",
+        "image_shadow_blur": 5,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 0,
+        "link": "",
+        "mobile_paginate_style": "touch",
+        "paginate_style": "arrow",
+        "show_divider": false,
+        "sub_title": "impove",
+        "sub_title_font_color": "#000000",
+        "sub_title_font_family": "Poppins:600",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1,
+        "sub_title_m_font_size": 20,
+        "sub_title_pc_font_size": 20,
+        "text": "",
+        "title": "",
+        "title_font_color": "#000000",
+        "title_font_family": "Poppins:600",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 32
+      },
+      "disabled": false,
+      "blocks": {
+        "178209262409493c86ef": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://files/images/image (1).webp",
+            "link": "",
+            "title": ""
+          },
+          "blocks": {}
+        },
+        "1782092624094d85fbbf": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://files/images/image (5).webp",
+            "link": "",
+            "title": ""
+          },
+          "blocks": {}
+        },
+        "1782092624094d9da0ac": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://files/images/image (3).webp",
+            "link": "",
+            "title": ""
+          },
+          "blocks": {}
+        },
+        "1782092624094f06adab": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://files/images/image (2).webp",
+            "link": "",
+            "title": ""
+          },
+          "blocks": {}
+        },
+        "1782092624094f643026": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://files/images/image (4).webp",
+            "link": "",
+            "title": ""
+          },
+          "blocks": {}
+        },
+        "17820933175722b9b45b": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://files/images/image (6).webp",
+            "link": "",
+            "title": ""
+          },
+          "blocks": {},
+          "block_order": []
+        }
+      },
+      "block_order": [
+        "1782092624094d9da0ac",
+        "1782092624094f643026",
+        "1782092624094d85fbbf",
+        "17820933175722b9b45b",
+        "178209262409493c86ef",
+        "1782092624094f06adab"
+      ],
+      "name": "t:sections.carousel-images-with-text.presets_0.name"
+    },
+    "main-page": {
+      "type": "main-page",
+      "settings": {
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "40px",
+            "padding-left": "0",
+            "padding-right": "0",
+            "padding-top": "40px"
+          },
+          "padding-bottom": "80px",
+          "padding-left": "210px",
+          "padding-right": "210px",
+          "padding-top": "80px"
+        }
+      },
+      "disabled": true,
+      "blocks": {}
+    }
+  },
+  "order": [
+    "main-page",
+    "1782092606637ac4445b",
+    "1782092624093458468b",
+    "178178136264013ad301",
+    "1781781369832d405e23"
+  ]
+}

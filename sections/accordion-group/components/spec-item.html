@@ -1,0 +1,14 @@
+{{#var name = props.name /}}
+{{#var value = props.value /}}
+<div class="spec-item">
+    {{#if name}}
+    <strong class="spec-name body3">
+        {{name}}
+    </strong>
+    {{/if}}
+    {{#if value}}
+    <p class="spec-value body4">
+        {{value}}
+    </p>
+    {{/if}}
+</div>

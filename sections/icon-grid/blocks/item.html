@@ -1,0 +1,47 @@
+<div class="icon-item" {{{block.shopline_attributes}}}>
+    {{#if block.settings.icon}}
+    <div class="icon">
+        <img src="{{block.settings.icon | image_url()}}">
+    </div>
+    {{/if}}
+    {{#if block.settings.title}}
+    <div class="icon-title title4">
+        {{block.settings.title}}
+    </div>
+    {{/if}}
+    {{#if block.settings.content}}
+    <div class="icon-content body2">
+        {{block.settings.content}}
+    </div>
+    {{/if}}
+</div>
+
+{{#schema}}
+    {
+        "name":"item",
+        "tag":"",
+        "settings":[
+            {
+                "type":"image",
+                "id":"icon",
+                "label":"icon"
+            },
+            {
+                "type":"text",
+                "id":"title",
+                "label":"title"
+            },
+            {
+                "type":"richtext",
+                "id":"content",
+                "label":"content"
+            }
+        ],
+        "blocks":[
+
+        ],
+        "presets":[
+
+        ]
+    }
+{{/schema}}

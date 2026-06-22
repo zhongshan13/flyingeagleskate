@@ -1,0 +1,81 @@
+<div class="accordion-spec" {{{block.shopline_attributes}}}>
+    {{#var row_separator = "||SPEC_ROW||" /}}
+    {{#var spec_text = block.settings.spec_text
+        | replace("<br>", row_separator)
+        | replace("<br/>", row_separator)
+        | replace("<br />", row_separator)
+        | replace("</p>", row_separator)
+        | replace("</div>", row_separator)
+        | replace("</li>", row_separator)
+    /}}
+    {{#var spec_rows = spec_text | split(row_separator) /}}
+
+    {{#for row in spec_rows}}
+        {{#var row_html = row | trim() /}}
+
+        {{#if row_html}}
+            {{#var spec_name = "" /}}
+            {{#var spec_value = "" /}}
+
+            {{#if row_html | contains("</strong>")}}
+                {{#var strong_parts = row_html | split("</strong>") /}}
+                {{#set spec_name = strong_parts[0]
+                    | replace("<p>", "")
+                    | replace("<div>", "")
+                    | replace("<li>", "")
+                    | replace("<strong>", "")
+                    | strip_html()
+                    | trim()
+                /}}
+                {{#set spec_value = strong_parts[1]
+                    | strip_html()
+                    | replace(":", "")
+                    | replace("：", "")
+                    | trim()
+                /}}
+            {{#else if row_html | contains("</b>") /}}
+                {{#var bold_parts = row_html | split("</b>") /}}
+                {{#set spec_name = bold_parts[0]
+                    | replace("<p>", "")
+                    | replace("<div>", "")
+                    | replace("<li>", "")
+                    | replace("<b>", "")
+                    | strip_html()
+                    | trim()
+                /}}
+                {{#set spec_value = bold_parts[1]
+                    | strip_html()
+                    | replace(":", "")
+                    | replace("：", "")
+                    | trim()
+                /}}
+            {{#else/}}
+                {{#set spec_value = row_html | strip_html() | trim() /}}
+            {{/if}}
+
+            {{#if spec_name || spec_value}}
+                {{#component "../components/spec-item" name=spec_name value=spec_value /}}
+            {{/if}}
+        {{/if}}
+    {{/for}}
+</div>
+
+{{#schema}}
+    {
+        "name":"spec",
+        "tag":"",
+        "settings":[
+            {
+                "type":"richtext",
+                "id":"spec_text",
+                "label":"spec text"
+            }
+        ],
+        "blocks":[
+
+        ],
+        "presets":[
+
+        ]
+    }
+{{/schema}}

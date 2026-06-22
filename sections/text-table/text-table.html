@@ -1,0 +1,70 @@
+{{#component "stylesheet" src="./text-table.css" | asset_url() /}}
+
+<section
+    class="text-table-section color-{{section.settings.color_scheme.id}} {{section.settings.spacing | class_list()}}"
+    data-section-id="{{section.id}}"
+    >
+    <text-table>
+        <div class="page-width">
+            <div class="text-table-container">
+                <div class="text-table-header title3">
+                    {{section.settings.title}}
+                </div>
+                <div class="text-table-body">
+                    {{#content "blocks" /}}
+                </div>
+            </div>
+        </div>
+    </text-table>
+</section>
+
+{{#schema}}
+{
+  "name": "text table",
+  "icon": "",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "配色",
+      "default": "scheme-1"
+    },
+    {
+        "type":"text",
+        "id":"title",
+        "label":"title"
+    },
+    {
+      "type": "style.spacing",
+      "id": "spacing",
+      "label": "间隔",
+      "default": {
+        "padding-top": "0px",
+        "padding-right": "0px",
+        "padding-bottom": "0px",
+        "padding-left": "0px",
+        "@media (--mobile)": {
+          "padding-top": "0px",
+          "padding-right": "0px",
+          "padding-bottom": "0px",
+          "padding-left": "0px"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+        "type":"$item"
+    }
+  ],
+  "presets": [
+    {
+        "category":"category",
+        "name":"text table",
+        "blocks":[
+
+        ]
+    }
+  ]
+}
+{{/schema}}

@@ -1,0 +1,70 @@
+{{#component "stylesheet" src="./icon-grid.css" | asset_url() /}}
+
+<section
+    class="icon-grid-section color-{{section.settings.color_scheme.id}} {{section.settings.spacing | class_list()}}"
+    data-section-id="{{section.id}}"
+    >
+    <icon-grid>
+        <div class="page-width">
+            <div class="icon-grid-container">
+                <div class="icon-grid-header title3">
+                    {{section.settings.title}}
+                </div>
+                <div class="icon-grid">
+                    {{#content "blocks" /}}
+                </div>
+            </div>
+        </div>
+    </icon-grid>
+</section>
+
+{{#schema}}
+{
+  "name": "icon grid",
+  "icon": "",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "配色",
+      "default": "scheme-1"
+    },
+    {
+        "type":"text",
+        "id":"title",
+        "label":"title"
+    },
+    {
+      "type": "style.spacing",
+      "id": "spacing",
+      "label": "间隔",
+      "default": {
+        "padding-top": "0px",
+        "padding-right": "0px",
+        "padding-bottom": "0px",
+        "padding-left": "0px",
+        "@media (--mobile)": {
+          "padding-top": "0px",
+          "padding-right": "0px",
+          "padding-bottom": "0px",
+          "padding-left": "0px"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+        "type":"$item"
+    }
+  ],
+  "presets": [
+    {
+        "category":"category",
+        "name":"icon grid",
+        "blocks":[
+
+        ]
+    }
+  ]
+}
+{{/schema}}

@@ -499,7 +499,7 @@
         "title_m_font_size": 24,
         "title_pc_font_size": 50
       },
-      "disabled": false,
+      "disabled": true,
       "blocks": {
         "17581034947801762976": {
           "type": "$image",
@@ -555,7 +555,7 @@
       "settings": {
         "color_scheme": "scheme-6"
       },
-      "disabled": false,
+      "disabled": true,
       "blocks": {
         "17581782399640a3ced5": {
           "type": "$image",
@@ -776,7 +776,7 @@
         "title_m_font_size": 24,
         "title_pc_font_size": 32
       },
-      "disabled": false,
+      "disabled": true,
       "blocks": {
         "175818153970409c385e": {
           "type": "$image",
@@ -910,7 +910,7 @@
         "title_m_font_size": 24,
         "title_pc_font_size": 32
       },
-      "disabled": false,
+      "disabled": true,
       "blocks": {
         "17581830908842882a20": {
           "type": "$image",
@@ -1033,7 +1033,7 @@
         "title_m_font_size": 18,
         "title_pc_font_size": 20
       },
-      "disabled": false,
+      "disabled": true,
       "blocks": {
         "17581849780055a4befc": {
           "type": "$icon",
@@ -1306,7 +1306,7 @@
         "scroll_parallax": false,
         "transition_effect": "dynamic_switch"
       },
-      "disabled": false,
+      "disabled": true,
       "blocks": {
         "1759221363100263654b": {
           "type": "$image",
@@ -1766,8 +1766,10 @@
         "color_scheme": "scheme-1",
         "layout": {
           "@media (--mobile)": {
-            "column-gap": "20px",
-            "row-gap": "20px"
+            "column-gap": "30px",
+            "flex-direction": "column",
+            "flex-wrap": "wrap",
+            "row-gap": "30px"
           },
           "align-items": "center",
           "column-gap": "40px",
@@ -1780,19 +1782,26 @@
         "spacing": {
           "@media (--mobile)": {
             "padding-block-end": "24px",
-            "padding-block-start": "24px"
+            "padding-block-start": "24px",
+            "padding-inline-end": "0px",
+            "padding-inline-start": "0px"
           },
-          "padding-block-end": "0px",
+          "padding-block-end": "60px",
           "padding-block-start": "60px",
-          "padding-inline-end": "200px",
-          "padding-inline-start": "200px"
+          "padding-inline-end": "0px",
+          "padding-inline-start": "0px"
         }
       },
       "disabled": false,
       "blocks": {
         "178159707674870c50a9": {
           "type": "$list",
-          "settings": {},
+          "settings": {
+            "mobile_columns": 3,
+            "mobile_enable_slider": false,
+            "mobile_full_screen": false,
+            "mobile_rows": 2
+          },
           "blocks": {
             "17815970767480d92c98": {
               "type": "collection/card",
@@ -2055,6 +2064,7 @@
         "178159707674870c50a9",
         "178159707674890679cf"
       ],
+      "custom_css": [],
       "name": "t:sections.collection_list.presets.presets_0.name"
     },
     "1781597638647e82a94a": {
@@ -2158,18 +2168,18 @@
         "auto_switch": true,
         "color_scheme": "scheme-1",
         "desktop_columns": "3",
-        "mobile_columns": "1.2",
+        "mobile_columns": "1.5",
         "spacing": {
           "@media (--mobile)": {
-            "padding-block-end": "0px",
-            "padding-block-start": "0px",
+            "padding-block-end": "40px",
+            "padding-block-start": "40px",
             "padding-inline-end": "0px",
             "padding-inline-start": "0px"
           },
           "padding-block-end": "50px",
           "padding-block-start": "50px",
-          "padding-inline-end": "200px",
-          "padding-inline-start": "200px"
+          "padding-inline-end": "0px",
+          "padding-inline-start": "0px"
         },
         "switch_interval": 4
       },
@@ -2238,8 +2248,9 @@
           },
           "pc": {
             "bottom": 60,
-            "left": 40,
-            "right": 40,
+            "left": 0,
+            "lock": false,
+            "right": 0,
             "top": 60
           }
         },
@@ -2352,10 +2363,10 @@
             "padding-inline-end": "20px",
             "padding-inline-start": "20px"
           },
-          "padding-block-end": "60px",
+          "padding-block-end": "20px",
           "padding-block-start": "20px",
-          "padding-inline-end": "200px",
-          "padding-inline-start": "200px"
+          "padding-inline-end": "0px",
+          "padding-inline-start": "0px"
         }
       },
       "disabled": false,
@@ -2457,7 +2468,7 @@
     "1781683271557f15dc53": {
       "type": "sign-up-and-save",
       "settings": {
-        "color_scheme": "scheme-4",
+        "color_scheme": "scheme-1",
         "full_screen_width": true,
         "layout": {
           "@media (--mobile)": {
@@ -2477,8 +2488,10 @@
         },
         "spacing": {
           "@media (--mobile)": {
-            "padding-block-end": "30px",
-            "padding-block-start": "30px"
+            "padding-block-end": "50px",
+            "padding-block-start": "30px",
+            "padding-inline-end": "0px",
+            "padding-inline-start": "0px"
           },
           "padding-block-end": "60px",
           "padding-block-start": "60px",
@@ -2497,10 +2510,10 @@
               "width": "100%"
             },
             "spacing": {
-              "padding-bottom": "0px",
-              "padding-left": "0px",
-              "padding-right": "0px",
-              "padding-top": "0px"
+              "padding-block-end": "10px",
+              "padding-block-start": "0px",
+              "padding-inline-end": "0px",
+              "padding-inline-start": "0px"
             },
             "text_align": "center",
             "typography": "body3"
@@ -2537,6 +2550,9 @@
               "height": "auto",
               "width": "auto"
             },
+            "spacing": {
+              "padding-block-end": "10px"
+            },
             "text": "Sign up and save",
             "text_align": "center",
             "text_align_mobile": "center",
@@ -2560,15 +2576,15 @@
         "color_scheme": "scheme-1",
         "spacing": {
           "@media (--mobile)": {
-            "padding-bottom": "0px",
-            "padding-left": "0px",
-            "padding-right": "0px",
-            "padding-top": "0px"
+            "padding-block-end": "0px",
+            "padding-block-start": "0px",
+            "padding-inline-end": "0px",
+            "padding-inline-start": "0px"
           },
-          "padding-bottom": "0px",
-          "padding-left": "0px",
-          "padding-right": "0px",
-          "padding-top": "0px"
+          "padding-block-end": "0px",
+          "padding-block-start": "0px",
+          "padding-inline-end": "0px",
+          "padding-inline-start": "0px"
         },
         "title": "Blog posts"
       },
@@ -2583,6 +2599,9 @@
         "layout": {
           "@media (--mobile)": {
             "column-gap": "20px",
+            "flex-direction": "column",
+            "flex-wrap": "wrap",
+            "justify-content": "center",
             "row-gap": "20px"
           },
           "align-items": "center",
@@ -2602,10 +2621,10 @@
             "padding-block-end": "24px",
             "padding-block-start": "24px"
           },
-          "padding-block-end": "0px",
+          "padding-block-end": "100px",
           "padding-block-start": "100px",
-          "padding-inline-end": "200px",
-          "padding-inline-start": "200px"
+          "padding-inline-end": "0px",
+          "padding-inline-start": "0px"
         }
       },
       "disabled": false,
@@ -2638,6 +2657,7 @@
           "settings": {
             "content_alignment": "center",
             "desktop_columns": "2",
+            "enable_mobile_scroll": false,
             "image_aspect_ratio": "unset",
             "image_width": "100%"
           },
@@ -2675,6 +2695,8 @@
                 "1781761512763896f7f2": {
                   "type": "image/image",
                   "settings": {
+                    "aspect_ratio": "unset",
+                    "hide_if_empty": false,
                     "image": "shopline://files/images/ChatGPT Image 2026年6月18日 14_38_43.webp",
                     "open_in_new_tab": true,
                     "url": "shopline://url/collections/adult-inline-skates-1"
@@ -2721,8 +2743,10 @@
                 "1781761512763f9774da": {
                   "type": "image/image",
                   "settings": {
-                    "image": "shopline://files/images/ChatGPT Image 2026年6月18日 14_38_38.webp",
-                    "url": ""
+                    "aspect_ratio": "unset",
+                    "image": "shopline://files/images/ChatGPT Image 2026年6月18日 15_07_03.webp",
+                    "open_in_new_tab": true,
+                    "url": "shopline://url/collections/kids-inline-skates"
                   },
                   "blocks": {}
                 }
@@ -2745,7 +2769,6 @@
         "1781761512763ed93537",
         "1781761512763d8b93e2"
       ],
-      "custom_css": [],
       "name": "t:sections.text_columns_with_image.presets.presets_0.name"
     },
     "featured-collection-list": {

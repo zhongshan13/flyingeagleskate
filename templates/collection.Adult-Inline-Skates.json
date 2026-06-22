@@ -1,0 +1,1070 @@
+{
+  "sections": {
+    "1758598705724674b643": {
+      "type": "shopline://apps/高阶组件库/sections/carousel-images-with-text/01405986-ae6f-4fcc-adaa-2a21f14efc9f",
+      "settings": {
+        "autoplay": false,
+        "autoplay_speed": 3,
+        "best_mobile_style": false,
+        "body_font_color": "#000000",
+        "body_font_family": "Abhaya Libre",
+        "body_letter_spacing": 0,
+        "body_line_height": 1.6,
+        "body_m_font_size": 16,
+        "body_pc_font_size": 16,
+        "btn_background": "#111111",
+        "btn_border_color": "#111111",
+        "btn_border_opacity": 100,
+        "btn_border_radius": 0,
+        "btn_border_thickness": 1,
+        "btn_font_color": "#FFFFFF",
+        "btn_font_family": "Abhaya Libre",
+        "btn_hover_animation": "1",
+        "btn_letter_spacing": 0,
+        "btn_line_height": 1.6,
+        "btn_m_font_size": 12,
+        "btn_pc_font_size": 13,
+        "btn_shadow_blur": 5,
+        "btn_shadow_color": "#000000",
+        "btn_shadow_offset_x": 0,
+        "btn_shadow_offset_y": 4,
+        "btn_shadow_opacity": 0,
+        "btn_style": "primary",
+        "button_text": "",
+        "col": 4,
+        "container_bg_color": "#eeede8",
+        "container_config": {
+          "mobile": {
+            "bottom": 40,
+            "left": 20,
+            "right": 20,
+            "top": 40
+          },
+          "pc": {
+            "bottom": 30,
+            "left": 40,
+            "lock": true,
+            "right": 40,
+            "top": 30
+          }
+        },
+        "container_margin_config": {
+          "mobile": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "pc": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          }
+        },
+        "container_max_width": 1920,
+        "image_border_color": "#000000",
+        "image_border_opacity": 100,
+        "image_border_radius": 0,
+        "image_border_thickness": 0,
+        "image_ratio": "0.75",
+        "image_shadow_blur": 5,
+        "image_shadow_color": "#000000",
+        "image_shadow_offset_x": 0,
+        "image_shadow_offset_y": 4,
+        "image_shadow_opacity": 0,
+        "link": "",
+        "mobile_paginate_style": "touch",
+        "paginate_style": "tip_arrow",
+        "show_divider": false,
+        "sub_title": "impove",
+        "sub_title_font_color": "#000000",
+        "sub_title_font_family": "Abhaya Libre",
+        "sub_title_letter_spacing": 0,
+        "sub_title_line_height": 1,
+        "sub_title_m_font_size": 20,
+        "sub_title_pc_font_size": 20,
+        "text": "{{{collection | get_metafield(\"my_fields\", \"miaoshu2\") | metafield_text()}}}",
+        "title": "{{{collection | get_metafield(\"my_fields\", \"fenleibiaoti\") | metafield_text()}}}",
+        "title_font_color": "#000000",
+        "title_font_family": "Abhaya Libre",
+        "title_letter_spacing": 0,
+        "title_line_height": 1,
+        "title_m_font_size": 24,
+        "title_pc_font_size": 32
+      },
+      "disabled": true,
+      "blocks": {
+        "175859870572662852f7": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景2.png",
+            "link": "shopline://collections/12271768315700277458441755",
+            "title": "Pillow\u0026Insert"
+          },
+          "blocks": {}
+        },
+        "17585987057269adc03c": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景3.png",
+            "link": "shopline://collections/12272249047019757258891755",
+            "title": "Bath"
+          },
+          "blocks": {}
+        },
+        "17585987057269e6789e": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景1.png",
+            "link": "shopline://collections/12272249037237801484491755",
+            "title": "Bedding"
+          },
+          "blocks": {}
+        },
+        "1758598705726f1a3c9b": {
+          "type": "$image",
+          "settings": {
+            "description": "",
+            "image": "shopline://shop_images/pc-叠加无背景4.png",
+            "link": "shopline://collections/12272249050045192620501755",
+            "title": "Decor"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17585987057269e6789e",
+        "175859870572662852f7",
+        "17585987057269adc03c",
+        "1758598705726f1a3c9b"
+      ],
+      "name": "t:sections.carousel-images-with-text.presets_0.name"
+    },
+    "1758766639707d02b191": {
+      "type": "blog",
+      "settings": {
+        "blog": "68d4a8cecca4f335f5792b44",
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "60px",
+          "padding-top": "60px"
+        }
+      },
+      "disabled": true,
+      "blocks": {
+        "17587666397092518ad6": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "text": "Blog",
+            "text_align": "left",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        },
+        "17587666397097f66772": {
+          "type": "button",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": true,
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "spacing": {
+              "padding-block-end": "10px",
+              "padding-block-start": "10px",
+              "padding-inline-end": "20px",
+              "padding-inline-start": "20px"
+            },
+            "style": "primary",
+            "text": "View all"
+          },
+          "disabled": true,
+          "blocks": {}
+        },
+        "1758766639709b5c0813": {
+          "type": "$articles",
+          "settings": {
+            "desktop_columns": "4",
+            "limit": 4
+          },
+          "blocks": {
+            "175876663970929a7c9e": {
+              "type": "article/card",
+              "settings": {},
+              "blocks": {
+                "1758766639709419dc34": {
+                  "type": "article/_cover",
+                  "settings": {},
+                  "blocks": {}
+                },
+                "17587666397096253f04": {
+                  "type": "article/_info",
+                  "settings": {
+                    "layout": {
+                      "@media (--mobile)": {
+                        "align-items": "center"
+                      },
+                      "align-items": "flex-start",
+                      "column-gap": "10px",
+                      "flex-direction": "column",
+                      "row-gap": "10px"
+                    }
+                  },
+                  "blocks": {
+                    "175876663970907a71b4": {
+                      "type": "article/_title",
+                      "settings": {},
+                      "blocks": {}
+                    },
+                    "175876663970999d4cbe": {
+                      "type": "article/_date-author",
+                      "settings": {
+                        "show_author": false,
+                        "show_date": false
+                      },
+                      "disabled": true,
+                      "blocks": {}
+                    },
+                    "1758766639709a3152eb": {
+                      "type": "article/_excerpt",
+                      "settings": {},
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "175876663970907a71b4",
+                    "175876663970999d4cbe",
+                    "1758766639709a3152eb"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758766639709419dc34",
+                "17587666397096253f04"
+              ]
+            }
+          },
+          "block_order": [
+            "175876663970929a7c9e"
+          ]
+        }
+      },
+      "block_order": [
+        "17587666397092518ad6",
+        "1758766639709b5c0813",
+        "17587666397097f66772"
+      ],
+      "custom_css": [
+        "/* 针对博客模块主容器左对齐 */.block-articles,.section-blog-container {margin-left: 0 !important; margin-right: auto !important; text-align: left !important;}",
+        " /* 处理Flex布局的左对齐 */.style\\:layout\\:flex {justify-content: flex-start !important;}",
+        " /* 修正子元素对齐方式 */.block-article-card__info,.block-article-card {text-align: left !important;}",
+        " /* 处理标题和内容容器 */.block-heading,.block-articles__item {margin-left: 0 !important; padding-left: 0 !important;}"
+      ],
+      "name": "t:sections.blog.presets.presets_0.name"
+    },
+    "175878143119581cf65a": {
+      "type": "featured-collection",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "flex-start",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "row-gap": "40px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-bottom": "24px",
+            "padding-top": "24px"
+          },
+          "padding-bottom": "60px",
+          "padding-top": "60px"
+        }
+      },
+      "disabled": true,
+      "blocks": {
+        "1758781431197b11a57e": {
+          "type": "heading",
+          "settings": {
+            "text": "More to Explore",
+            "text_align": "left"
+          },
+          "blocks": {}
+        },
+        "1758781431197ea8a33a": {
+          "type": "$tabs",
+          "settings": {
+            "desktop_enable_slider": true,
+            "desktop_full_width": false,
+            "show_tab": false
+          },
+          "blocks": {
+            "1758781431197ae2eff3": {
+              "type": "$collection",
+              "settings": {
+                "collection": "12271768315700277458441755",
+                "tab_title": "Pillows"
+              },
+              "blocks": {
+                "1758781431197cf33949": {
+                  "type": "product-card/card",
+                  "settings": {},
+                  "blocks": {
+                    "17587814311972947f23": {
+                      "type": "product-image",
+                      "settings": {
+                        "aspect_ratio": "1/1"
+                      },
+                      "blocks": {
+                        "175878143119761ad86f": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "justify-content": "flex-end"
+                            }
+                          },
+                          "blocks": {
+                            "1758781431197a7ba9ec": {
+                              "type": "product-card/_quick-add",
+                              "settings": {},
+                              "blocks": {}
+                            }
+                          },
+                          "block_order": [
+                            "1758781431197a7ba9ec"
+                          ]
+                        },
+                        "1758781431197ad185ff": {
+                          "type": "product-card/_layer",
+                          "settings": {
+                            "layout": {
+                              "align-items": "flex-end"
+                            }
+                          },
+                          "blocks": {},
+                          "block_order": []
+                        }
+                      },
+                      "block_order": [
+                        "1758781431197ad185ff",
+                        "175878143119761ad86f"
+                      ]
+                    },
+                    "17587814311976a09e2e": {
+                      "type": "product-card/_info",
+                      "settings": {},
+                      "blocks": {
+                        "17587814311971816ba2": {
+                          "type": "product-price",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "17587814311974ecefbc": {
+                          "type": "product-title",
+                          "settings": {},
+                          "blocks": {}
+                        },
+                        "175878143119758d3086": {
+                          "type": "product-buy-button",
+                          "settings": {},
+                          "disabled": true,
+                          "blocks": {}
+                        },
+                        "1758781431197eff3b5e": {
+                          "type": "product-card/_description",
+                          "settings": {
+                            "description": "Plain Belted Shirt Collar Arc Hem Roll Batwing Sleeve"
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "17587814311974ecefbc",
+                        "17587814311971816ba2",
+                        "1758781431197eff3b5e",
+                        "175878143119758d3086"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "17587814311972947f23",
+                    "17587814311976a09e2e"
+                  ]
+                }
+              },
+              "block_order": [
+                "1758781431197cf33949"
+              ]
+            }
+          },
+          "block_order": [
+            "1758781431197ae2eff3"
+          ]
+        }
+      },
+      "block_order": [
+        "1758781431197b11a57e",
+        "1758781431197ea8a33a"
+      ],
+      "name": "t:sections.featured_collection.presets.presets_0.name"
+    },
+    "17678413536572b0db95": {
+      "type": "breadcrumb",
+      "settings": {},
+      "disabled": true,
+      "blocks": {
+        "17678413536583ecda12": {
+          "type": "breadcrumb/breadcrumb",
+          "settings": {
+            "size": {
+              "height": "50px",
+              "width": "100%"
+            }
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17678413536583ecda12"
+      ],
+      "name": "t:sections.breadcrumb.presets.presets_0.name"
+    },
+    "1781676473286dcd622b": {
+      "type": "rich-text",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "align-items": "center",
+            "column-gap": "14px",
+            "flex-direction": "column",
+            "flex-wrap": "nowrap",
+            "justify-content": "center",
+            "row-gap": "14px"
+          },
+          "align-items": "center",
+          "column-gap": "28px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "28px"
+        },
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "50px",
+            "padding-block-start": "24px",
+            "padding-inline-end": "20px",
+            "padding-inline-start": "20px"
+          },
+          "padding-block-end": "57px",
+          "padding-block-start": "70px",
+          "padding-inline-end": "30px",
+          "padding-inline-start": "30px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "17816764732872519d74": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-inline-end": "0px",
+              "padding-inline-start": "0px"
+            },
+            "text": "Adult Inline Skates",
+            "text_align": "center",
+            "text_align_mobile": "center",
+            "text_tag": "h2",
+            "typography": "title3"
+          },
+          "blocks": {}
+        },
+        "178167647328766fe803": {
+          "type": "rich-text",
+          "settings": {},
+          "disabled": true,
+          "blocks": {}
+        },
+        "1781676473287ed242aa": {
+          "type": "button-group",
+          "settings": {
+            "layout": {
+              "align-items": "center",
+              "column-gap": "14px",
+              "flex-direction": "row",
+              "flex-wrap": "nowrap",
+              "justify-content": "center",
+              "row-gap": "14px"
+            },
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-bottom": "0px",
+              "padding-left": "0px",
+              "padding-right": "0px",
+              "padding-top": "8px"
+            }
+          },
+          "disabled": true,
+          "blocks": {
+            "17816764732870806f83": {
+              "type": "button",
+              "settings": {
+                "style": "secondary",
+                "text": "Shop this",
+                "typography": "body2"
+              },
+              "blocks": {}
+            },
+            "1781676473287f5d71f1": {
+              "type": "button",
+              "settings": {
+                "style": "primary",
+                "text": "Shop all",
+                "typography": "body2"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "17816764732870806f83",
+            "1781676473287f5d71f1"
+          ]
+        }
+      },
+      "block_order": [
+        "17816764732872519d74",
+        "178167647328766fe803",
+        "1781676473287ed242aa"
+      ],
+      "name": "t:sections.rich_text.presets.presets_0.name"
+    },
+    "1782091931143eacd107": {
+      "type": "collection-list",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout": {
+          "@media (--mobile)": {
+            "column-gap": "20px",
+            "row-gap": "20px"
+          },
+          "align-items": "center",
+          "column-gap": "40px",
+          "flex-direction": "column",
+          "flex-wrap": "nowrap",
+          "justify-content": "center",
+          "row-gap": "40px"
+        },
+        "size": {},
+        "spacing": {
+          "@media (--mobile)": {
+            "padding-block-end": "40px",
+            "padding-block-start": "0px"
+          },
+          "padding-block-end": "60px",
+          "padding-block-start": "20px"
+        }
+      },
+      "disabled": false,
+      "blocks": {
+        "1782091931145194c0d8": {
+          "type": "$list",
+          "settings": {
+            "desktop_enable_slider": false,
+            "mobile_columns": 3,
+            "mobile_enable_slider": true
+          },
+          "blocks": {
+            "17820919311450190b4a": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/adult-inline-skates-1"
+              },
+              "blocks": {
+                "1782091931145566f6b9": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "disabled": false,
+                  "blocks": {}
+                },
+                "1782091931145d257e9a": {
+                  "type": "collection/_image",
+                  "settings": {},
+                  "blocks": {
+                    "1782091931145d0b0993": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "1782091931145d0b0993"
+                  ]
+                }
+              },
+              "block_order": [
+                "1782091931145d257e9a",
+                "1782091931145566f6b9"
+              ]
+            },
+            "17820919311457d98f50": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/adult-skates-x-series"
+              },
+              "blocks": {
+                "17820919311452430fbf": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "blocks": {}
+                },
+                "1782091931145e0a92d1": {
+                  "type": "collection/_image",
+                  "settings": {},
+                  "blocks": {
+                    "17820919311450b79f4b": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "17820919311450b79f4b"
+                  ]
+                }
+              },
+              "block_order": [
+                "1782091931145e0a92d1",
+                "17820919311452430fbf"
+              ]
+            },
+            "17820919311457e8b70f": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/adult-skates-custom-skates"
+              },
+              "blocks": {
+                "178209193114501ae25a": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "blocks": {}
+                },
+                "17820919311454591986": {
+                  "type": "collection/_image",
+                  "settings": {},
+                  "blocks": {
+                    "1782091931145c84a581": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "1782091931145c84a581"
+                  ]
+                }
+              },
+              "block_order": [
+                "17820919311454591986",
+                "178209193114501ae25a"
+              ]
+            },
+            "17820919311458290992": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/adult-skates-b-series"
+              },
+              "blocks": {
+                "17820919311453f1d7a8": {
+                  "type": "collection/_image",
+                  "settings": {},
+                  "blocks": {
+                    "17820919311451d56ba4": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "17820919311451d56ba4"
+                  ]
+                },
+                "1782091931145e5f09f5": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "17820919311453f1d7a8",
+                "1782091931145e5f09f5"
+              ]
+            },
+            "1782091931145b7051ab": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/adult-skates-f-series"
+              },
+              "blocks": {
+                "17820919311458b1e400": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "disabled": false,
+                  "blocks": {}
+                },
+                "1782091931145b975906": {
+                  "type": "collection/_image",
+                  "settings": {},
+                  "blocks": {
+                    "1782091931145178d8bc": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "1782091931145178d8bc"
+                  ]
+                }
+              },
+              "block_order": [
+                "1782091931145b975906",
+                "17820919311458b1e400"
+              ]
+            },
+            "1782091931145f65f5ab": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/new-skate"
+              },
+              "blocks": {
+                "1782091931145297a820": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "blocks": {}
+                },
+                "17820919311452b0f0f3": {
+                  "type": "collection/_image",
+                  "settings": {},
+                  "blocks": {
+                    "17820919311459a0a024": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "17820919311459a0a024"
+                  ]
+                }
+              },
+              "block_order": [
+                "17820919311452b0f0f3",
+                "1782091931145297a820"
+              ]
+            },
+            "17820921462326e9077c": {
+              "type": "collection/card",
+              "settings": {
+                "collection": "shopline://resource/collections/adult-skates-classic-model"
+              },
+              "blocks": {
+                "17820921462317279ae4": {
+                  "type": "collection/_title",
+                  "settings": {},
+                  "blocks": {}
+                },
+                "1782092146231fc6c552": {
+                  "type": "collection/_image",
+                  "settings": {},
+                  "blocks": {
+                    "1782092146231989ff1e": {
+                      "type": "collection/_title",
+                      "settings": {},
+                      "disabled": true,
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "1782092146231989ff1e"
+                  ]
+                }
+              },
+              "block_order": [
+                "1782092146231fc6c552",
+                "17820921462317279ae4"
+              ]
+            }
+          },
+          "block_order": [
+            "17820919311450190b4a",
+            "1782091931145f65f5ab",
+            "1782091931145b7051ab",
+            "17820919311457d98f50",
+            "17820919311458290992",
+            "17820919311457e8b70f",
+            "17820921462326e9077c"
+          ]
+        },
+        "17820919311454788446": {
+          "type": "heading",
+          "settings": {
+            "background_color": "rgba(0,0,0,0)",
+            "size": {
+              "height": "auto",
+              "width": "100%"
+            },
+            "text": "Buy 2 pairs of skates and get 10% off",
+            "text_align": "left",
+            "text_align_mobile": "left",
+            "text_tag": "h2",
+            "typography": "body0"
+          },
+          "blocks": {}
+        },
+        "17820919311454c124a4": {
+          "type": "button",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": true,
+            "size": {
+              "height": "auto",
+              "width": "auto"
+            },
+            "spacing": {
+              "padding-block-end": "10px",
+              "padding-block-start": "10px",
+              "padding-inline-end": "20px",
+              "padding-inline-start": "20px"
+            },
+            "style": "primary",
+            "text": "View more",
+            "typography": "body2"
+          },
+          "disabled": true,
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "17820919311454788446",
+        "1782091931145194c0d8",
+        "17820919311454c124a4"
+      ],
+      "custom_css": [],
+      "name": "t:sections.collection_list.presets.presets_0.name"
+    },
+    "main-collection-cover": {
+      "type": "main-collection-cover",
+      "settings": {},
+      "disabled": true,
+      "blocks": {
+        "banner": {
+          "type": "$banner",
+          "settings": {},
+          "blocks": {
+            "banner_heading": {
+              "type": "$heading",
+              "settings": {},
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "banner_heading"
+          ]
+        },
+        "description": {
+          "type": "$description",
+          "settings": {},
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "banner",
+        "description"
+      ]
+    },
+    "main-collection-products": {
+      "type": "main-collection-products",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "desktop_columns": 4,
+        "enable_filtering": true,
+        "enable_infinite_scroll": false,
+        "enable_infinite_scroll_button": false,
+        "enable_multi_column_switcher": true,
+        "enable_position_sticky": false,
+        "enable_sorting": true,
+        "filter_layout": "horizontal",
+        "mobile_columns": 2,
+        "page_size": 44,
+        "pagination_style": "simple"
+      },
+      "disabled": false,
+      "blocks": {
+        "main-collection-products__card": {
+          "type": "product-card/card",
+          "settings": {
+            "product": "",
+            "size": {
+              "width": "100%"
+            },
+            "spacing": {
+              "padding-inline-end": "0px",
+              "padding-inline-start": "0px"
+            }
+          },
+          "disabled": false,
+          "blocks": {
+            "main-collection-products__card__image": {
+              "type": "product-image",
+              "settings": {
+                "aspect_ratio": "1/1",
+                "layout": {
+                  "align-items": "flex-end",
+                  "justify-content": "flex-end"
+                },
+                "product": ""
+              },
+              "blocks": {
+                "main-collection-products__card__image__layer-1": {
+                  "type": "product-card/_layer",
+                  "settings": {
+                    "layout": {
+                      "align-items": "flex-end"
+                    }
+                  },
+                  "blocks": {},
+                  "block_order": []
+                },
+                "main-collection-products__card__image__layer-2": {
+                  "type": "product-card/_layer",
+                  "settings": {
+                    "layout": {
+                      "justify-content": "flex-end"
+                    }
+                  },
+                  "blocks": {
+                    "main-collection-products__card__image__layer-2__quick-add": {
+                      "type": "product-card/_quick-add",
+                      "settings": {},
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "main-collection-products__card__image__layer-2__quick-add"
+                  ]
+                }
+              },
+              "block_order": [
+                "main-collection-products__card__image__layer-1",
+                "main-collection-products__card__image__layer-2"
+              ]
+            },
+            "main-collection-products__card__info": {
+              "type": "product-card/_info",
+              "settings": {},
+              "blocks": {
+                "main-collection-products__card__info__buy-button": {
+                  "type": "product-buy-button",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "main-collection-products__card__info__description": {
+                  "type": "product-card/_description",
+                  "settings": {},
+                  "disabled": true,
+                  "blocks": {}
+                },
+                "main-collection-products__card__info__price": {
+                  "type": "product-price",
+                  "settings": {},
+                  "blocks": {}
+                },
+                "main-collection-products__card__info__title": {
+                  "type": "product-title",
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "main-collection-products__card__info__title",
+                "main-collection-products__card__info__price",
+                "main-collection-products__card__info__description",
+                "main-collection-products__card__info__buy-button"
+              ]
+            }
+          },
+          "block_order": [
+            "main-collection-products__card__image",
+            "main-collection-products__card__info"
+          ]
+        }
+      },
+      "block_order": [
+        "main-collection-products__card"
+      ]
+    },
+    "undefined": {
+      "type": "undefined",
+      "settings": {},
+      "disabled": false,
+      "blocks": {}
+    }
+  },
+  "order": [
+    "17678413536572b0db95",
+    "main-collection-cover",
+    "1758598705724674b643",
+    "1781676473286dcd622b",
+    "1782091931143eacd107",
+    "main-collection-products",
+    "1758766639707d02b191",
+    "175878143119581cf65a"
+  ]
+}

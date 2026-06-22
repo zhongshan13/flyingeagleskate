@@ -1,0 +1,61 @@
+{{#component "stylesheet" src="./accordion-group.css" | asset_url() /}}
+{{#component "script" src="./accordion-group.js" | asset_url() /}}
+
+<section
+    class="accordion-group-section color-{{section.settings.color_scheme.id}} {{section.settings.spacing | class_list()}}"
+    data-section-id="{{section.id}}"
+    >
+    <accordion-group>
+      <div class="page-width">
+        <div class="accordion-group-container">
+            {{#content "blocks" /}}
+        </div>
+      </div>
+    </accordion-group>
+</section>
+
+{{#schema}}
+{
+  "name": "accordion group",
+  "icon": "",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "配色",
+      "default": "scheme-1"
+    },
+    {
+      "type": "style.spacing",
+      "id": "spacing",
+      "label": "间隔",
+      "default": {
+        "padding-top": "0px",
+        "padding-right": "0px",
+        "padding-bottom": "0px",
+        "padding-left": "0px",
+        "@media (--mobile)": {
+          "padding-top": "0px",
+          "padding-right": "0px",
+          "padding-bottom": "0px",
+          "padding-left": "0px"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+        "type":"$accordion"
+    }
+  ],
+  "presets": [
+    {
+        "category":"category",
+        "name":"accordion group",
+        "blocks":[
+
+        ]
+    }
+  ]
+}
+{{/schema}}

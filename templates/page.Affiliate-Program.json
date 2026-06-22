@@ -316,7 +316,8 @@
           "type": "$tabs",
           "settings": {
             "desktop_columns": 5,
-            "desktop_full_width": false
+            "desktop_full_width": false,
+            "show_tab": false
           },
           "blocks": {
             "175886827407346d73fc": {
@@ -631,6 +632,7 @@
         "1758868274073e884343",
         "1758868274073a6c7a49"
       ],
+      "custom_css": [],
       "name": "t:sections.featured_collection.presets.presets_0.name"
     },
     "17588682962966cdbaff": {
@@ -1235,7 +1237,6 @@
         "1781679779836e97a9f7",
         "178167977983670b4f73"
       ],
-      "custom_css": [],
       "name": "t:sections.text_columns_with_image.presets.presets_0.name"
     },
     "178168038560042db088": {
@@ -1518,7 +1519,6 @@
         "17816804865466dbf16e",
         "1781680486546aadd2ce"
       ],
-      "custom_css": [],
       "name": "t:sections.image_with_text.presets.presets_0.name"
     },
     "17816812548651912ceb": {
