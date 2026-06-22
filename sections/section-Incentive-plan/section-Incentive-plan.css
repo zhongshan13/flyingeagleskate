@@ -88,7 +88,7 @@
   grid-template-columns: repeat(var(--cloumn-group), 1fr);
 }
 
-.section-Incentive-plan .reward-table tbody tr:last-child {
+.section-Incentive-plan .reward-table tbody tr:last-child td {
   font-weight: 800;
 }
 
